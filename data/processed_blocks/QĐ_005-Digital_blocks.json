@@ -1,0 +1,204 @@
+{
+  "doc_id": "QĐ_005-Digital",
+  "file_path": "data/raw/digital_pdf/QĐ_005-Digital.pdf",
+  "is_scanned": false,
+  "total_pages": 2,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "page_number": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ\n_____________",
+      "bbox": [
+        96.1,
+        50.2,
+        248.75,
+        74.63
+      ],
+      "reading_order": 0,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B02",
+      "page_number": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n_______________________________________\nHà Nội, ngày 04 tháng 10 năm 2026",
+      "bbox": [
+        284.7,
+        50.2,
+        546.0,
+        112.89
+      ],
+      "reading_order": 1,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B03",
+      "page_number": 1,
+      "text": "Số: 1922/QĐ-TTg",
+      "bbox": [
+        124.43,
+        98.5,
+        220.12,
+        112.89
+      ],
+      "reading_order": 2,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B04",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH\nSửa đổi, bổ sung Quyết định số 2326/QĐ-TTg ngày 21 tháng 10 năm 2025\ncủa Thủ tướng Chính phủ phê duyệt Chiến lược phát triển thị trường\nbán lẻ Việt Nam đến năm 2030, tầm nhìn đến năm 2050\n_____________\nTHỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        89.39,
+        136.49,
+        527.26,
+        248.58
+      ],
+      "reading_order": 3,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B05",
+      "page_number": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;\nCăn cứ Luật Thương mại ngày 14 tháng 6 năm 2005;\nCăn cứ Luật Quản lý ngoại thương ngày 12 tháng 6 năm 2017;\nCăn cứ Quyết định số 1163/QĐ-TTg ngày 13 tháng 7 năm 2021 của Thủ\ntướng Chính phủ phê duyệt Chiến lược “Phát triển thương mại trong nước giai\nđoạn đến năm 2030, tầm nhìn đến năm 2045”;\nCăn cứ Quyết định số 2326/QĐ-TTg ngày 21 tháng 10 năm 2025 của Thủ\ntướng Chính phủ phê duyệt Chiến lược phát triển thị trường bán lẻ Việt Nam đến\nnăm 2030, tầm nhìn đến năm 2050;",
+      "bbox": [
+        85.05,
+        255.18,
+        531.89,
+        445.57
+      ],
+      "reading_order": 4,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B06",
+      "page_number": 1,
+      "text": "Theo đề nghị của Bộ Công Thương tại Tờ trình số 7744/TTr-BCT ngày 25\ntháng 9 năm 2026,",
+      "bbox": [
+        85.05,
+        452.17,
+        531.59,
+        483.77
+      ],
+      "reading_order": 5,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B07",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        261.07,
+        496.37,
+        355.57,
+        511.87
+      ],
+      "reading_order": 6,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B08",
+      "page_number": 1,
+      "text": "Điều 1. Sửa đổi, bổ sung một số nội dung của Quyết định số 2326/QĐ-TTg\nngày 21 tháng 10 năm 2025 của Thủ tướng Chính phủ phê duyệt Chiến lược phát\ntriển thị trường bán lẻ Việt Nam đến năm 2030, tầm nhìn đến năm 2050, cụ thể\nnhư sau:",
+      "bbox": [
+        85.05,
+        524.47,
+        531.61,
+        588.27
+      ],
+      "reading_order": 7,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B09",
+      "page_number": 1,
+      "text": "1. Bổ sung nhiệm vụ của Bộ Tài chính tại gạch đầu dòng thứ nhất khoản 2\nMục VI Điều 1 như sau:\n“Chủ trì, phối hợp với các Bộ, ngành, cơ quan liên quan triển khai thực hiện\nchính sách hỗ trợ tín dụng đầu tư qua Ngân hàng Phát triển Việt Nam đối với các\ndoanh nghiệp vừa và nhỏ, tạo điều kiện thuận lợi cho doanh nghiệp tham gia đầu\ntư phát triển hạ tầng thương mại bán lẻ, tăng cường xúc tiến thương mại, tham gia\ncác chương trình bình ổn giá, kết nối cung cầu, phát triển chuỗi liên kết từ sản\nxuất đến lưu thông và phân phối sản phẩm ra thị trường, đảm bảo tuân thủ thống\nnhất theo quy định tại Nghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017\ncủa Chính phủ về tín dụng đầu tư của Nhà nước và Nghị định số 78/2023/NĐ-CP\nngày 07 tháng 11 năm 2023 của Chính phủ về sửa đổi, bổ sung một số điều của\nNghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017”.",
+      "bbox": [
+        85.05,
+        594.87,
+        531.71,
+        793.45
+      ],
+      "reading_order": 8,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B10",
+      "page_number": 2,
+      "text": "2. Sửa đổi nhiệm vụ của Ngân hàng Nhà nước Việt Nam tại gạch đầu dòng\nthứ hai khoản 2 Mục VI Điều 1 như sau:\n“Nghiên cứu, rà soát, hoàn thiện cơ chế, chính sách về cấp tín dụng nhằm\ntạo điều kiện thuận lợi cho doanh nghiệp tiếp cận vốn tín dụng ngân hàng”.",
+      "bbox": [
+        85.05,
+        70.47,
+        531.61,
+        139.97
+      ],
+      "reading_order": 9,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B11",
+      "page_number": 2,
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành từ ngày ký ban hành.",
+      "bbox": [
+        113.4,
+        152.75,
+        493.44,
+        168.24
+      ],
+      "reading_order": 10,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B12",
+      "page_number": 2,
+      "text": "Điều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban\nnhân dân các tỉnh, thành phố và các cơ quan có liên quan chịu trách nhiệm thi\nhành Quyết định này.",
+      "bbox": [
+        85.05,
+        174.84,
+        531.41,
+        222.54
+      ],
+      "reading_order": 11,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B13",
+      "page_number": 2,
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- VPCP: BTCN, các PCN, Trợ lý TTg,\ncác Vụ, Cục, Công báo;\n- Lưu: VT, KTTH (2).",
+      "bbox": [
+        85.05,
+        257.15,
+        330.06,
+        485.47
+      ],
+      "reading_order": 12,
+      "region": "recipients_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B14",
+      "page_number": 2,
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nPhạm Gia Túc",
+      "bbox": [
+        398.26,
+        257.24,
+        514.69,
+        404.69
+      ],
+      "reading_order": 13,
+      "region": "signatory_region",
+      "ocr_confidence": 1.0
+    }
+  ]
+}

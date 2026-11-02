@@ -1,0 +1,30 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Môi trường ảo (Virtual Environment)
+venv/
+.venv/
+env/
+
+# Tệp chứa API Key (bảo mật)
+.env
+
+# Tệp hệ thống
+.DS_Store
+Thumbs.db
+
+# Dữ liệu tạm hoặc file dữ liệu lớn nếu vượt quá dung lượng GitHub
+# data/raw/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env

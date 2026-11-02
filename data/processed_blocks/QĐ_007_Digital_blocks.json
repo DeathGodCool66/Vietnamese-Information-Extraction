@@ -1,0 +1,246 @@
+{
+  "doc_id": "QĐ_007_Digital",
+  "file_path": "data/raw/digital_pdf/QĐ_007_Digital.pdf",
+  "is_scanned": false,
+  "total_pages": 2,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "page_number": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        98.2,
+        71.45,
+        560.85,
+        85.85
+      ],
+      "reading_order": 0,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B02",
+      "page_number": 1,
+      "text": "____________\nSố: 1516/QĐ-TTg",
+      "bbox": [
+        129.38,
+        86.47,
+        225.07,
+        130.69
+      ],
+      "reading_order": 1,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B03",
+      "page_number": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc\n_______________________________________\nHà Nội, ngày 10 tháng 8 năm 2026",
+      "bbox": [
+        326.47,
+        86.45,
+        524.03,
+        134.14
+      ],
+      "reading_order": 2,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B04",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH\nBan hành Kế hoạch hành động thực hiện các biện pháp khắc phục\nkhuyến nghị của Ủy ban châu Âu tại đợt thanh tra lần thứ 5 về\nchống khai thác hải sản bất hợp pháp, không báo cáo và không theo quy định\n__________\nTHỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        110.05,
+        150.84,
+        528.4,
+        262.93
+      ],
+      "reading_order": 3,
+      "region": "title_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B05",
+      "page_number": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;\nCăn cứ Luật Thủy sản ngày 21 tháng 11 năm 2017;\nCăn cứ Chỉ thị số 32-CT/TW ngày 10 tháng 4 năm 2024 của Ban Bí thư\nvề tăng cường sự lãnh đạo của Đảng đối với công tác chống khai thác thủy sản\nbất hợp pháp, không báo cáo, không theo quy định và phát triển bền vững\nngành thủy sản;\nCăn cứ Công điện số 34/CĐ-TTg ngày 25 tháng 4 năm 2026 của\nThủ tướng Chính phủ về khắc phục triệt để các tồn tại, hạn chế trong chống\nkhai thác hải sản bất hợp pháp, không báo cáo và không theo quy định;\nCăn cứ Quyết định số 815/QĐ-TTg ngày 07 tháng 5 năm 2026 của\nThủ tướng Chính phủ về kiện toàn Ban Chỉ đạo quốc gia về chống khai thác\nhải sản bất hợp pháp, không báo cáo và không theo quy định và phát triển bền\nvững ngành thủy sản;",
+      "bbox": [
+        99.25,
+        273.84,
+        538.61,
+        538.62
+      ],
+      "reading_order": 4,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B06",
+      "page_number": 1,
+      "text": "Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trường.",
+      "bbox": [
+        127.6,
+        547.22,
+        468.12,
+        562.72
+      ],
+      "reading_order": 5,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B07",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        271.67,
+        582.87,
+        366.17,
+        598.37
+      ],
+      "reading_order": 6,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B08",
+      "page_number": 1,
+      "text": "Điều 1. Ban hành kèm theo Quyết định này “Kế hoạch hành động thực\nhiện các biện pháp khắc phục khuyến nghị của Ủy ban châu Âu (EC) tại đợt\nthanh tra lần thứ 5 về chống khai thác hải sản bất hợp pháp, không báo cáo và\nkhông theo quy định (IUU)” (sau đây gọi tắt là Kế hoạch hành động).",
+      "bbox": [
+        99.25,
+        609.57,
+        538.6,
+        673.36
+      ],
+      "reading_order": 7,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B09",
+      "page_number": 1,
+      "text": "Điều 2. Tổ chức thực hiện",
+      "bbox": [
+        127.6,
+        679.96,
+        281.29,
+        695.46
+      ],
+      "reading_order": 8,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B10",
+      "page_number": 1,
+      "text": "1. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố ven\nbiển, có tàu cá căn cứ chức năng, nhiệm vụ, quyền hạn được giao tổ chức triển\nkhai Kế hoạch bảo đảm quyết liệt, đồng bộ, thực chất, đúng tiến độ và chịu\ntrách nhiệm toàn diện về kết quả thực hiện.",
+      "bbox": [
+        99.25,
+        702.06,
+        538.61,
+        765.86
+      ],
+      "reading_order": 9,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B11",
+      "page_number": 2,
+      "text": "2. Giao Bộ Nông nghiệp và Môi trường (Cơ quan thường trực Ban Chỉ\nđạo quốc gia về IUU) giúp Chính phủ, Thủ tướng Chính phủ thường xuyên\nkiểm tra, giám sát, hướng dẫn, đôn đốc việc thực hiện Kế hoạch; định kỳ, đột\nxuất tổng hợp, báo cáo đánh giá kết quả thực hiện và kịp thời đề xuất Thủ tướng\nChính phủ, Trưởng Ban Chỉ đạo quốc gia về IUU xem xét, chỉ đạo xử lý các\nkhó khăn, vướng mắc trong công tác chống khai thác IUU và trách nhiệm của\ncác bộ, ngành, địa phương có liên quan không hoàn thành chức trách, nhiệm vụ\nđược giao.",
+      "bbox": [
+        99.25,
+        71.5,
+        538.61,
+        199.69
+      ],
+      "reading_order": 10,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B12",
+      "page_number": 2,
+      "text": "3. Kinh phí thực hiện Kế hoạch hành động được bảo đảm từ nguồn ngân\nsách nhà nước theo phân cấp ngân sách hiện hành, nguồn kinh phí lồng ghép\ntrong các chương trình, đề án, nhiệm vụ có liên quan và các nguồn kinh phí hợp\npháp khác. Các bộ, ngành, địa phương chủ động bố trí nguồn lực, nhân lực và\nđiều kiện cần thiết, không để chậm tiến độ do thiếu kinh phí hoặc thiếu tổ chức\nthực hiện.",
+      "bbox": [
+        99.25,
+        206.29,
+        538.61,
+        302.28
+      ],
+      "reading_order": 11,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B13",
+      "page_number": 2,
+      "text": "Điều 3. Hiệu lực thi hành\nQuyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "bbox": [
+        127.6,
+        308.88,
+        466.26,
+        346.48
+      ],
+      "reading_order": 12,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B14",
+      "page_number": 2,
+      "text": "Điều 4. Trách nhiệm thi hành\nBộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các\ntỉnh, thành phố ven biển, có tàu cá, các thành viên Ban Chỉ đạo quốc gia về\nIUU, Thủ trưởng các cơ quan, đơn vị và tổ chức, cá nhân có liên quan chịu\ntrách nhiệm thi hành Quyết định này.",
+      "bbox": [
+        99.25,
+        353.08,
+        538.6,
+        438.98
+      ],
+      "reading_order": 13,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B15",
+      "page_number": 2,
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Quốc hội;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- Các thành viên Ban Chỉ đạo quốc gia về IUU;\n- VPCP: BTCN, các PCN, Trợ lý TTg,\ncác Vụ, Cục, Công báo;\n- Lưu: VT, NN (2).",
+      "bbox": [
+        106.65,
+        459.29,
+        351.66,
+        686.46
+      ],
+      "reading_order": 14,
+      "region": "recipients_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B16",
+      "page_number": 2,
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nHồ Quốc Dũng",
+      "bbox": [
+        406.2,
+        459.38,
+        522.64,
+        606.82
+      ],
+      "reading_order": 15,
+      "region": "signatory_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B17",
+      "page_number": 2,
+      "text": "- Tỉnh ủy, thành ủy, HĐND, UBND các tỉnh, TP ven biển, có tàu cá;",
+      "bbox": [
+        106.65,
+        510.99,
+        376.78,
+        523.17
+      ],
+      "reading_order": 16,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    }
+  ]
+}

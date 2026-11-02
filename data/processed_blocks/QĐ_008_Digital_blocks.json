@@ -1,0 +1,498 @@
+{
+  "doc_id": "QĐ_008_Digital",
+  "file_path": "data/raw/digital_pdf/QĐ_008_Digital.pdf",
+  "is_scanned": false,
+  "total_pages": 4,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "page_number": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        102.53,
+        61.75,
+        546.7,
+        76.14
+      ],
+      "reading_order": 0,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B02",
+      "page_number": 1,
+      "text": "___________\nSố: 1508/QĐ-TTg",
+      "bbox": [
+        133.7,
+        76.77,
+        229.4,
+        119.74
+      ],
+      "reading_order": 1,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B03",
+      "page_number": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc\n_____________________________________\nHà Nội, ngày 07 tháng 8 năm 2026",
+      "bbox": [
+        312.32,
+        76.75,
+        509.88,
+        124.44
+      ],
+      "reading_order": 2,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B04",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH\nBan hành Danh mục trang thiết bị bảo đảm cho huấn luyện, diễn tập,\nứng phó, khắc phục hậu quả trong tình trạng khẩn cấp\n_____________",
+      "bbox": [
+        118.86,
+        168.64,
+        533.14,
+        227.11
+      ],
+      "reading_order": 3,
+      "region": "title_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B05",
+      "page_number": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ\nCăn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Phòng thủ dân sự ngày 20 tháng 6 năm 2023; Luật sửa đổi,\nbổ sung một số điều của 11 luật về quân sự, quốc phòng ngày 27 tháng 6\nnăm 2025;\nCăn cứ Luật Tình trạng khẩn cấp ngày 03 tháng 12 năm 2025;",
+      "bbox": [
+        99.25,
+        259.48,
+        552.54,
+        404.78
+      ],
+      "reading_order": 4,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B06",
+      "page_number": 1,
+      "text": "Theo đề nghị của Bộ trưởng Bộ Quốc phòng.",
+      "bbox": [
+        127.6,
+        420.13,
+        380.29,
+        435.63
+      ],
+      "reading_order": 5,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B07",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        278.75,
+        459.68,
+        373.25,
+        475.17
+      ],
+      "reading_order": 6,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B08",
+      "page_number": 1,
+      "text": "Chương I\nQUY ĐỊNH CHUNG",
+      "bbox": [
+        262.61,
+        495.32,
+        389.39,
+        526.92
+      ],
+      "reading_order": 7,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B09",
+      "page_number": 1,
+      "text": "Điều 1. Phạm vi điều chỉnh\nQuyết định này ban hành Danh mục trang thiết bị bảo đảm cho huấn luyện,\ndiễn tập, ứng phó, khắc phục hậu quả trong tình trạng khẩn cấp quy định tại\nkhoản 2 Điều 29 Luật Tình trạng khẩn cấp.",
+      "bbox": [
+        99.25,
+        546.42,
+        552.74,
+        629.46
+      ],
+      "reading_order": 8,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B10",
+      "page_number": 1,
+      "text": "Điều 2. Đối tượng áp dụng",
+      "bbox": [
+        127.6,
+        644.47,
+        285.35,
+        659.97
+      ],
+      "reading_order": 9,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B11",
+      "page_number": 1,
+      "text": "1. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố.",
+      "bbox": [
+        127.6,
+        674.98,
+        481.04,
+        690.48
+      ],
+      "reading_order": 10,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B12",
+      "page_number": 1,
+      "text": "2. Cơ quan, tổ chức, đơn vị và cá nhân có liên quan đến việc bảo đảm, quản\nlý, sử dụng trang thiết bị phục vụ huấn luyện, diễn tập, ứng phó, khắc phục hậu\nquả trong tình trạng khẩn cấp.",
+      "bbox": [
+        99.25,
+        705.5,
+        552.75,
+        758.02
+      ],
+      "reading_order": 11,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B13",
+      "page_number": 2,
+      "text": "Chương II\nDANH MỤC VÀ QUẢN LÝ, SỬ DỤNG TRANG THIẾT BỊ\nBẢO ĐẢM CHO HUẤN LUYỆN, DIỄN TẬP, ỨNG PHÓ,\nKHẮC PHỤC HẬU QUẢ TRONG TÌNH TRẠNG KHẨN CẤP",
+      "bbox": [
+        135.83,
+        61.15,
+        516.17,
+        124.94
+      ],
+      "reading_order": 12,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B14",
+      "page_number": 2,
+      "text": "Điều 3. Danh mục trang thiết bị bảo đảm cho huấn luyện, diễn tập, ứng\nphó, khắc phục hậu quả trong tình trạng khẩn cấp",
+      "bbox": [
+        99.25,
+        143.29,
+        552.74,
+        174.89
+      ],
+      "reading_order": 13,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B15",
+      "page_number": 2,
+      "text": "1. Danh mục trang thiết bị đặc thù bảo đảm cho huấn luyện, diễn tập, ứng\nphó, khắc phục hậu quả trong tình trạng khẩn cấp được xác định theo tính năng,\ncông dụng và chưa được quy định trong các danh mục trang thiết bị chuyên\nngành (chi tiết theo Phụ lục I Quyết định này).",
+      "bbox": [
+        99.25,
+        187.49,
+        552.75,
+        260.94
+      ],
+      "reading_order": 14,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B16",
+      "page_number": 2,
+      "text": "2. Danh mục nhóm trang thiết bị dùng chung Thủ tướng Chính phủ đã quy\nđịnh là một bộ phận của nguồn trang thiết bị bảo đảm thực hiện nhiệm vụ trong\ntình trạng khẩn cấp, gồm: Danh mục trang bị phòng thủ dân sự ban hành theo\nQuyết định số 371/QĐ-TTg ngày 16 tháng 3 năm 2021 của Thủ tướng Chính\nphủ; Danh mục vật tư, phương tiện, trang thiết bị chuyên dùng phòng, chống\nthiên tai ban hành theo Quyết định số 20/2021/QĐ-TTg ngày 03 tháng 6 năm\n2021 của Thủ tướng Chính phủ (chi tiết theo Phụ lục IIQuyết định này).",
+      "bbox": [
+        99.25,
+        276.76,
+        552.75,
+        408.17
+      ],
+      "reading_order": 15,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B17",
+      "page_number": 2,
+      "text": "Điều 4. Nguyên tắc quản lý, sử dụng trang thiết bị bảo đảm cho huấn\nluyện, diễn tập, ứng phó, khắc phục hậu quả trong tình trạng khẩn cấp",
+      "bbox": [
+        99.25,
+        423.99,
+        552.75,
+        455.58
+      ],
+      "reading_order": 16,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B18",
+      "page_number": 2,
+      "text": "1. Việc bảo đảm trang thiết bị phục vụ cho huấn luyện, diễn tập, ứng phó,\nkhắc phục hậu quả trong tình trạng khẩn cấp phải căn cứ chức năng, nhiệm vụ,\nkế hoạch, phương án huấn luyện, diễn tập, ứng phó, khắc phục hậu quả trong\ntình trạng khẩn cấp và khả năng cân đối nguồn lực của bộ, ngành, địa phương.\nKhông đầu tư, mua sắm trùng lặp trang thiết bị đã được bảo đảm theo danh\nmục trang thiết bị dùng chung.",
+      "bbox": [
+        99.25,
+        468.18,
+        552.65,
+        580.27
+      ],
+      "reading_order": 17,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B19",
+      "page_number": 2,
+      "text": "2. Việc xác định chủng loại, tính năng, tiêu chuẩn và tổ chức đầu tư, mua\nsắm, quản lý, sử dụng, bảo quản, bảo dưỡng, sửa chữa trang thiết bị bảo đảm\ncho huấn luyện, diễn tập, ứng phó, khắc phục hậu quả trong tình trạng khẩn cấp\nthực hiện theo quy định pháp luật về quản lý, sử dụng tài sản công, ngân sách\nnhà nước, đầu tư công, đấu thầu và pháp luật chuyên ngành có liên quan.",
+      "bbox": [
+        99.25,
+        596.09,
+        552.74,
+        688.86
+      ],
+      "reading_order": 18,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B20",
+      "page_number": 2,
+      "text": "3. Việc lập kế hoạch bảo đảm, bố trí, điều phối, huy động và sử dụng trang\nthiết bị phục vụ cho huấn luyện, diễn tập, ứng phó, khắc phục hậu quả trong tình\ntrạng khẩn cấp thực hiện theo pháp luật về tình trạng khẩn cấp, phòng thủ dân\nsự, phòng chống thiên tai và pháp luật khác có liên quan.",
+      "bbox": [
+        99.25,
+        704.68,
+        552.74,
+        778.14
+      ],
+      "reading_order": 19,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B21",
+      "page_number": 3,
+      "text": "4. Trường hợp danh mục nhóm trang thiết bị quy định theo khoản 2 Điều 3\nQuyết định này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo danh mục\nnhóm trang thiết bị được sửa đổi, bổ sung hoặc thay thế đó.\nChương III\nTRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC",
+      "bbox": [
+        99.25,
+        61.15,
+        552.75,
+        168.7
+      ],
+      "reading_order": 20,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B22",
+      "page_number": 3,
+      "text": "Điều 5. Bộ Quốc phòng",
+      "bbox": [
+        127.6,
+        181.3,
+        265.68,
+        196.79
+      ],
+      "reading_order": 21,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B23",
+      "page_number": 3,
+      "text": "1. Chủ trì, phối hợp với các bộ, cơ quan ngang bộ và Ủy ban nhân dân các\ntỉnh, thành phố tổ chức theo dõi, tổ chức thực hiện Quyết định này.",
+      "bbox": [
+        99.25,
+        209.4,
+        552.75,
+        243.41
+      ],
+      "reading_order": 22,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B24",
+      "page_number": 3,
+      "text": "2. Tổng hợp, đề xuất điều chỉnh, bổ sung danh mục trang thiết bị phục\nvụ huấn luyện, diễn tập, ứng phó, khắc phục hậu quả trong tình trạng khẩn\ncấp của các bộ, cơ quan ngang bộ, địa phương, báo cáo Thủ tướng Chính phủ\nxem xét, quyết định.",
+      "bbox": [
+        99.25,
+        258.42,
+        552.56,
+        329.46
+      ],
+      "reading_order": 23,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B25",
+      "page_number": 3,
+      "text": "3. Chủ trì, phối hợp với Bộ Tài chính và các bộ, cơ quan ngang bộ ban\nhành danh mục chi tiết hàng dự trữ quốc gia bảo đảm cho huấn luyện, diễn tập,\nứng phó, khắc phục hậu quả trong tình trạng khẩn cấp trong Bộ Quốc phòng.",
+      "bbox": [
+        99.25,
+        344.47,
+        552.74,
+        397.0
+      ],
+      "reading_order": 24,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B26",
+      "page_number": 3,
+      "text": "Điều 6. Bộ Tài chính\nChủ trì, phối hợp với Bộ Quốc phòng, các bộ, cơ quan ngang bộ và Ủy ban\nnhân dân các tỉnh, thành phố trình cấp có thẩm quyền bố trí ngân sách nhà nước\nđể thực hiện nhiệm vụ đầu tư, mua sắm trang thiết bị phục vụ huấn luyện, diễn\ntập, ứng phó, khắc phục hậu quả trong tình trạng khẩn cấp.",
+      "bbox": [
+        99.25,
+        412.01,
+        552.74,
+        513.56
+      ],
+      "reading_order": 25,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B27",
+      "page_number": 3,
+      "text": "Điều 7. Các bộ, cơ quan ngang bộ và Ủy ban nhân dân các tỉnh, thành phố",
+      "bbox": [
+        127.6,
+        529.38,
+        542.64,
+        544.88
+      ],
+      "reading_order": 26,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B28",
+      "page_number": 3,
+      "text": "1. Căn cứ Quyết định này, tiến hành rà soát, ban hành chi tiết tiêu chuẩn kỹ\nthuật trang thiết bị huấn luyện, diễn tập, ứng phó, khắc phục hậu quả trong tình\ntrạng khẩn cấp theo chức năng, phạm vi quản lý được giao.",
+      "bbox": [
+        99.25,
+        557.48,
+        552.75,
+        610.01
+      ],
+      "reading_order": 27,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B29",
+      "page_number": 3,
+      "text": "2. Bố trí kinh phí thực hiện kế hoạch đầu tư, mua sắm, quản lý, sử dụng\ntrang thiết bị huấn luyện, diễn tập, ứng phó, khắc phục hậu quả trong tình trạng\nkhẩn cấp theo quy định pháp luật về quản lý, sử dụng tài sản công, ngân sách\nnhà nước, đầu tư công, đấu thầu và pháp luật có liên quan.",
+      "bbox": [
+        99.25,
+        625.02,
+        552.75,
+        696.06
+      ],
+      "reading_order": 28,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B30",
+      "page_number": 3,
+      "text": "3. Trong quá trình tổ chức thực hiện, kịp thời đề xuất điều chỉnh, bổ sung\ndanh mục trang thiết bị phục vụ huấn luyện, diễn tập, ứng phó, khắc phục hậu\nquả trong tình trạng khẩn cấp, báo cáo Thủ tướng Chính phủ (qua Bộ Quốc\nphòng) để xem xét, quyết định.",
+      "bbox": [
+        99.25,
+        711.07,
+        552.75,
+        782.11
+      ],
+      "reading_order": 29,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B31",
+      "page_number": 4,
+      "text": "Chương IV\nĐIỀU KHOẢN THI HÀNH",
+      "bbox": [
+        242.96,
+        61.15,
+        409.05,
+        92.74
+      ],
+      "reading_order": 30,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B32",
+      "page_number": 4,
+      "text": "Điều 8. Hiệu lực thi hành\nQuyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "bbox": [
+        127.6,
+        105.34,
+        466.26,
+        151.35
+      ],
+      "reading_order": 31,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B33",
+      "page_number": 4,
+      "text": "Điều 9. Trách nhiệm thi hành\nBộ trưởng Bộ Quốc phòng, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ\ntịch Ủy ban nhân dân các tỉnh, thành phố và cơ quan, tổ chức, cá nhân có liên\nquan chịu trách nhiệm thi hành Quyết định này.",
+      "bbox": [
+        99.25,
+        167.98,
+        552.74,
+        243.77
+      ],
+      "reading_order": 32,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B34",
+      "page_number": 4,
+      "text": "Nơi nhận:\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố trực thuộc trung ương;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- Ban Chỉ đạo Phòng thủ dân sự quốc gia;\n- VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục,\nđơn vị trực thuộc, Công báo;\n- Lưu: VT, NC (2).",
+      "bbox": [
+        100.36,
+        272.39,
+        354.01,
+        500.71
+      ],
+      "reading_order": 33,
+      "region": "recipients_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B35",
+      "page_number": 4,
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nPhan Văn Giang",
+      "bbox": [
+        403.51,
+        272.47,
+        519.94,
+        422.33
+      ],
+      "reading_order": 34,
+      "region": "signatory_region",
+      "ocr_confidence": 1.0
+    }
+  ]
+}

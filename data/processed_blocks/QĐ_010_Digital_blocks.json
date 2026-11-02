@@ -1,0 +1,176 @@
+{
+  "doc_id": "QĐ_010_Digital",
+  "file_path": "data/raw/digital_pdf/QĐ_010_Digital.pdf",
+  "is_scanned": false,
+  "total_pages": 2,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "page_number": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        94.58,
+        74.95,
+        543.2,
+        89.35
+      ],
+      "reading_order": 0,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B02",
+      "page_number": 1,
+      "text": "___________\nSố: 1830/QĐ-TTg",
+      "bbox": [
+        125.75,
+        89.97,
+        221.45,
+        134.19
+      ],
+      "reading_order": 1,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B03",
+      "page_number": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc\n______________________________________\nHà Nội, ngày 22 tháng 9 năm 2026",
+      "bbox": [
+        308.82,
+        89.95,
+        506.38,
+        137.64
+      ],
+      "reading_order": 2,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B04",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH\nBan hành Kế hoạch triển khai nhiệm vụ kết nối ứng dụng định danh\nquốc gia VNeID với hệ thống định danh điện tử của các nước ASEAN\n______________\nTHỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        124.01,
+        163.63,
+        514.23,
+        259.58
+      ],
+      "reading_order": 3,
+      "region": "title_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B05",
+      "page_number": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024;\nCăn Luật Bảo vệ dữ liệu cá nhân ngày 26 tháng 6 năm 2025;\nCăn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ\nChính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển\nđổi số quốc gia;\nCăn cứ Thông báo số 25-TB/CQTTBCĐ ngày 11 tháng 7 năm 2026 của\nCơ quan Thường trực Ban Chỉ đạo Trung ương về phát triển khoa học, công\nnghệ, đổi mới sáng tạo và chuyển đổi số về kết luận của đồng chí Tổng Bí thư,\nChủ tịch nước Tô Lâm, Trưởng Ban Chỉ đạo Trung ương tại Phiên họp chuyên\nđề về chuyển đổi số trong hệ thống chính trị;\nCăn cứ Kế hoạch số 05-KH/BCĐTW ngày 11 tháng 7 năm 2026 của Ban\nChỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và\nchuyển đổi số về Kế hoạch hành động 100 ngày xử lý các điểm nghẽn về chuyển\nđổi số trong hệ thống chính trị;\nCăn cứ Quyết định số 88/QĐ-BCĐCP ngày 29 tháng 7 năm 2026 của\nBan Chỉ đạo Chính phủ về Phát triển khoa học, công nghệ, đổi mới sáng tạo,\nchuyển đổi số và Đề án 06 ban hành Kế hoạch hành động của Ban Chỉ đạo\ncủa Chính phủ triển khai thực hiện Thông báo số 24-TB/CQTTBCĐ, Thông\nbáo số 25-TB/CQTTBCĐ và Kế hoạch số 05-KH/BCĐTW;\nCăn cứ Nghị định 165/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của\nChính phủ về Quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu;",
+      "bbox": [
+        99.25,
+        276.8,
+        538.61,
+        696.79
+      ],
+      "reading_order": 4,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B06",
+      "page_number": 1,
+      "text": "Theo đề nghị của Bộ trưởng Bộ Công an.",
+      "bbox": [
+        127.6,
+        709.8,
+        359.3,
+        725.3
+      ],
+      "reading_order": 5,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B07",
+      "page_number": 2,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        271.67,
+        94.5,
+        366.17,
+        109.99
+      ],
+      "reading_order": 6,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B08",
+      "page_number": 2,
+      "text": "Điều 1. Ban hành kèm theo Quyết định này “Kế hoạch triển khai nhiệm\nvụ kết nối ứng dụng định danh quốc gia VNeID với hệ thống định danh điện tử\ncủa các nước ASEAN”.",
+      "bbox": [
+        99.25,
+        122.34,
+        538.61,
+        170.04
+      ],
+      "reading_order": 7,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B09",
+      "page_number": 2,
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "bbox": [
+        127.6,
+        176.64,
+        511.76,
+        192.14
+      ],
+      "reading_order": 8,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B10",
+      "page_number": 2,
+      "text": "Điều 3. Bộ trưởng các Bộ: Công an; Ngoại giao; Khoa học và Công nghệ;\nThủ trưởng các cơ quan, tổ chức và đơn vị có liên quan chịu trách nhiệm thi\nhành Quyết định này.",
+      "bbox": [
+        99.25,
+        198.74,
+        538.61,
+        246.44
+      ],
+      "reading_order": 9,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B11",
+      "page_number": 2,
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- VPCP: BTCN, các PCN, Trợ lý TTg,\ncác Vụ, Cục, Công báo;\n- Lưu: VT, CĐS (2).",
+      "bbox": [
+        101.25,
+        271.79,
+        323.2,
+        449.51
+      ],
+      "reading_order": 10,
+      "region": "recipients_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B12",
+      "page_number": 2,
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nHồ Quốc Dũng",
+      "bbox": [
+        402.68,
+        271.87,
+        519.12,
+        419.32
+      ],
+      "reading_order": 11,
+      "region": "signatory_region",
+      "ocr_confidence": 1.0
+    }
+  ]
+}

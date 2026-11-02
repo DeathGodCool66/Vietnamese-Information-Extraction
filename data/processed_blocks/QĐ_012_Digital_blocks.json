@@ -1,0 +1,176 @@
+{
+  "doc_id": "QĐ_012_Digital",
+  "file_path": "data/raw/digital_pdf/QĐ_012_Digital.pdf",
+  "is_scanned": false,
+  "total_pages": 1,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "page_number": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        96.6,
+        45.9,
+        522.83,
+        60.29
+      ],
+      "reading_order": 0,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B02",
+      "page_number": 1,
+      "text": "_______________\nSố: 1956/QĐ-TTg",
+      "bbox": [
+        127.78,
+        60.92,
+        223.47,
+        106.29
+      ],
+      "reading_order": 1,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B03",
+      "page_number": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc\n_________________________________________________________\nHà Nội, ngày 09 tháng 10 năm 2026",
+      "bbox": [
+        292.95,
+        60.9,
+        497.5,
+        108.59
+      ],
+      "reading_order": 2,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B04",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH\nBan hành Kế hoạch triển khai thực hiện Thông báo số 156-TB/VPTW\nngày 26 tháng 8 năm 2026 của Văn phòng Trung ương Đảng thông báo\ný kiến chỉ đạo của đồng chí Tổng Bí thư, Chủ tịch nước Tô Lâm làm việc với\nBộ Văn hoá, Thể thao và Du lịch về công tác bảo tồn, bảo tàng\n_____________________\nTHỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        97.62,
+        130.39,
+        531.97,
+        244.78
+      ],
+      "reading_order": 3,
+      "region": "header_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B05",
+      "page_number": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Di sản văn hoá ngày 23 tháng 11 năm 2024;\nCăn cứ Thông báo số 156-TB/VPTW ngày 26 tháng 8 năm 2026 của Văn phòng\nTrung ương Đảng thông báo ý kiến chỉ đạo của đồng chí Tổng Bí thư, Chủ tịch nước\nTô Lâm làm việc với Bộ Văn hoá, Thể thao và Du lịch về công tác bảo tồn, bảo tàng;",
+      "bbox": [
+        90.7,
+        252.53,
+        539.01,
+        340.43
+      ],
+      "reading_order": 4,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B06",
+      "page_number": 1,
+      "text": "Theo đề nghị của Bộ trưởng Bộ Văn hoá, Thể thao và Du lịch tại Tờ trình\nsố 544/TTr-BVHTTDL ngày 19 tháng 9 năm 2026.",
+      "bbox": [
+        90.7,
+        345.03,
+        538.59,
+        376.62
+      ],
+      "reading_order": 5,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B07",
+      "page_number": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        267.4,
+        384.13,
+        361.9,
+        399.62
+      ],
+      "reading_order": 6,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B08",
+      "page_number": 1,
+      "text": "Điều 1. Ban hành kèm theo Quyết định này Kế hoạch triển khai thực hiện Thông\nbáo số 156-TB/VPTW ngày 26 tháng 8 năm 2026 của Văn phòng Trung ương Đảng\nthông báo ý kiến chỉ đạo của đồng chí Tổng Bí thư, Chủ tịch nước Tô Lâm làm việc\nvới Bộ Văn hoá, Thể thao và Du lịch về công tác bảo tồn, bảo tàng.",
+      "bbox": [
+        90.7,
+        406.22,
+        539.01,
+        470.02
+      ],
+      "reading_order": 7,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B09",
+      "page_number": 1,
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "bbox": [
+        119.05,
+        476.62,
+        503.21,
+        492.12
+      ],
+      "reading_order": 8,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B10",
+      "page_number": 1,
+      "text": "Điều 3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân\ndân các tỉnh, thành phố và Thủ trưởng các cơ quan, đơn vị có liên quan chịu\ntrách nhiệm thi hành Quyết định này.",
+      "bbox": [
+        90.7,
+        498.72,
+        538.41,
+        546.41
+      ],
+      "reading_order": 9,
+      "region": "body_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B11",
+      "page_number": 1,
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Văn hóa và Xã hội của Quốc hội;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- VPCP: BTCN, các PCN, Trợ lý TTg,\ncác Vụ, Cục, Công báo;\n- Lưu: VT, KGVX (2).",
+      "bbox": [
+        97.41,
+        554.08,
+        343.11,
+        782.4
+      ],
+      "reading_order": 10,
+      "region": "recipients_region",
+      "ocr_confidence": 1.0
+    },
+    {
+      "block_id": "B12",
+      "page_number": 1,
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nPhạm Thị Thanh Trà",
+      "bbox": [
+        380.72,
+        554.17,
+        509.48,
+        701.61
+      ],
+      "reading_order": 11,
+      "region": "signatory_region",
+      "ocr_confidence": 1.0
+    }
+  ]
+}
