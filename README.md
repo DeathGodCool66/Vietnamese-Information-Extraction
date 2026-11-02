@@ -1,3 +1,5 @@
+## Để tránh tình trạng 2 người cùng sửa một file rồi đè lên nhau, nguyên tắc là KHÔNG COMMIT THẲNG VÀO NHÁNH main.
+
 ## 1. Cấu trúc Thư mục Dự án
 
 ```text
