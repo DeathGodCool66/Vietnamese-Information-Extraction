@@ -1,31 +1,34 @@
 ## Để tránh tình trạng 2 người cùng sửa một file rồi đè lên nhau, nguyên tắc là KHÔNG COMMIT THẲNG VÀO NHÁNH main.
 
-## 1. Cấu trúc Thư mục Dự án
+## 1. Cấu trúc khởi đầu
+
+Thiết kế dữ liệu nằm trong [design.md](docs/design.md). Khung code hiện gồm:
 
 ```text
-Project/
-├── .venv/                            # Môi trường ảo Python (không đẩy lên Git)
-├── data/
-│   ├── raw/
-│   │   ├── digital_pdf/              # Chứa ~25 văn bản PDF điện tử
-│   │   └── scanned_pdf/              # Chứa ~25 văn bản PDF scan / ảnh chụp
-│   ├── processed_blocks/             # Lưu JSON đầu ra của Module 1 (SpatialBlocks)
-│   └── ground_truth/                 # Lưu 50 tệp JSON nhãn chuẩn dùng để đánh giá
-├── docs/
-│   ├── 01_input_and_data_contract.md # Đặc tả đầu vào Nghị định 30 & Data Contract
-│   ├── 02_module_architecture_design.md # Thiết kế chi tiết giải thuật 4 Module
-│   └── 03_prompt_specification.md    # Đặc tả System/User Prompt cho M3 & Baseline 1
-├── src/
+src/
+├── __init__.py
+├── models.py
+├── main.py
+├── m1_document_processing/
 │   ├── __init__.py
-│   ├── schemas.py                    # Data Contract (Pydantic)
-│   ├── m1_document_processing/       # Mã nguồn Module 1
-│   ├── m2_semantic_retriever/        # Mã nguồn Module 2
-│   ├── m3_llm_extractor/             # Mã nguồn Module 3
-│   ├── m4_grounding_verifier/        # Mã nguồn Module 4
-│   └── baselines/                    # Mã nguồn Baseline 1 (OCR + Full-Context LLM)
-├── requirements.txt                  # Danh sách thư viện phụ thuộc (chưa cần import, nào hiện thực thử rồi chạy sau)
-└── README.md                         # Tài liệu hướng dẫn dự án
+│   └── processor.py
+├── m2_semantic_retriever/
+│   ├── __init__.py
+│   └── retriever.py
+├── m3_llm_extractor/
+│   ├── __init__.py
+│   └── extractor.py
+└── m4_grounding_verifier/
+    ├── __init__.py
+    └── validator.py
 ```
+
+- models.py chứa các model Pydantic dùng chung; M1 có lines và retrieval_units dạng dict id → object.
+- Mỗi module có một file chứa hàm xử lý và __init__.py rỗng; tạm thời không có main.py riêng.
+- src/main.py điều phối toàn bộ pipeline bằng lời gọi hàm trực tiếp.
+- Các file __init__.py để rỗng, đánh dấu package và hỗ trợ import; không cần thêm logic vào đó.
+- Chưa tách contracts.py hoặc interfaces.py. Kiểm tra liên đối tượng và thuật toán module vẫn là TODO.
+- Data, proposal và các tài liệu hiện có được giữ nguyên.
 
 ## 2. Cài môi trường ảo
 * **Tạo môi trường ảo:**
