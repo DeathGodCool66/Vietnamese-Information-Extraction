@@ -1,0 +1,743 @@
+{
+  "document_id": "QĐ_002_Digital",
+  "total_pages": 1,
+  "lines": {
+    "p1_l1": {
+      "id": "p1_l1",
+      "page": 1,
+      "text": "ỦY BAN NHÂN DÂN",
+      "bbox": [
+        0.1768,
+        0.0672,
+        0.3824,
+        0.0843
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l2": {
+      "id": "p1_l2",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4525,
+        0.0672,
+        0.9077,
+        0.0843
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l3": {
+      "id": "p1_l3",
+      "page": 1,
+      "text": "TỈNH NINH BÌNH",
+      "bbox": [
+        0.1898,
+        0.0847,
+        0.3694,
+        0.1017
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l4": {
+      "id": "p1_l4",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5363,
+        0.0849,
+        0.8241,
+        0.1033
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "Ninh Bình, ngày 19 tháng 10 năm 2026",
+      "bbox": [
+        0.5094,
+        0.1192,
+        0.8921,
+        0.1376
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "Số: 132 /2026/QĐ-UBND",
+      "bbox": [
+        0.1473,
+        0.1199,
+        0.4118,
+        0.1387
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l7": {
+      "id": "p1_l7",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH",
+      "bbox": [
+        0.4602,
+        0.1598,
+        0.6111,
+        0.1782
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Bãi bỏ Quyết định số 74/2025/QĐ-UBND ngày 19 tháng 8 năm 2025",
+      "bbox": [
+        0.197,
+        0.1789,
+        0.8744,
+        0.1973
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l9": {
+      "id": "p1_l9",
+      "page": 1,
+      "text": "của Ủy ban nhân dân tỉnh Ninh Bình ban hành Quy định chức năng,",
+      "bbox": [
+        0.195,
+        0.198,
+        0.8822,
+        0.2164
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trường Cao đẳng",
+      "bbox": [
+        0.2273,
+        0.2171,
+        0.8441,
+        0.2356
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "nghề Hà Nam trực thuộc Ủy ban nhân dân tỉnh Ninh Bình",
+      "bbox": [
+        0.2434,
+        0.2363,
+        0.8278,
+        0.2547
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+      "bbox": [
+        0.2024,
+        0.2781,
+        0.8233,
+        0.2965
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "Căn cứ Nghị định số 299/2026/NĐ-CP quy định tổ chức đơn vị sự nghiệp",
+      "bbox": [
+        0.2024,
+        0.3031,
+        0.9285,
+        0.3215
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "công lập;",
+      "bbox": [
+        0.1429,
+        0.3232,
+        0.2323,
+        0.3417
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "Theo đề nghị của Giám đốc Sở Nội vụ;",
+      "bbox": [
+        0.2024,
+        0.3482,
+        0.5688,
+        0.3666
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "Ủy ban nhân dân ban hành Quyết định bãi bỏ quyết định số 74/2025/QĐ-",
+      "bbox": [
+        0.2024,
+        0.3731,
+        0.9285,
+        0.3915
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "UBND ngày 19 tháng 8 năm 2025 của Ủy ban nhân dân tỉnh Ninh Bình ban hành",
+      "bbox": [
+        0.1429,
+        0.3933,
+        0.9285,
+        0.4117
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trường Cao đẳng",
+      "bbox": [
+        0.1429,
+        0.4135,
+        0.9285,
+        0.4319
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "nghề Hà Nam trực thuộc Ủy ban nhân dân tỉnh Ninh Bình.",
+      "bbox": [
+        0.1429,
+        0.4337,
+        0.6951,
+        0.4521
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "Điều 1. Bãi bỏ toàn bộ Quyết định",
+      "bbox": [
+        0.2024,
+        0.4586,
+        0.5433,
+        0.477
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "Bãi bỏ toàn bộ Quyết định số 74/2025/QĐ-UBND ngày 19 tháng 8 năm",
+      "bbox": [
+        0.2024,
+        0.4836,
+        0.9285,
+        0.502
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "2025 của Ủy ban nhân dân tỉnh Ninh Bình ban hành Quy định chức năng, nhiệm",
+      "bbox": [
+        0.1429,
+        0.5038,
+        0.9285,
+        0.5222
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "vụ, quyền hạn và cơ cấu tổ chức của Trường Cao đẳng nghề Hà Nam trực thuộc",
+      "bbox": [
+        0.1429,
+        0.524,
+        0.9285,
+        0.5424
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "Ủy ban nhân dân tỉnh Ninh Bình.",
+      "bbox": [
+        0.1429,
+        0.5441,
+        0.4557,
+        0.5626
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "Điều 2. Điều khoản thi hành",
+      "bbox": [
+        0.2024,
+        0.5691,
+        0.4845,
+        0.5875
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "Quyết định này có hiệu lực thi hành kể từ ngày 19 tháng 10 năm 2026.",
+      "bbox": [
+        0.2024,
+        0.594,
+        0.8666,
+        0.6124
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "Điều 3. Tổ chức thực hiện",
+      "bbox": [
+        0.2024,
+        0.619,
+        0.4605,
+        0.6374
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Hiệu trưởng",
+      "bbox": [
+        0.2024,
+        0.6439,
+        0.9285,
+        0.6623
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "Trường Cao đẳng Kinh tế và Công nghệ tỉnh Ninh Bình, Thủ trưởng các cơ quan,",
+      "bbox": [
+        0.1429,
+        0.6641,
+        0.9285,
+        0.6825
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "đơn vị, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "bbox": [
+        0.1429,
+        0.6843,
+        0.9267,
+        0.7027
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.1519,
+        0.7251,
+        0.2383,
+        0.7409
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "TM. ỦY BAN NHÂN DÂN",
+      "bbox": [
+        0.568,
+        0.7252,
+        0.839,
+        0.7436
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "- Như Điều 3;",
+      "bbox": [
+        0.1519,
+        0.7415,
+        0.2548,
+        0.7559
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "CHỦ TỊCH",
+      "bbox": [
+        0.6386,
+        0.7443,
+        0.7568,
+        0.7628
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "- Vụ Pháp chế, Bộ Nội vụ;",
+      "bbox": [
+        0.1519,
+        0.7565,
+        0.3484,
+        0.771
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "- Cục Kiểm tra văn bản và Tổ chức",
+      "bbox": [
+        0.1519,
+        0.7715,
+        0.4122,
+        0.786
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "thi hành pháp luật, Bộ Tư pháp;",
+      "bbox": [
+        0.1612,
+        0.7865,
+        0.3963,
+        0.801
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "- Ủy ban MTTQ Việt Nam tỉnh;",
+      "bbox": [
+        0.1519,
+        0.8016,
+        0.3888,
+        0.816
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "- Các sở, ban, ngành;",
+      "bbox": [
+        0.1519,
+        0.8166,
+        0.3083,
+        0.831
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "- Các ĐVSN công lập thuộc UBND tỉnh;",
+      "bbox": [
+        0.1519,
+        0.8316,
+        0.4551,
+        0.8461
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "- Cổng thông tin điện tử Chính phủ;",
+      "bbox": [
+        0.1519,
+        0.8466,
+        0.4168,
+        0.8611
+      ],
+      "reading_order": 41,
+      "ocr_confidence": null
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "- Cổng thông tin điện tử tỉnh;",
+      "bbox": [
+        0.1519,
+        0.8617,
+        0.3681,
+        0.8761
+      ],
+      "reading_order": 42,
+      "ocr_confidence": null
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "Nguyễn Thanh Bình",
+      "bbox": [
+        0.5958,
+        0.872,
+        0.7996,
+        0.8904
+      ],
+      "reading_order": 43,
+      "ocr_confidence": null
+    },
+    "p1_l44": {
+      "id": "p1_l44",
+      "page": 1,
+      "text": "- Trung tâm Thông tin - Công báo tỉnh;",
+      "bbox": [
+        0.1519,
+        0.8767,
+        0.4423,
+        0.8911
+      ],
+      "reading_order": 44,
+      "ocr_confidence": null
+    },
+    "p1_l45": {
+      "id": "p1_l45",
+      "page": 1,
+      "text": "- Lưu: VT, VP7.",
+      "bbox": [
+        0.1519,
+        0.8917,
+        0.2743,
+        0.9062
+      ],
+      "reading_order": 45,
+      "ocr_confidence": null
+    },
+    "p1_l46": {
+      "id": "p1_l46",
+      "page": 1,
+      "text": "TC_VP7_TCBM_333",
+      "bbox": [
+        0.1645,
+        0.9064,
+        0.2392,
+        0.913
+      ],
+      "reading_order": 46,
+      "ocr_confidence": null
+    }
+  },
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "ỦY BAN NHÂN DÂN\nTỈNH NINH BÌNH\nSố: 132 /2026/QĐ-UBND",
+      "line_ids": [
+        "p1_l1",
+        "p1_l3",
+        "p1_l6"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nNinh Bình, ngày 19 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l2",
+        "p1_l4",
+        "p1_l5"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "QUYẾT ĐỊNH\nBãi bỏ Quyết định số 74/2025/QĐ-UBND ngày 19 tháng 8 năm 2025\ncủa Ủy ban nhân dân tỉnh Ninh Bình ban hành Quy định chức năng,\nnhiệm vụ, quyền hạn và cơ cấu tổ chức của Trường Cao đẳng\nnghề Hà Nam trực thuộc Ủy ban nhân dân tỉnh Ninh Bình",
+      "line_ids": [
+        "p1_l7",
+        "p1_l8",
+        "p1_l9",
+        "p1_l10",
+        "p1_l11"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;\nCăn cứ Nghị định số 299/2026/NĐ-CP quy định tổ chức đơn vị sự nghiệp\ncông lập;",
+      "line_ids": [
+        "p1_l12",
+        "p1_l13",
+        "p1_l14"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Theo đề nghị của Giám đốc Sở Nội vụ;\nỦy ban nhân dân ban hành Quyết định bãi bỏ quyết định số 74/2025/QĐ-\nUBND ngày 19 tháng 8 năm 2025 của Ủy ban nhân dân tỉnh Ninh Bình ban hành\nQuy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trường Cao đẳng\nnghề Hà Nam trực thuộc Ủy ban nhân dân tỉnh Ninh Bình.",
+      "line_ids": [
+        "p1_l15",
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Điều 1. Bãi bỏ toàn bộ Quyết định",
+      "line_ids": [
+        "p1_l20"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "Bãi bỏ toàn bộ Quyết định số 74/2025/QĐ-UBND ngày 19 tháng 8 năm\n2025 của Ủy ban nhân dân tỉnh Ninh Bình ban hành Quy định chức năng, nhiệm\nvụ, quyền hạn và cơ cấu tổ chức của Trường Cao đẳng nghề Hà Nam trực thuộc\nỦy ban nhân dân tỉnh Ninh Bình.",
+      "line_ids": [
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Điều 2. Điều khoản thi hành",
+      "line_ids": [
+        "p1_l25"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "Quyết định này có hiệu lực thi hành kể từ ngày 19 tháng 10 năm 2026.",
+      "line_ids": [
+        "p1_l26"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "Điều 3. Tổ chức thực hiện",
+      "line_ids": [
+        "p1_l27"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b11": {
+      "id": "p1_b11",
+      "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Hiệu trưởng\nTrường Cao đẳng Kinh tế và Công nghệ tỉnh Ninh Bình, Thủ trưởng các cơ quan,\nđơn vị, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "line_ids": [
+        "p1_l28",
+        "p1_l29",
+        "p1_l30"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b12": {
+      "id": "p1_b12",
+      "text": "Nơi nhận:\n- Như Điều 3;\n- Vụ Pháp chế, Bộ Nội vụ;\n- Cục Kiểm tra văn bản và Tổ chức\nthi hành pháp luật, Bộ Tư pháp;\n- Ủy ban MTTQ Việt Nam tỉnh;\n- Các sở, ban, ngành;\n- Các ĐVSN công lập thuộc UBND tỉnh;\n- Cổng thông tin điện tử Chính phủ;\n- Cổng thông tin điện tử tỉnh;\n- Trung tâm Thông tin - Công báo tỉnh;\n- Lưu: VT, VP7.\nTC_VP7_TCBM_333",
+      "line_ids": [
+        "p1_l31",
+        "p1_l33",
+        "p1_l35",
+        "p1_l36",
+        "p1_l37",
+        "p1_l38",
+        "p1_l39",
+        "p1_l40",
+        "p1_l41",
+        "p1_l42",
+        "p1_l44",
+        "p1_l45",
+        "p1_l46"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b13": {
+      "id": "p1_b13",
+      "text": "TM. ỦY BAN NHÂN DÂN\nCHỦ TỊCH\nNguyễn Thanh Bình",
+      "line_ids": [
+        "p1_l32",
+        "p1_l34",
+        "p1_l43"
+      ],
+      "ocr_confidence": null
+    }
+  }
+}

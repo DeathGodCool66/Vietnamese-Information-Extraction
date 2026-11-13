@@ -1,0 +1,1394 @@
+{
+  "document_id": "QĐ_004_Digital",
+  "total_pages": 3,
+  "lines": {
+    "p1_l1": {
+      "id": "p1_l1",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.1491,
+        0.0849,
+        0.4248,
+        0.1026
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l2": {
+      "id": "p1_l2",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4492,
+        0.0849,
+        0.9223,
+        0.1026
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l3": {
+      "id": "p1_l3",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5503,
+        0.1033,
+        0.8279,
+        0.1211
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l4": {
+      "id": "p1_l4",
+      "page": 1,
+      "text": "Số: 1948/QĐ-TTg",
+      "bbox": [
+        0.2068,
+        0.1402,
+        0.3737,
+        0.1579
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "Hà Nội, ngày 07 tháng 10 năm 2026",
+      "bbox": [
+        0.5234,
+        0.1402,
+        0.8548,
+        0.1579
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH",
+      "bbox": [
+        0.4603,
+        0.1871,
+        0.6112,
+        0.2055
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l7": {
+      "id": "p1_l7",
+      "page": 1,
+      "text": "Về việc thành lập Hội đồng thẩm định nhà nước thẩm định",
+      "bbox": [
+        0.2511,
+        0.2174,
+        0.8207,
+        0.2358
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Báo cáo nghiên cứu tiền khả thi Dự án đầu tư xây dựng",
+      "bbox": [
+        0.2579,
+        0.2384,
+        0.8135,
+        0.2568
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l9": {
+      "id": "p1_l9",
+      "page": 1,
+      "text": "đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên (CT.03),",
+      "bbox": [
+        0.2584,
+        0.2594,
+        0.8136,
+        0.2779
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "đoạn trên địa bàn tỉnh Sơn La",
+      "bbox": [
+        0.3842,
+        0.2805,
+        0.6873,
+        0.2989
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.3928,
+        0.338,
+        0.6787,
+        0.3564
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;",
+      "bbox": [
+        0.2143,
+        0.3768,
+        0.7952,
+        0.3952
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "Căn cứ Luật Đầu tư công ngày 29 tháng 11 năm 2024; Luật sửa đổi, bổ",
+      "bbox": [
+        0.2143,
+        0.4062,
+        0.9047,
+        0.4246
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác",
+      "bbox": [
+        0.1667,
+        0.4272,
+        0.9047,
+        0.4456
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế",
+      "bbox": [
+        0.1667,
+        0.4482,
+        0.9047,
+        0.4666
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công",
+      "bbox": [
+        0.1667,
+        0.4693,
+        0.9048,
+        0.4877
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "ngày 25 tháng 6 năm 2025;",
+      "bbox": [
+        0.1667,
+        0.4903,
+        0.426,
+        0.5087
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "Căn cứ Luật Xây dựng ngày 10 tháng 12 năm 2025;",
+      "bbox": [
+        0.2143,
+        0.5196,
+        0.705,
+        0.538
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "Căn cứ Nghị định số 19/2026/NĐ-CP ngày 14 tháng 01 năm 2026 của",
+      "bbox": [
+        0.2143,
+        0.549,
+        0.9047,
+        0.5674
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "Chính phủ quy định về trình tự, thủ tục thẩm định dự án quan trọng quốc gia",
+      "bbox": [
+        0.1667,
+        0.57,
+        0.9047,
+        0.5884
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "và giám sát, đánh giá đầu tư;",
+      "bbox": [
+        0.1667,
+        0.591,
+        0.4441,
+        0.6094
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "Xét đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Sơn La tại Tờ trình số",
+      "bbox": [
+        0.2143,
+        0.6204,
+        0.9049,
+        0.6388
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "734/TTr-UBND ngày 16 tháng 9 năm 2026, Tờ trình số 774/TTr-UBND ngày 01",
+      "bbox": [
+        0.1667,
+        0.6414,
+        0.9049,
+        0.6598
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "tháng 10 năm 2026, ý kiến của Bộ Tài chính tại văn bản số 15503/BTC-KTĐP",
+      "bbox": [
+        0.1667,
+        0.6624,
+        0.9048,
+        0.6809
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "ngày 30 tháng 9 năm 2026,",
+      "bbox": [
+        0.1667,
+        0.6835,
+        0.4241,
+        0.7019
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        0.4564,
+        0.7128,
+        0.6151,
+        0.7312
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "Điều 1. Thành lập Hội đồng thẩm định nhà nước thẩm định Báo cáo",
+      "bbox": [
+        0.2143,
+        0.7422,
+        0.9047,
+        0.7606
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "nghiên cứu tiền khả thi Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu -",
+      "bbox": [
+        0.1667,
+        0.7632,
+        0.9047,
+        0.7816
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "Sơn La - Điện Biên (CT.03), đoạn trên địa bàn tỉnh Sơn La (sau đây gọi tắt là",
+      "bbox": [
+        0.1667,
+        0.7842,
+        0.9047,
+        0.8026
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "Dự án) gồm các thành viên sau:",
+      "bbox": [
+        0.1667,
+        0.8053,
+        0.4655,
+        0.8237
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "1. Chủ tịch Hội đồng: Bộ trưởng Bộ Xây dựng.",
+      "bbox": [
+        0.2143,
+        0.8322,
+        0.6592,
+        0.8506
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "2. Phó Chủ tịch Hội đồng:",
+      "bbox": [
+        0.2143,
+        0.8592,
+        0.4613,
+        0.8776
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "- Thứ trưởng Bộ Tài chính.",
+      "bbox": [
+        0.2143,
+        0.8862,
+        0.4704,
+        0.9046
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "- Thứ trưởng Bộ Xây dựng.",
+      "bbox": [
+        0.2143,
+        0.9131,
+        0.474,
+        0.9315
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p2_l1": {
+      "id": "p2_l1",
+      "page": 2,
+      "text": "3. Các ủy viên Hội đồng:",
+      "bbox": [
+        0.2143,
+        0.0849,
+        0.4508,
+        0.1033
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "- Lãnh đạo các Bộ: Quốc phòng, Công an, Nông nghiệp và Môi trường,",
+      "bbox": [
+        0.2143,
+        0.1166,
+        0.9047,
+        0.135
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "Khoa học và Công nghệ, Công Thương, Tư pháp.",
+      "bbox": [
+        0.1667,
+        0.1377,
+        0.6337,
+        0.1561
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "- Lãnh đạo Ủy ban nhân dân tỉnh Sơn La.",
+      "bbox": [
+        0.2143,
+        0.1694,
+        0.6034,
+        0.1878
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "Bộ Xây dựng là Cơ quan thường trực của Hội đồng thẩm định nhà nước.",
+      "bbox": [
+        0.2143,
+        0.2011,
+        0.8976,
+        0.2195
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "Điều 2. Trách nhiệm, quyền hạn của Hội đồng, Chủ tịch Hội đồng, Phó",
+      "bbox": [
+        0.2143,
+        0.2328,
+        0.9047,
+        0.2512
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "Chủ tịch Hội đồng, các ủy viên Hội đồng, Cơ quan thường trực Hội đồng thẩm",
+      "bbox": [
+        0.1667,
+        0.2538,
+        0.9048,
+        0.2723
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "định nhà nước được thực hiện theo quy định tại các Điều 4, 5, 6, 7, 8 Nghị định",
+      "bbox": [
+        0.1667,
+        0.2749,
+        0.9048,
+        0.2933
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "số 19/2026/NĐ-CP ngày 14 tháng 01 năm 2026 của Chính phủ.",
+      "bbox": [
+        0.1667,
+        0.2959,
+        0.7644,
+        0.3143
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "Các thành viên có trách nhiệm tham gia ý kiến đúng thời hạn theo đề nghị",
+      "bbox": [
+        0.2143,
+        0.3276,
+        0.9048,
+        0.346
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "của Cơ quan thường trực Hội đồng, trường hợp quá hạn chưa trả lời thì coi là",
+      "bbox": [
+        0.1667,
+        0.3487,
+        0.9047,
+        0.3671
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "thống nhất với nội dung lấy ý kiến của Cơ quan thường trực Hội đồng và hoàn",
+      "bbox": [
+        0.1667,
+        0.3697,
+        0.9048,
+        0.3881
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "toàn chịu trách nhiệm về việc không trả lời đúng hạn.",
+      "bbox": [
+        0.1667,
+        0.3907,
+        0.6696,
+        0.4091
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "Hội đồng có trách nhiệm: (i) Rà soát các quy định của pháp luật, đánh giá",
+      "bbox": [
+        0.2143,
+        0.4224,
+        0.9048,
+        0.4409
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "kỹ đề xuất xác định cơ quan chủ quản đối với Dự án, bảo đảm việc triển khai",
+      "bbox": [
+        0.1667,
+        0.4435,
+        0.9047,
+        0.4619
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "Dự án khả thi, hiệu quả; (ii) Đánh giá kỹ việc thực hiện ý kiến chỉ đạo của Lãnh",
+      "bbox": [
+        0.1667,
+        0.4645,
+        0.9049,
+        0.4829
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "đạo Chính phủ tại văn bản số 3638/VPCP-CN ngày 24 tháng 4 năm 2026 của",
+      "bbox": [
+        0.1667,
+        0.4855,
+        0.9049,
+        0.5039
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "Văn phòng Chính phủ; (iii) Lưu ý đảm bảo cơ sở chính trị, pháp lý và đánh giá",
+      "bbox": [
+        0.1667,
+        0.5066,
+        0.9049,
+        0.525
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "đầy đủ hiệu quả kinh tế - xã hội theo Kết luận số 18-KL/TW ngày 02 tháng 4",
+      "bbox": [
+        0.1667,
+        0.5276,
+        0.9049,
+        0.546
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "năm 2026 Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV, rà",
+      "bbox": [
+        0.1667,
+        0.5486,
+        0.9048,
+        0.567
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "soát kỹ sự cần thiết đầu tư, quy mô đầu tư, tổng mức đầu tư, khả năng cân đối",
+      "bbox": [
+        0.1667,
+        0.5697,
+        0.9048,
+        0.5881
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "vốn, tuyệt đối không để xảy ra sai phạm, tiêu cực; (iv) Thẩm định Báo cáo",
+      "bbox": [
+        0.1667,
+        0.5907,
+        0.9047,
+        0.6091
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "nghiên cứu tiền khả thi Dự án theo đúng quy định; hoàn thiện Báo cáo thẩm",
+      "bbox": [
+        0.1667,
+        0.6117,
+        0.9047,
+        0.6301
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "định, trong đó phải khẳng định rõ hồ sơ Dự án đủ điều kiện hay chưa đủ điều",
+      "bbox": [
+        0.1667,
+        0.6328,
+        0.9047,
+        0.6512
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "kiện để Chính phủ trình Quốc hội quyết định chủ trương đầu tư Dự án.",
+      "bbox": [
+        0.1667,
+        0.6538,
+        0.832,
+        0.6722
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "Chi phí thẩm định của Hội đồng thực hiện theo quy định tại Điều 11 Nghị",
+      "bbox": [
+        0.2143,
+        0.6855,
+        0.9048,
+        0.7039
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "định số 19/2026/NĐ-CP. Hội đồng được sử dụng con dấu và tài khoản (nếu",
+      "bbox": [
+        0.1667,
+        0.7065,
+        0.9047,
+        0.7249
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "cần) của Bộ Xây dựng để phục vụ cho hoạt động của Hội đồng.",
+      "bbox": [
+        0.1667,
+        0.7276,
+        0.7646,
+        0.746
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "Điều 3. Các cơ quan có thành viên thuộc Hội đồng thẩm định nhà nước có",
+      "bbox": [
+        0.2143,
+        0.7593,
+        0.9048,
+        0.7777
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "văn bản cử lãnh đạo tham gia gửi về Cơ quan thường trực Hội đồng chậm nhất",
+      "bbox": [
+        0.1667,
+        0.7803,
+        0.9048,
+        0.7987
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p2_l31": {
+      "id": "p2_l31",
+      "page": 2,
+      "text": "là 02 ngày kể từ ngày Quyết định này có hiệu lực.",
+      "bbox": [
+        0.1667,
+        0.8014,
+        0.6363,
+        0.8198
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p2_l32": {
+      "id": "p2_l32",
+      "page": 2,
+      "text": "Điều 4. Ủy ban nhân dân tỉnh Sơn La chịu trách nhiệm cung cấp đầy đủ",
+      "bbox": [
+        0.2143,
+        0.8331,
+        0.9047,
+        0.8515
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p2_l33": {
+      "id": "p2_l33",
+      "page": 2,
+      "text": "hồ sơ liên quan đến quá trình thẩm định Báo cáo nghiên cứu tiền khả thi Dự án.",
+      "bbox": [
+        0.1667,
+        0.8541,
+        0.9048,
+        0.8725
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p2_l34": {
+      "id": "p2_l34",
+      "page": 2,
+      "text": "Điều 5. Hội đồng tự giải thể sau khi Dự án được Quốc hội phê duyệt",
+      "bbox": [
+        0.2143,
+        0.8858,
+        0.9044,
+        0.9042
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p2_l35": {
+      "id": "p2_l35",
+      "page": 2,
+      "text": "chủ trương đầu tư.",
+      "bbox": [
+        0.1667,
+        0.9069,
+        0.3405,
+        0.9253
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p3_l1": {
+      "id": "p3_l1",
+      "page": 3,
+      "text": "Điều 6. Quyết định này có hiệu lực kể từ ngày ký ban hành.",
+      "bbox": [
+        0.2143,
+        0.0849,
+        0.7773,
+        0.1033
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p3_l2": {
+      "id": "p3_l2",
+      "page": 3,
+      "text": "Các thành viên Hội đồng thẩm định nhà nước, Bộ trưởng Bộ Xây dựng,",
+      "bbox": [
+        0.2143,
+        0.1166,
+        0.9047,
+        0.135
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p3_l3": {
+      "id": "p3_l3",
+      "page": 3,
+      "text": "Chủ tịch Ủy ban nhân dân tỉnh Sơn La và Thủ trưởng các cơ quan, đơn vị có",
+      "bbox": [
+        0.1667,
+        0.1377,
+        0.9044,
+        0.1561
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p3_l4": {
+      "id": "p3_l4",
+      "page": 3,
+      "text": "liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "bbox": [
+        0.1667,
+        0.1587,
+        0.6807,
+        0.1771
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p3_l5": {
+      "id": "p3_l5",
+      "page": 3,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.1667,
+        0.2022,
+        0.2531,
+        0.218
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p3_l6": {
+      "id": "p3_l6",
+      "page": 3,
+      "text": "KT. THỦ TƯỚNG",
+      "bbox": [
+        0.6227,
+        0.2023,
+        0.8133,
+        0.2207
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p3_l7": {
+      "id": "p3_l7",
+      "page": 3,
+      "text": "- Như Điều 6;",
+      "bbox": [
+        0.1667,
+        0.2187,
+        0.2696,
+        0.2331
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p3_l8": {
+      "id": "p3_l8",
+      "page": 3,
+      "text": "PHÓ THỦ TƯỚNG",
+      "bbox": [
+        0.6172,
+        0.2229,
+        0.8188,
+        0.2413
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p3_l9": {
+      "id": "p3_l9",
+      "page": 3,
+      "text": "- Thủ tướng, các PTTg Chính phủ;",
+      "bbox": [
+        0.1667,
+        0.2337,
+        0.4231,
+        0.2481
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p3_l10": {
+      "id": "p3_l10",
+      "page": 3,
+      "text": "- Các Bộ: XD, TC, QP, CA,",
+      "bbox": [
+        0.1667,
+        0.2487,
+        0.374,
+        0.2632
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p3_l11": {
+      "id": "p3_l11",
+      "page": 3,
+      "text": "NN&MT, KH&CN, CT, TP, NG;",
+      "bbox": [
+        0.1759,
+        0.2637,
+        0.4133,
+        0.2782
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p3_l12": {
+      "id": "p3_l12",
+      "page": 3,
+      "text": "- Văn phòng Quốc hội;",
+      "bbox": [
+        0.1667,
+        0.2788,
+        0.3371,
+        0.2932
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p3_l13": {
+      "id": "p3_l13",
+      "page": 3,
+      "text": "- TT tỉnh ủy, UBND tỉnh Sơn La;",
+      "bbox": [
+        0.1667,
+        0.2938,
+        0.4146,
+        0.3082
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p3_l14": {
+      "id": "p3_l14",
+      "page": 3,
+      "text": "- VPCP: BTCN, các PCN,",
+      "bbox": [
+        0.1667,
+        0.3088,
+        0.3618,
+        0.3233
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p3_l15": {
+      "id": "p3_l15",
+      "page": 3,
+      "text": "Trợ lý TTgCP, các Vụ, Cục:",
+      "bbox": [
+        0.1759,
+        0.3238,
+        0.3864,
+        0.3383
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p3_l16": {
+      "id": "p3_l16",
+      "page": 3,
+      "text": "KTTH, NN, NC, PL, CTTCP,",
+      "bbox": [
+        0.1759,
+        0.3388,
+        0.3982,
+        0.3533
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p3_l17": {
+      "id": "p3_l17",
+      "page": 3,
+      "text": "QHQT, KGVX, QHĐP, TKBT, TH;",
+      "bbox": [
+        0.1759,
+        0.3539,
+        0.4372,
+        0.3683
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p3_l18": {
+      "id": "p3_l18",
+      "page": 3,
+      "text": "- Lưu: VT, CN(2). y",
+      "bbox": [
+        0.1667,
+        0.3689,
+        0.3173,
+        0.3833
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p3_l19": {
+      "id": "p3_l19",
+      "page": 3,
+      "text": "Phạm Gia Túc",
+      "bbox": [
+        0.6448,
+        0.4149,
+        0.7911,
+        0.4333
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    }
+  },
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ\nSố: 1948/QĐ-TTg",
+      "line_ids": [
+        "p1_l1",
+        "p1_l4"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 07 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l2",
+        "p1_l3",
+        "p1_l5"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "QUYẾT ĐỊNH\nVề việc thành lập Hội đồng thẩm định nhà nước thẩm định\nBáo cáo nghiên cứu tiền khả thi Dự án đầu tư xây dựng\nđường bộ cao tốc Mộc Châu - Sơn La - Điện Biên (CT.03),\nđoạn trên địa bàn tỉnh Sơn La",
+      "line_ids": [
+        "p1_l6",
+        "p1_l7",
+        "p1_l8",
+        "p1_l9",
+        "p1_l10"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "line_ids": [
+        "p1_l11"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Đầu tư công ngày 29 tháng 11 năm 2024; Luật sửa đổi, bổ\nsung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác\ncông tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế\nnhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công\nngày 25 tháng 6 năm 2025;\nCăn cứ Luật Xây dựng ngày 10 tháng 12 năm 2025;\nCăn cứ Nghị định số 19/2026/NĐ-CP ngày 14 tháng 01 năm 2026 của\nChính phủ quy định về trình tự, thủ tục thẩm định dự án quan trọng quốc gia\nvà giám sát, đánh giá đầu tư;",
+      "line_ids": [
+        "p1_l12",
+        "p1_l13",
+        "p1_l14",
+        "p1_l15",
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Xét đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Sơn La tại Tờ trình số\n734/TTr-UBND ngày 16 tháng 9 năm 2026, Tờ trình số 774/TTr-UBND ngày 01\ntháng 10 năm 2026, ý kiến của Bộ Tài chính tại văn bản số 15503/BTC-KTĐP\nngày 30 tháng 9 năm 2026,",
+      "line_ids": [
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "QUYẾT ĐỊNH:",
+      "line_ids": [
+        "p1_l26"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Điều 1. Thành lập Hội đồng thẩm định nhà nước thẩm định Báo cáo\nnghiên cứu tiền khả thi Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu -\nSơn La - Điện Biên (CT.03), đoạn trên địa bàn tỉnh Sơn La (sau đây gọi tắt là\nDự án) gồm các thành viên sau:",
+      "line_ids": [
+        "p1_l27",
+        "p1_l28",
+        "p1_l29",
+        "p1_l30"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "1. Chủ tịch Hội đồng: Bộ trưởng Bộ Xây dựng.",
+      "line_ids": [
+        "p1_l31"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "2. Phó Chủ tịch Hội đồng:\n- Thứ trưởng Bộ Tài chính.\n- Thứ trưởng Bộ Xây dựng.",
+      "line_ids": [
+        "p1_l32",
+        "p1_l33",
+        "p1_l34"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "3. Các ủy viên Hội đồng:\n- Lãnh đạo các Bộ: Quốc phòng, Công an, Nông nghiệp và Môi trường,\nKhoa học và Công nghệ, Công Thương, Tư pháp.\n- Lãnh đạo Ủy ban nhân dân tỉnh Sơn La.\nBộ Xây dựng là Cơ quan thường trực của Hội đồng thẩm định nhà nước.",
+      "line_ids": [
+        "p2_l1",
+        "p2_l2",
+        "p2_l3",
+        "p2_l4",
+        "p2_l5"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "Điều 2. Trách nhiệm, quyền hạn của Hội đồng, Chủ tịch Hội đồng, Phó\nChủ tịch Hội đồng, các ủy viên Hội đồng, Cơ quan thường trực Hội đồng thẩm\nđịnh nhà nước được thực hiện theo quy định tại các Điều 4, 5, 6, 7, 8 Nghị định\nsố 19/2026/NĐ-CP ngày 14 tháng 01 năm 2026 của Chính phủ.",
+      "line_ids": [
+        "p2_l6",
+        "p2_l7",
+        "p2_l8",
+        "p2_l9"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "Các thành viên có trách nhiệm tham gia ý kiến đúng thời hạn theo đề nghị\ncủa Cơ quan thường trực Hội đồng, trường hợp quá hạn chưa trả lời thì coi là\nthống nhất với nội dung lấy ý kiến của Cơ quan thường trực Hội đồng và hoàn\ntoàn chịu trách nhiệm về việc không trả lời đúng hạn.",
+      "line_ids": [
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "Hội đồng có trách nhiệm: (i) Rà soát các quy định của pháp luật, đánh giá\nkỹ đề xuất xác định cơ quan chủ quản đối với Dự án, bảo đảm việc triển khai\nDự án khả thi, hiệu quả; (ii) Đánh giá kỹ việc thực hiện ý kiến chỉ đạo của Lãnh\nđạo Chính phủ tại văn bản số 3638/VPCP-CN ngày 24 tháng 4 năm 2026 của\nVăn phòng Chính phủ; (iii) Lưu ý đảm bảo cơ sở chính trị, pháp lý và đánh giá\nđầy đủ hiệu quả kinh tế - xã hội theo Kết luận số 18-KL/TW ngày 02 tháng 4\nnăm 2026 Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV, rà\nsoát kỹ sự cần thiết đầu tư, quy mô đầu tư, tổng mức đầu tư, khả năng cân đối\nvốn, tuyệt đối không để xảy ra sai phạm, tiêu cực; (iv) Thẩm định Báo cáo\nnghiên cứu tiền khả thi Dự án theo đúng quy định; hoàn thiện Báo cáo thẩm\nđịnh, trong đó phải khẳng định rõ hồ sơ Dự án đủ điều kiện hay chưa đủ điều\nkiện để Chính phủ trình Quốc hội quyết định chủ trương đầu tư Dự án.",
+      "line_ids": [
+        "p2_l14",
+        "p2_l15",
+        "p2_l16",
+        "p2_l17",
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21",
+        "p2_l22",
+        "p2_l23",
+        "p2_l24",
+        "p2_l25"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "Chi phí thẩm định của Hội đồng thực hiện theo quy định tại Điều 11 Nghị\nđịnh số 19/2026/NĐ-CP. Hội đồng được sử dụng con dấu và tài khoản (nếu\ncần) của Bộ Xây dựng để phục vụ cho hoạt động của Hội đồng.",
+      "line_ids": [
+        "p2_l26",
+        "p2_l27",
+        "p2_l28"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b6": {
+      "id": "p2_b6",
+      "text": "Điều 3. Các cơ quan có thành viên thuộc Hội đồng thẩm định nhà nước có\nvăn bản cử lãnh đạo tham gia gửi về Cơ quan thường trực Hội đồng chậm nhất\nlà 02 ngày kể từ ngày Quyết định này có hiệu lực.",
+      "line_ids": [
+        "p2_l29",
+        "p2_l30",
+        "p2_l31"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b7": {
+      "id": "p2_b7",
+      "text": "Điều 4. Ủy ban nhân dân tỉnh Sơn La chịu trách nhiệm cung cấp đầy đủ\nhồ sơ liên quan đến quá trình thẩm định Báo cáo nghiên cứu tiền khả thi Dự án.",
+      "line_ids": [
+        "p2_l32",
+        "p2_l33"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b8": {
+      "id": "p2_b8",
+      "text": "Điều 5. Hội đồng tự giải thể sau khi Dự án được Quốc hội phê duyệt\nchủ trương đầu tư.",
+      "line_ids": [
+        "p2_l34",
+        "p2_l35"
+      ],
+      "ocr_confidence": null
+    },
+    "p3_b1": {
+      "id": "p3_b1",
+      "text": "Điều 6. Quyết định này có hiệu lực kể từ ngày ký ban hành.",
+      "line_ids": [
+        "p3_l1"
+      ],
+      "ocr_confidence": null
+    },
+    "p3_b2": {
+      "id": "p3_b2",
+      "text": "Các thành viên Hội đồng thẩm định nhà nước, Bộ trưởng Bộ Xây dựng,\nChủ tịch Ủy ban nhân dân tỉnh Sơn La và Thủ trưởng các cơ quan, đơn vị có\nliên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "line_ids": [
+        "p3_l2",
+        "p3_l3",
+        "p3_l4"
+      ],
+      "ocr_confidence": null
+    },
+    "p3_b3": {
+      "id": "p3_b3",
+      "text": "Nơi nhận:\n- Như Điều 6;\n- Thủ tướng, các PTTg Chính phủ;\n- Các Bộ: XD, TC, QP, CA,\nNN&MT, KH&CN, CT, TP, NG;\n- Văn phòng Quốc hội;\n- TT tỉnh ủy, UBND tỉnh Sơn La;\n- VPCP: BTCN, các PCN,\nTrợ lý TTgCP, các Vụ, Cục:\nKTTH, NN, NC, PL, CTTCP,\nQHQT, KGVX, QHĐP, TKBT, TH;\n- Lưu: VT, CN(2). y",
+      "line_ids": [
+        "p3_l5",
+        "p3_l7",
+        "p3_l9",
+        "p3_l10",
+        "p3_l11",
+        "p3_l12",
+        "p3_l13",
+        "p3_l14",
+        "p3_l15",
+        "p3_l16",
+        "p3_l17",
+        "p3_l18"
+      ],
+      "ocr_confidence": null
+    },
+    "p3_b4": {
+      "id": "p3_b4",
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nPhạm Gia Túc",
+      "line_ids": [
+        "p3_l6",
+        "p3_l8",
+        "p3_l19"
+      ],
+      "ocr_confidence": null
+    }
+  }
+}

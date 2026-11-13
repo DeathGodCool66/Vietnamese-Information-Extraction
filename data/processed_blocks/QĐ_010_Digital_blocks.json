@@ -1,0 +1,911 @@
+{
+  "document_id": "QĐ_010_Digital",
+  "total_pages": 2,
+  "lines": {
+    "p1_l1": {
+      "id": "p1_l1",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.1589,
+        0.089,
+        0.4244,
+        0.1061
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l2": {
+      "id": "p1_l2",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4569,
+        0.089,
+        0.9125,
+        0.1061
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l3": {
+      "id": "p1_l3",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5408,
+        0.1068,
+        0.8287,
+        0.1252
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l4": {
+      "id": "p1_l4",
+      "page": 1,
+      "text": "Số: 1830/QĐ-TTg",
+      "bbox": [
+        0.2112,
+        0.1423,
+        0.372,
+        0.1594
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "Hà Nội, ngày 22 tháng 9 năm 2026",
+      "bbox": [
+        0.5188,
+        0.1451,
+        0.8506,
+        0.1635
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH",
+      "bbox": [
+        0.4549,
+        0.1944,
+        0.6166,
+        0.2141
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l7": {
+      "id": "p1_l7",
+      "page": 1,
+      "text": "Ban hành Kế hoạch triển khai nhiệm vụ kết nối ứng dụng định danh",
+      "bbox": [
+        0.214,
+        0.2148,
+        0.8582,
+        0.2332
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "quốc gia VNeID với hệ thống định danh điện tử của các nước ASEAN",
+      "bbox": [
+        0.2083,
+        0.2339,
+        0.8638,
+        0.2523
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l9": {
+      "id": "p1_l9",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.3928,
+        0.2899,
+        0.6787,
+        0.3083
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;",
+      "bbox": [
+        0.2143,
+        0.3288,
+        0.7952,
+        0.3472
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "Căn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024;",
+      "bbox": [
+        0.2143,
+        0.3598,
+        0.6855,
+        0.3782
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "Căn Luật Bảo vệ dữ liệu cá nhân ngày 26 tháng 6 năm 2025;",
+      "bbox": [
+        0.2143,
+        0.3908,
+        0.7909,
+        0.4092
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "Căn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ",
+      "bbox": [
+        0.2143,
+        0.4218,
+        0.9047,
+        0.4402
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển",
+      "bbox": [
+        0.1667,
+        0.4409,
+        0.9048,
+        0.4593
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "đổi số quốc gia;",
+      "bbox": [
+        0.1667,
+        0.46,
+        0.3189,
+        0.4784
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "Căn cứ Thông báo số 25-TB/CQTTBCĐ ngày 11 tháng 7 năm 2026 của",
+      "bbox": [
+        0.2143,
+        0.491,
+        0.9048,
+        0.5094
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "Cơ quan Thường trực Ban Chỉ đạo Trung ương về phát triển khoa học, công",
+      "bbox": [
+        0.1667,
+        0.5101,
+        0.9048,
+        0.5286
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "nghệ, đổi mới sáng tạo và chuyển đổi số về kết luận của đồng chí Tổng Bí thư,",
+      "bbox": [
+        0.1667,
+        0.5293,
+        0.9048,
+        0.5477
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "Chủ tịch nước Tô Lâm, Trưởng Ban Chỉ đạo Trung ương tại Phiên họp chuyên",
+      "bbox": [
+        0.1667,
+        0.5484,
+        0.9048,
+        0.5668
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "đề về chuyển đổi số trong hệ thống chính trị;",
+      "bbox": [
+        0.1667,
+        0.5675,
+        0.5893,
+        0.5859
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "Căn cứ Kế hoạch số 05-KH/BCĐTW ngày 11 tháng 7 năm 2026 của Ban",
+      "bbox": [
+        0.2143,
+        0.5985,
+        0.9048,
+        0.6169
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và",
+      "bbox": [
+        0.1667,
+        0.6176,
+        0.9048,
+        0.636
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "chuyển đổi số về Kế hoạch hành động 100 ngày xử lý các điểm nghẽn về chuyển",
+      "bbox": [
+        0.1667,
+        0.6368,
+        0.9048,
+        0.6552
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "đổi số trong hệ thống chính trị;",
+      "bbox": [
+        0.1667,
+        0.6559,
+        0.462,
+        0.6743
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "Căn cứ Quyết định số 88/QĐ-BCĐCP ngày 29 tháng 7 năm 2026 của",
+      "bbox": [
+        0.2143,
+        0.6869,
+        0.9046,
+        0.7053
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "Ban Chỉ đạo Chính phủ về Phát triển khoa học, công nghệ, đổi mới sáng tạo,",
+      "bbox": [
+        0.1667,
+        0.706,
+        0.9046,
+        0.7244
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "chuyển đổi số và Đề án 06 ban hành Kế hoạch hành động của Ban Chỉ đạo",
+      "bbox": [
+        0.1667,
+        0.7251,
+        0.9046,
+        0.7435
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "của Chính phủ triển khai thực hiện Thông báo số 24-TB/CQTTBCĐ, Thông",
+      "bbox": [
+        0.1667,
+        0.7442,
+        0.9046,
+        0.7627
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "báo số 25-TB/CQTTBCĐ và Kế hoạch số 05-KH/BCĐTW;",
+      "bbox": [
+        0.1667,
+        0.7634,
+        0.7206,
+        0.7818
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "Căn cứ Nghị định 165/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của",
+      "bbox": [
+        0.2263,
+        0.7872,
+        0.9048,
+        0.8057
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "Chính phủ về Quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu;",
+      "bbox": [
+        0.1667,
+        0.8092,
+        0.9048,
+        0.8276
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "Theo đề nghị của Bộ trưởng Bộ Công an.",
+      "bbox": [
+        0.2143,
+        0.8431,
+        0.6036,
+        0.8615
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p2_l1": {
+      "id": "p2_l1",
+      "page": 2,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        0.4564,
+        0.1122,
+        0.6151,
+        0.1306
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "Điều 1. Ban hành kèm theo Quyết định này “Kế hoạch triển khai nhiệm",
+      "bbox": [
+        0.2143,
+        0.1453,
+        0.9048,
+        0.1637
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "vụ kết nối ứng dụng định danh quốc gia VNeID với hệ thống định danh điện tử",
+      "bbox": [
+        0.1667,
+        0.1644,
+        0.9048,
+        0.1828
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "của các nước ASEAN”.",
+      "bbox": [
+        0.1667,
+        0.1836,
+        0.3904,
+        0.202
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "bbox": [
+        0.2143,
+        0.2098,
+        0.8597,
+        0.2282
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "Điều 3. Bộ trưởng các Bộ: Công an; Ngoại giao; Khoa học và Công nghệ;",
+      "bbox": [
+        0.2143,
+        0.2361,
+        0.9048,
+        0.2545
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "Thủ trưởng các cơ quan, tổ chức và đơn vị có liên quan chịu trách nhiệm thi",
+      "bbox": [
+        0.1667,
+        0.2552,
+        0.9048,
+        0.2736
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "hành Quyết định này.",
+      "bbox": [
+        0.1667,
+        0.2743,
+        0.3692,
+        0.2927
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.1701,
+        0.3228,
+        0.2565,
+        0.3386
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "KT. THỦ TƯỚNG",
+      "bbox": [
+        0.682,
+        0.3229,
+        0.8665,
+        0.3413
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "- Ban Bí thư Trung ương Đảng;",
+      "bbox": [
+        0.1701,
+        0.3392,
+        0.4041,
+        0.3536
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "PHÓ THỦ TƯỚNG",
+      "bbox": [
+        0.6764,
+        0.342,
+        0.872,
+        0.3605
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
+      "bbox": [
+        0.1701,
+        0.3542,
+        0.4955,
+        0.3687
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "- Các bộ, cơ quan ngang bộ;",
+      "bbox": [
+        0.1701,
+        0.3692,
+        0.3784,
+        0.3837
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "- HĐND, UBND các tỉnh, thành phố;",
+      "bbox": [
+        0.1701,
+        0.3842,
+        0.4462,
+        0.3987
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "- Văn phòng Trung ương và các Ban của Đảng;",
+      "bbox": [
+        0.1701,
+        0.3993,
+        0.5208,
+        0.4137
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "- Văn phòng Tổng Bí thư;",
+      "bbox": [
+        0.1701,
+        0.4143,
+        0.3623,
+        0.4288
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "- Văn phòng Chủ tịch nước;",
+      "bbox": [
+        0.1701,
+        0.4293,
+        0.3772,
+        0.4438
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "- Hội đồng Dân tộc và các Ủy ban của Quốc hội;",
+      "bbox": [
+        0.1701,
+        0.4443,
+        0.5308,
+        0.4588
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "- Văn phòng Quốc hội;",
+      "bbox": [
+        0.1701,
+        0.4594,
+        0.3405,
+        0.4738
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+      "bbox": [
+        0.1701,
+        0.4744,
+        0.5429,
+        0.4888
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "Hồ Quốc Dũng",
+      "bbox": [
+        0.6988,
+        0.4797,
+        0.8491,
+        0.4981
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "- VPCP: BTCN, các PCN, Trợ lý TTg,",
+      "bbox": [
+        0.1701,
+        0.4894,
+        0.457,
+        0.5039
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "các Vụ, Cục, Công báo;",
+      "bbox": [
+        0.1793,
+        0.5044,
+        0.3558,
+        0.5189
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "- Lưu: VT, CĐS (2).",
+      "bbox": [
+        0.1701,
+        0.5195,
+        0.3218,
+        0.5339
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    }
+  },
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ\nSố: 1830/QĐ-TTg",
+      "line_ids": [
+        "p1_l1",
+        "p1_l4"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 9 năm 2026",
+      "line_ids": [
+        "p1_l2",
+        "p1_l3",
+        "p1_l5"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "QUYẾT ĐỊNH\nBan hành Kế hoạch triển khai nhiệm vụ kết nối ứng dụng định danh\nquốc gia VNeID với hệ thống định danh điện tử của các nước ASEAN",
+      "line_ids": [
+        "p1_l6",
+        "p1_l7",
+        "p1_l8"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "line_ids": [
+        "p1_l9"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024;",
+      "line_ids": [
+        "p1_l10",
+        "p1_l11"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Căn Luật Bảo vệ dữ liệu cá nhân ngày 26 tháng 6 năm 2025;",
+      "line_ids": [
+        "p1_l12"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "Căn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ\nChính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển\nđổi số quốc gia;\nCăn cứ Thông báo số 25-TB/CQTTBCĐ ngày 11 tháng 7 năm 2026 của\nCơ quan Thường trực Ban Chỉ đạo Trung ương về phát triển khoa học, công\nnghệ, đổi mới sáng tạo và chuyển đổi số về kết luận của đồng chí Tổng Bí thư,\nChủ tịch nước Tô Lâm, Trưởng Ban Chỉ đạo Trung ương tại Phiên họp chuyên\nđề về chuyển đổi số trong hệ thống chính trị;\nCăn cứ Kế hoạch số 05-KH/BCĐTW ngày 11 tháng 7 năm 2026 của Ban\nChỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và\nchuyển đổi số về Kế hoạch hành động 100 ngày xử lý các điểm nghẽn về chuyển\nđổi số trong hệ thống chính trị;\nCăn cứ Quyết định số 88/QĐ-BCĐCP ngày 29 tháng 7 năm 2026 của\nBan Chỉ đạo Chính phủ về Phát triển khoa học, công nghệ, đổi mới sáng tạo,\nchuyển đổi số và Đề án 06 ban hành Kế hoạch hành động của Ban Chỉ đạo\ncủa Chính phủ triển khai thực hiện Thông báo số 24-TB/CQTTBCĐ, Thông\nbáo số 25-TB/CQTTBCĐ và Kế hoạch số 05-KH/BCĐTW;",
+      "line_ids": [
+        "p1_l13",
+        "p1_l14",
+        "p1_l15",
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25",
+        "p1_l26",
+        "p1_l27",
+        "p1_l28",
+        "p1_l29"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Căn cứ Nghị định 165/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của\nChính phủ về Quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu;",
+      "line_ids": [
+        "p1_l30",
+        "p1_l31"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "Theo đề nghị của Bộ trưởng Bộ Công an.",
+      "line_ids": [
+        "p1_l32"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "QUYẾT ĐỊNH:",
+      "line_ids": [
+        "p2_l1"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "Điều 1. Ban hành kèm theo Quyết định này “Kế hoạch triển khai nhiệm\nvụ kết nối ứng dụng định danh quốc gia VNeID với hệ thống định danh điện tử\ncủa các nước ASEAN”.",
+      "line_ids": [
+        "p2_l2",
+        "p2_l3",
+        "p2_l4"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "line_ids": [
+        "p2_l5"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "Điều 3. Bộ trưởng các Bộ: Công an; Ngoại giao; Khoa học và Công nghệ;\nThủ trưởng các cơ quan, tổ chức và đơn vị có liên quan chịu trách nhiệm thi\nhành Quyết định này.",
+      "line_ids": [
+        "p2_l6",
+        "p2_l7",
+        "p2_l8"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- VPCP: BTCN, các PCN, Trợ lý TTg,\ncác Vụ, Cục, Công báo;\n- Lưu: VT, CĐS (2).",
+      "line_ids": [
+        "p2_l9",
+        "p2_l11",
+        "p2_l13",
+        "p2_l14",
+        "p2_l15",
+        "p2_l16",
+        "p2_l17",
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21",
+        "p2_l23",
+        "p2_l24",
+        "p2_l25"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b6": {
+      "id": "p2_b6",
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nHồ Quốc Dũng",
+      "line_ids": [
+        "p2_l10",
+        "p2_l12",
+        "p2_l22"
+      ],
+      "ocr_confidence": null
+    }
+  }
+}

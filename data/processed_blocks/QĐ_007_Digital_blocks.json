@@ -1,0 +1,1212 @@
+{
+  "document_id": "QĐ_007_Digital",
+  "total_pages": 2,
+  "lines": {
+    "p1_l1": {
+      "id": "p1_l1",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.165,
+        0.0849,
+        0.4305,
+        0.102
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l2": {
+      "id": "p1_l2",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4866,
+        0.0849,
+        0.9421,
+        0.102
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l3": {
+      "id": "p1_l3",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5704,
+        0.1027,
+        0.8583,
+        0.1211
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l4": {
+      "id": "p1_l4",
+      "page": 1,
+      "text": "Số: 1516/QĐ-TTg",
+      "bbox": [
+        0.2173,
+        0.1381,
+        0.3781,
+        0.1552
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "Hà Nội, ngày 10 tháng 8 năm 2026",
+      "bbox": [
+        0.5484,
+        0.1409,
+        0.8803,
+        0.1593
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH",
+      "bbox": [
+        0.4603,
+        0.1792,
+        0.6112,
+        0.1976
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l7": {
+      "id": "p1_l7",
+      "page": 1,
+      "text": "Ban hành Kế hoạch hành động thực hiện các biện pháp khắc phục",
+      "bbox": [
+        0.2032,
+        0.1983,
+        0.8682,
+        0.2167
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "khuyến nghị của Ủy ban châu Âu tại đợt thanh tra lần thứ 5 về",
+      "bbox": [
+        0.2203,
+        0.2174,
+        0.8512,
+        0.2358
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l9": {
+      "id": "p1_l9",
+      "page": 1,
+      "text": "chống khai thác hải sản bất hợp pháp, không báo cáo và không theo quy định",
+      "bbox": [
+        0.1849,
+        0.2365,
+        0.8876,
+        0.2549
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.3928,
+        0.2939,
+        0.6787,
+        0.3123
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;",
+      "bbox": [
+        0.2143,
+        0.3253,
+        0.7952,
+        0.3437
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;",
+      "bbox": [
+        0.2143,
+        0.3539,
+        0.9048,
+        0.3723
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "Căn cứ Luật Thủy sản ngày 21 tháng 11 năm 2017;",
+      "bbox": [
+        0.2143,
+        0.3825,
+        0.7001,
+        0.4009
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "Căn cứ Chỉ thị số 32-CT/TW ngày 10 tháng 4 năm 2024 của Ban Bí thư",
+      "bbox": [
+        0.2143,
+        0.4111,
+        0.9047,
+        0.4295
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "về tăng cường sự lãnh đạo của Đảng đối với công tác chống khai thác thủy sản",
+      "bbox": [
+        0.1667,
+        0.4303,
+        0.9048,
+        0.4487
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "bất hợp pháp, không báo cáo, không theo quy định và phát triển bền vững",
+      "bbox": [
+        0.1667,
+        0.4494,
+        0.9048,
+        0.4678
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "ngành thủy sản;",
+      "bbox": [
+        0.1667,
+        0.4685,
+        0.3183,
+        0.4869
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "Căn cứ Công điện số 34/CĐ-TTg ngày 25 tháng 4 năm 2026 của",
+      "bbox": [
+        0.2143,
+        0.4971,
+        0.9048,
+        0.5155
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "Thủ tướng Chính phủ về khắc phục triệt để các tồn tại, hạn chế trong chống",
+      "bbox": [
+        0.1667,
+        0.5162,
+        0.9047,
+        0.5346
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "khai thác hải sản bất hợp pháp, không báo cáo và không theo quy định;",
+      "bbox": [
+        0.1667,
+        0.5354,
+        0.8422,
+        0.5538
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "Căn cứ Quyết định số 815/QĐ-TTg ngày 07 tháng 5 năm 2026 của",
+      "bbox": [
+        0.2143,
+        0.564,
+        0.9047,
+        0.5824
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "Thủ tướng Chính phủ về kiện toàn Ban Chỉ đạo quốc gia về chống khai thác",
+      "bbox": [
+        0.1667,
+        0.5831,
+        0.9048,
+        0.6015
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "hải sản bất hợp pháp, không báo cáo và không theo quy định và phát triển bền",
+      "bbox": [
+        0.1667,
+        0.6022,
+        0.9048,
+        0.6206
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "vững ngành thủy sản;",
+      "bbox": [
+        0.1667,
+        0.6214,
+        0.3709,
+        0.6398
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trường.",
+      "bbox": [
+        0.2143,
+        0.65,
+        0.7864,
+        0.6684
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        0.4564,
+        0.6923,
+        0.6151,
+        0.7107
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "Điều 1. Ban hành kèm theo Quyết định này “Kế hoạch hành động thực",
+      "bbox": [
+        0.2143,
+        0.724,
+        0.9048,
+        0.7425
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "hiện các biện pháp khắc phục khuyến nghị của Ủy ban châu Âu (EC) tại đợt",
+      "bbox": [
+        0.1667,
+        0.7432,
+        0.9048,
+        0.7616
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "thanh tra lần thứ 5 về chống khai thác hải sản bất hợp pháp, không báo cáo và",
+      "bbox": [
+        0.1667,
+        0.7623,
+        0.9048,
+        0.7807
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "không theo quy định (IUU)” (sau đây gọi tắt là Kế hoạch hành động).",
+      "bbox": [
+        0.1667,
+        0.7814,
+        0.8211,
+        0.7998
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "Điều 2. Tổ chức thực hiện",
+      "bbox": [
+        0.2143,
+        0.8076,
+        0.4725,
+        0.8261
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "1. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố ven",
+      "bbox": [
+        0.2143,
+        0.8339,
+        0.9048,
+        0.8523
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "biển, có tàu cá căn cứ chức năng, nhiệm vụ, quyền hạn được giao tổ chức triển",
+      "bbox": [
+        0.1667,
+        0.853,
+        0.9048,
+        0.8714
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "khai Kế hoạch bảo đảm quyết liệt, đồng bộ, thực chất, đúng tiến độ và chịu",
+      "bbox": [
+        0.1667,
+        0.8721,
+        0.9048,
+        0.8906
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "trách nhiệm toàn diện về kết quả thực hiện.",
+      "bbox": [
+        0.1667,
+        0.8913,
+        0.5732,
+        0.9097
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p2_l1": {
+      "id": "p2_l1",
+      "page": 2,
+      "text": "2. Giao Bộ Nông nghiệp và Môi trường (Cơ quan thường trực Ban Chỉ",
+      "bbox": [
+        0.2143,
+        0.0849,
+        0.9047,
+        0.1033
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "đạo quốc gia về IUU) giúp Chính phủ, Thủ tướng Chính phủ thường xuyên",
+      "bbox": [
+        0.1667,
+        0.1041,
+        0.9047,
+        0.1224
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "kiểm tra, giám sát, hướng dẫn, đôn đốc việc thực hiện Kế hoạch; định kỳ, đột",
+      "bbox": [
+        0.1667,
+        0.1232,
+        0.9048,
+        0.1416
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "xuất tổng hợp, báo cáo đánh giá kết quả thực hiện và kịp thời đề xuất Thủ tướng",
+      "bbox": [
+        0.1667,
+        0.1423,
+        0.9048,
+        0.1607
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "Chính phủ, Trưởng Ban Chỉ đạo quốc gia về IUU xem xét, chỉ đạo xử lý các",
+      "bbox": [
+        0.1667,
+        0.1614,
+        0.9047,
+        0.1798
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "khó khăn, vướng mắc trong công tác chống khai thác IUU và trách nhiệm của",
+      "bbox": [
+        0.1667,
+        0.1805,
+        0.9047,
+        0.1989
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "các bộ, ngành, địa phương có liên quan không hoàn thành chức trách, nhiệm vụ",
+      "bbox": [
+        0.1667,
+        0.1997,
+        0.9048,
+        0.2181
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "được giao.",
+      "bbox": [
+        0.1667,
+        0.2188,
+        0.2663,
+        0.2372
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "3. Kinh phí thực hiện Kế hoạch hành động được bảo đảm từ nguồn ngân",
+      "bbox": [
+        0.2143,
+        0.245,
+        0.9048,
+        0.2634
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "sách nhà nước theo phân cấp ngân sách hiện hành, nguồn kinh phí lồng ghép",
+      "bbox": [
+        0.1667,
+        0.2642,
+        0.9047,
+        0.2826
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "trong các chương trình, đề án, nhiệm vụ có liên quan và các nguồn kinh phí hợp",
+      "bbox": [
+        0.1667,
+        0.2833,
+        0.9048,
+        0.3017
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "pháp khác. Các bộ, ngành, địa phương chủ động bố trí nguồn lực, nhân lực và",
+      "bbox": [
+        0.1667,
+        0.3024,
+        0.9048,
+        0.3208
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "điều kiện cần thiết, không để chậm tiến độ do thiếu kinh phí hoặc thiếu tổ chức",
+      "bbox": [
+        0.1667,
+        0.3215,
+        0.9048,
+        0.3399
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "thực hiện.",
+      "bbox": [
+        0.1667,
+        0.3406,
+        0.2604,
+        0.359
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "Điều 3. Hiệu lực thi hành",
+      "bbox": [
+        0.2143,
+        0.3669,
+        0.4663,
+        0.3853
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "bbox": [
+        0.2143,
+        0.3931,
+        0.7832,
+        0.4115
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "Điều 4. Trách nhiệm thi hành",
+      "bbox": [
+        0.2143,
+        0.4194,
+        0.511,
+        0.4378
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các",
+      "bbox": [
+        0.2143,
+        0.4456,
+        0.9047,
+        0.464
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "tỉnh, thành phố ven biển, có tàu cá, các thành viên Ban Chỉ đạo quốc gia về",
+      "bbox": [
+        0.1667,
+        0.4648,
+        0.9048,
+        0.4832
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "IUU, Thủ trưởng các cơ quan, đơn vị và tổ chức, cá nhân có liên quan chịu",
+      "bbox": [
+        0.1667,
+        0.4839,
+        0.9047,
+        0.5023
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "trách nhiệm thi hành Quyết định này.",
+      "bbox": [
+        0.1667,
+        0.503,
+        0.5174,
+        0.5214
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.1792,
+        0.5455,
+        0.2656,
+        0.5613
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "KT. THỦ TƯỚNG",
+      "bbox": [
+        0.6879,
+        0.5456,
+        0.8724,
+        0.564
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "- Ban Bí thư Trung ương Đảng;",
+      "bbox": [
+        0.1792,
+        0.5619,
+        0.4132,
+        0.5763
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "PHÓ THỦ TƯỚNG",
+      "bbox": [
+        0.6823,
+        0.5648,
+        0.8779,
+        0.5832
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
+      "bbox": [
+        0.1792,
+        0.5769,
+        0.5046,
+        0.5914
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "- Các bộ, cơ quan ngang bộ;",
+      "bbox": [
+        0.1792,
+        0.5919,
+        0.3875,
+        0.6064
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "- Tỉnh ủy, thành ủy, HĐND, UBND các tỉnh, TP ven biển, có tàu cá;",
+      "bbox": [
+        0.1792,
+        0.6069,
+        0.6329,
+        0.6214
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "- Văn phòng Trung ương và các Ban của Đảng;",
+      "bbox": [
+        0.1792,
+        0.622,
+        0.5299,
+        0.6364
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "- Văn phòng Tổng Bí thư;",
+      "bbox": [
+        0.1792,
+        0.637,
+        0.3714,
+        0.6515
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p2_l31": {
+      "id": "p2_l31",
+      "page": 2,
+      "text": "- Văn phòng Chủ tịch nước;",
+      "bbox": [
+        0.1792,
+        0.652,
+        0.3863,
+        0.6665
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p2_l32": {
+      "id": "p2_l32",
+      "page": 2,
+      "text": "- Văn phòng Quốc hội;",
+      "bbox": [
+        0.1792,
+        0.6671,
+        0.3495,
+        0.6815
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p2_l33": {
+      "id": "p2_l33",
+      "page": 2,
+      "text": "- Hội đồng Dân tộc và các Ủy ban của Quốc hội;",
+      "bbox": [
+        0.1792,
+        0.6821,
+        0.5399,
+        0.6965
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p2_l34": {
+      "id": "p2_l34",
+      "page": 2,
+      "text": "- Tòa án nhân dân tối cao;",
+      "bbox": [
+        0.1792,
+        0.6971,
+        0.3721,
+        0.7116
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p2_l35": {
+      "id": "p2_l35",
+      "page": 2,
+      "text": "Hồ Quốc Dũng",
+      "bbox": [
+        0.7048,
+        0.7024,
+        0.855,
+        0.7208
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p2_l36": {
+      "id": "p2_l36",
+      "page": 2,
+      "text": "- Viện kiểm sát nhân dân tối cao;",
+      "bbox": [
+        0.1792,
+        0.7121,
+        0.4239,
+        0.7266
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p2_l37": {
+      "id": "p2_l37",
+      "page": 2,
+      "text": "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+      "bbox": [
+        0.1792,
+        0.7271,
+        0.552,
+        0.7416
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p2_l38": {
+      "id": "p2_l38",
+      "page": 2,
+      "text": "- Cơ quan trung ương của các tổ chức chính trị - xã hội;",
+      "bbox": [
+        0.1792,
+        0.7422,
+        0.5907,
+        0.7566
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p2_l39": {
+      "id": "p2_l39",
+      "page": 2,
+      "text": "- Các thành viên Ban Chỉ đạo quốc gia về IUU;",
+      "bbox": [
+        0.1792,
+        0.7572,
+        0.5302,
+        0.7717
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p2_l40": {
+      "id": "p2_l40",
+      "page": 2,
+      "text": "- VPCP: BTCN, các PCN, Trợ lý TTg,",
+      "bbox": [
+        0.1792,
+        0.7722,
+        0.4661,
+        0.7867
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    },
+    "p2_l41": {
+      "id": "p2_l41",
+      "page": 2,
+      "text": "các Vụ, Cục, Công báo;",
+      "bbox": [
+        0.1884,
+        0.7872,
+        0.3649,
+        0.8017
+      ],
+      "reading_order": 41,
+      "ocr_confidence": null
+    },
+    "p2_l42": {
+      "id": "p2_l42",
+      "page": 2,
+      "text": "- Lưu: VT, NN (2).",
+      "bbox": [
+        0.1792,
+        0.8022,
+        0.3086,
+        0.8154
+      ],
+      "reading_order": 42,
+      "ocr_confidence": null
+    }
+  },
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ\nSố: 1516/QĐ-TTg",
+      "line_ids": [
+        "p1_l1",
+        "p1_l4"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 10 tháng 8 năm 2026",
+      "line_ids": [
+        "p1_l2",
+        "p1_l3",
+        "p1_l5"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "QUYẾT ĐỊNH\nBan hành Kế hoạch hành động thực hiện các biện pháp khắc phục\nkhuyến nghị của Ủy ban châu Âu tại đợt thanh tra lần thứ 5 về\nchống khai thác hải sản bất hợp pháp, không báo cáo và không theo quy định",
+      "line_ids": [
+        "p1_l6",
+        "p1_l7",
+        "p1_l8",
+        "p1_l9"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "line_ids": [
+        "p1_l10"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;\nCăn cứ Luật Thủy sản ngày 21 tháng 11 năm 2017;\nCăn cứ Chỉ thị số 32-CT/TW ngày 10 tháng 4 năm 2024 của Ban Bí thư\nvề tăng cường sự lãnh đạo của Đảng đối với công tác chống khai thác thủy sản\nbất hợp pháp, không báo cáo, không theo quy định và phát triển bền vững\nngành thủy sản;\nCăn cứ Công điện số 34/CĐ-TTg ngày 25 tháng 4 năm 2026 của\nThủ tướng Chính phủ về khắc phục triệt để các tồn tại, hạn chế trong chống\nkhai thác hải sản bất hợp pháp, không báo cáo và không theo quy định;\nCăn cứ Quyết định số 815/QĐ-TTg ngày 07 tháng 5 năm 2026 của\nThủ tướng Chính phủ về kiện toàn Ban Chỉ đạo quốc gia về chống khai thác\nhải sản bất hợp pháp, không báo cáo và không theo quy định và phát triển bền\nvững ngành thủy sản;",
+      "line_ids": [
+        "p1_l11",
+        "p1_l12",
+        "p1_l13",
+        "p1_l14",
+        "p1_l15",
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trường.",
+      "line_ids": [
+        "p1_l25"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "QUYẾT ĐỊNH:",
+      "line_ids": [
+        "p1_l26"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Điều 1. Ban hành kèm theo Quyết định này “Kế hoạch hành động thực\nhiện các biện pháp khắc phục khuyến nghị của Ủy ban châu Âu (EC) tại đợt\nthanh tra lần thứ 5 về chống khai thác hải sản bất hợp pháp, không báo cáo và\nkhông theo quy định (IUU)” (sau đây gọi tắt là Kế hoạch hành động).",
+      "line_ids": [
+        "p1_l27",
+        "p1_l28",
+        "p1_l29",
+        "p1_l30"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "Điều 2. Tổ chức thực hiện",
+      "line_ids": [
+        "p1_l31"
+      ],
+      "ocr_confidence": null
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "1. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố ven\nbiển, có tàu cá căn cứ chức năng, nhiệm vụ, quyền hạn được giao tổ chức triển\nkhai Kế hoạch bảo đảm quyết liệt, đồng bộ, thực chất, đúng tiến độ và chịu\ntrách nhiệm toàn diện về kết quả thực hiện.",
+      "line_ids": [
+        "p1_l32",
+        "p1_l33",
+        "p1_l34",
+        "p1_l35"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "2. Giao Bộ Nông nghiệp và Môi trường (Cơ quan thường trực Ban Chỉ\nđạo quốc gia về IUU) giúp Chính phủ, Thủ tướng Chính phủ thường xuyên\nkiểm tra, giám sát, hướng dẫn, đôn đốc việc thực hiện Kế hoạch; định kỳ, đột\nxuất tổng hợp, báo cáo đánh giá kết quả thực hiện và kịp thời đề xuất Thủ tướng\nChính phủ, Trưởng Ban Chỉ đạo quốc gia về IUU xem xét, chỉ đạo xử lý các\nkhó khăn, vướng mắc trong công tác chống khai thác IUU và trách nhiệm của\ncác bộ, ngành, địa phương có liên quan không hoàn thành chức trách, nhiệm vụ\nđược giao.",
+      "line_ids": [
+        "p2_l1",
+        "p2_l2",
+        "p2_l3",
+        "p2_l4",
+        "p2_l5",
+        "p2_l6",
+        "p2_l7",
+        "p2_l8"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "3. Kinh phí thực hiện Kế hoạch hành động được bảo đảm từ nguồn ngân\nsách nhà nước theo phân cấp ngân sách hiện hành, nguồn kinh phí lồng ghép\ntrong các chương trình, đề án, nhiệm vụ có liên quan và các nguồn kinh phí hợp\npháp khác. Các bộ, ngành, địa phương chủ động bố trí nguồn lực, nhân lực và\nđiều kiện cần thiết, không để chậm tiến độ do thiếu kinh phí hoặc thiếu tổ chức\nthực hiện.",
+      "line_ids": [
+        "p2_l9",
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13",
+        "p2_l14"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "Điều 3. Hiệu lực thi hành",
+      "line_ids": [
+        "p2_l15"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+      "line_ids": [
+        "p2_l16"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "Điều 4. Trách nhiệm thi hành",
+      "line_ids": [
+        "p2_l17"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b6": {
+      "id": "p2_b6",
+      "text": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các\ntỉnh, thành phố ven biển, có tàu cá, các thành viên Ban Chỉ đạo quốc gia về\nIUU, Thủ trưởng các cơ quan, đơn vị và tổ chức, cá nhân có liên quan chịu\ntrách nhiệm thi hành Quyết định này.",
+      "line_ids": [
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b7": {
+      "id": "p2_b7",
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- Tỉnh ủy, thành ủy, HĐND, UBND các tỉnh, TP ven biển, có tàu cá;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Quốc hội;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- Các thành viên Ban Chỉ đạo quốc gia về IUU;\n- VPCP: BTCN, các PCN, Trợ lý TTg,\ncác Vụ, Cục, Công báo;\n- Lưu: VT, NN (2).",
+      "line_ids": [
+        "p2_l22",
+        "p2_l24",
+        "p2_l26",
+        "p2_l27",
+        "p2_l28",
+        "p2_l29",
+        "p2_l30",
+        "p2_l31",
+        "p2_l32",
+        "p2_l33",
+        "p2_l34",
+        "p2_l36",
+        "p2_l37",
+        "p2_l38",
+        "p2_l39",
+        "p2_l40",
+        "p2_l41",
+        "p2_l42"
+      ],
+      "ocr_confidence": null
+    },
+    "p2_b8": {
+      "id": "p2_b8",
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nHồ Quốc Dũng",
+      "line_ids": [
+        "p2_l23",
+        "p2_l25",
+        "p2_l35"
+      ],
+      "ocr_confidence": null
+    }
+  }
+}
