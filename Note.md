@@ -17,10 +17,6 @@ python -m src.m1_document_processing.run_m1_digital
 
     + trong _resolve_effective_column, ép các dòng khớp _is_doc_type_heading luôn nhận làn "FULL_OR_CENTER"
 
-    + điều chỉnh r"^(Phần|Chương|Mục|Tiểu\s+mục|PHẦN|CHƯƠNG|MỤC|TIỂU\s+MỤC)\s+([IVXLCDM]+|\d+)(?!\.\d)\b"
-    -> r"^(Phần|Chương|Mục|Tiểu\s+mục|PHẦN|CHƯƠNG|MỤC|TIỂU\s+MỤC)\s+([IVXLCDM]+|\d+)(?!\.\d)\b"
-    Tránh câu viện dẫn "trích dẫn từ mục 6.5" bị lầm tưởng thành tiêu đề cấu trúc Mục (theo NDD30 là Mục or MỤC)
-
     + Thêm phần xử lý vùng Footer trong _resolve_effective_column
 
 3. Version 3
