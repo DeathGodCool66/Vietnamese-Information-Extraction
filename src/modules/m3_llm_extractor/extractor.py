@@ -1,6 +1,6 @@
 """Public functions for m3_llm_extractor; processing method is TBD."""
 
-from src.models import DocumentRepresentation, TargetSchema, RetrievalResult, ExtractionResult
+from src.contract.models import DocumentRepresentation, TargetSchema, RetrievalResult, ExtractionResult
 
 
 def extract_fields(

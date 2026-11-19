@@ -1,6 +1,6 @@
 """Public functions for m4_grounding_verifier; processing method is TBD."""
 
-from src.models import DocumentRepresentation, TargetSchema, ExtractionResult, ValidationResult, FinalOutput
+from src.contract.models import DocumentRepresentation, TargetSchema, ExtractionResult, ValidationResult, FinalOutput
 
 
 def validate_fields(

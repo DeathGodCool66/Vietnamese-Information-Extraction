@@ -49,8 +49,8 @@ class RetrievalUnit(ContractModel):
     id: NonEmpty
     text: NonEmpty
     line_ids: list[NonEmpty] = Field(min_length=1)
-    ocr_confidence: Confidence | None
-
+    ocr_confidence: Confidence | None   # Always None
+    
 
 class DocumentRepresentation(ContractModel):
     document_id: NonEmpty
@@ -88,7 +88,7 @@ class ExtractedField(ContractModel):
     field_id: NonEmpty
     raw_value: str | None
     value: Value
-    evidence_ids: list[NonEmpty]
+    # evidence_ids: list[NonEmpty]
 
 
 class ExtractionResult(ContractModel):

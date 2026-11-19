@@ -4,11 +4,11 @@ import argparse
 import json
 from pathlib import Path
 
-from src.models import DocumentInput, TargetSchema, PipelineResult
-from src.m1_document_processing.processor import process_document
-from src.m2_semantic_retriever.retriever import retrieve_fields
-from src.m3_llm_extractor.extractor import extract_fields
-from src.m4_grounding_verifier.validator import validate_fields, to_final
+from src.contract.models import DocumentInput, TargetSchema, PipelineResult
+from src.modules.m1_document_processing.processor import process_document
+from src.modules.m2_semantic_retriever.retriever import retrieve_fields
+from src.modules.m3_llm_extractor.extractor import extract_fields
+from src.modules.m4_grounding_verifier.validator import validate_fields, to_final
 
 
 def run_pipeline(
@@ -28,16 +28,17 @@ def run_pipeline(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run the KIE pipeline (module implementations TBD).")
-    parser.add_argument("--input", type=Path, required=True)
-    parser.add_argument("--input-type", choices=["pdf", "image"], required=True)
-    parser.add_argument("--document-id", required=True)
-    parser.add_argument("--mode", choices=["digital", "scanned", "auto"], required=True)
-    parser.add_argument("--schema", type=Path, required=True)
-    parser.add_argument("--top-k", type=int, required=True)
+    # chỉ giữ lại tham số: input doc path, input schema path, pipeline config path, modules output directory, output final path
+    # parser.add_argument("--input", type=Path, required=True)
+    # parser.add_argument("--input-type", choices=["pdf", "image"], required=True)
+    # parser.add_argument("--document-id", required=True)
+    # parser.add_argument("--mode", choices=["digital", "scanned", "auto"], required=True)
+    # parser.add_argument("--schema", type=Path, required=True)
+    # parser.add_argument("--top-k", type=int, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.top_k < 1:
-        parser.error("--top-k must be positive")
+        parser.error("--top-k must be positive")    
     source = DocumentInput(
         document_id=args.document_id,
         source_path=str(args.input),

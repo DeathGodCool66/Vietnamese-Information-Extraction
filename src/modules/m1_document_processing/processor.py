@@ -1,6 +1,7 @@
 """Public functions for m1_document_processing; processing method is TBD."""
 
-from src.models import DocumentInput, DocumentRepresentation
+from src.contract.models import DocumentInput, DocumentRepresentation
+
 
 
 def process_document(
