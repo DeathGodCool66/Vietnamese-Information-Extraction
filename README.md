@@ -1,42 +1,59 @@
 ## Để tránh tình trạng 2 người cùng sửa một file rồi đè lên nhau, nguyên tắc là KHÔNG COMMIT THẲNG VÀO NHÁNH main.
 
-## 1. Cấu trúc khởi đầu
-
-Thiết kế dữ liệu nằm trong [design.md](docs/design.md). Khung code hiện gồm:
+## 1. Cấu trúc mã nguồn
 
 ```text
 src/
 ├── __init__.py
-├── models.py
 ├── main.py
-├── m1_document_processing/
+├── contract/
 │   ├── __init__.py
-│   └── processor.py
-├── m2_semantic_retriever/
-│   ├── __init__.py
-│   └── retriever.py
-├── m3_llm_extractor/
-│   ├── __init__.py
-│   └── extractor.py
-└── m4_grounding_verifier/
+│   └── models.py
+└── modules/
     ├── __init__.py
-    └── validator.py
+    ├── m1_document_processing/
+    │   ├── __init__.py
+    │   └── processor.py
+    ├── m2_semantic_retriever/
+    │   ├── __init__.py
+    │   └── retriever.py
+    ├── m3_llm_extractor/
+    │   ├── __init__.py
+    │   └── extractor.py
+    └── m4_grounding_verifier/
+        ├── __init__.py
+        └── validator.py
 ```
 
-- models.py chứa các model Pydantic dùng chung; M1 có lines và retrieval_units dạng dict id → object.
-- Mỗi module có một file chứa hàm xử lý và __init__.py rỗng; tạm thời không có main.py riêng.
-- src/main.py điều phối toàn bộ pipeline bằng lời gọi hàm trực tiếp.
-- Các file __init__.py để rỗng, đánh dấu package và hỗ trợ import; không cần thêm logic vào đó.
-- Chưa tách contracts.py hoặc interfaces.py. Kiểm tra liên đối tượng và thuật toán module vẫn là TODO.
-- Data, proposal và các tài liệu hiện có được giữ nguyên.
+- `src/contract/models.py` chứa các model Pydantic dùng chung.
+- **M1** biểu diễn tài liệu thành các dòng nguồn có vị trí và thứ tự đọc.
+- **M2** tạo retrieval unit từ các dòng nguồn và chọn tối đa `top_k` ứng viên cho mỗi field.
+- **M3** tạo prompt từ schema và ngữ cảnh M2, gọi LLM và chuẩn hóa phản hồi JSON.
+- **M4** kiểm tra và sửa kết quả theo schema, sau đó đóng gói kết quả cuối.
+- `src/main.py` điều phối M1 → M2 → M3 → M4 và ghi các file JSON đầu ra.
 
-## 2. Cài môi trường ảo
-* **Tạo môi trường ảo:**
+## 2. Cài môi trường và chạy pipeline
+
+Mở PowerShell tại thư mục gốc của dự án, tạo môi trường ảo và cài các thư viện:
+
+```powershell
 py -m venv .venv
-
-* **Kích hoạt môi trường ảo**
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process -Force
 .\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+Thay `schema.json` và `document.pdf` bằng đường dẫn đến schema và tài liệu đầu vào:
+
+```powershell
+python -m src.main --schema schema.json --doc document.pdf --modules-output-dir outputs --output final.json
+```
+
+- `--modules-output-dir` là thư mục chứa `m1.json`, `m2.json`, `m3.json` và `m4.json`. Trong `m2.json`, ứng viên có thêm `unit_text` và kết quả theo field có thêm `field_spec` để đọc được nội dung tương ứng với ID.
+- `--output` là đường dẫn tới JSON phẳng của tác vụ trích xuất, ví dụ `{ "document_number": "123/QĐ-UBND" }`.
+
+`document_id` lấy từ tên file tài liệu bỏ phần mở rộng. M2 mặc định lấy tối đa 5 ứng viên mỗi field. Hãy dùng đường dẫn đầu ra mới cho mỗi lần chạy vì chương trình giữ các file đã tồn tại.
+
+Hiện đã có khung điều phối và ghi JSON. Các bước xử lý trong M1–M4 vẫn còn TODO, nên lệnh chưa chạy hết pipeline trên tài liệu thật.
 
 ## 3. Các yêu cầu trong video
 
@@ -47,7 +64,3 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process -Force
 5. Main target: Nên sử dụng cái có sẵn và nối lại thành pipeline của framework.
 6. Môn này trình bày các phương pháp làm trước nhiều hơn. Tìm hiểu và đánh giá các phương pháp đi trước chi tiết hơn. Đánh giá về số trong bài báo thì càng tốt.
 7. Plan thêm phần chia công việc vì có đánh giá làm nhóm. Dùng template gg sheet.
-
-## 4. Cập nhật file build_dataset_catalog.py
-
-File này dùng fitz trong PyMuPDF để xác định cái nào là scan hay digital để lấy dataset dễ dàng hơn. Nếu scan mà nằm trong data/raw/digital thì sẽ cảnh báo khi chạy.
