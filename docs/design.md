@@ -1,67 +1,53 @@
 # Thiết kế framework KIE cho văn bản hành chính tiếng Việt
 
-> Bản thiết kế tham khảo v2: kiến trúc, hợp đồng dữ liệu và interface Python.
-> Data models và khung hàm đã được khởi tạo trong src; cơ chế xử lý của từng module và các kiểm tra contract liên đối tượng vẫn là TBD.
 
-## 1. Mục tiêu và các quyết định giữ nguyên
+> Bản thiết kế tham khảo cho giai đoạn 2, gồm kiến trúc, phương pháp dự kiến, hợp đồng dữ liệu và thiết kế dataset.
 
-Bài toán: **F(D, S) → Y**, trong đó D là tài liệu hành chính tiếng Việt, S là Target Schema động, Y là dữ liệu có cấu trúc theo S.
+## 1. Tổng quan hệ thống
 
-Tài liệu này cụ thể hóa bản JSON đã phác thảo trong design ban đầu, đối chiếu với [proposal](../proposal.pdf), nhất là phần 1.2, 3 và 4. Phạm vi gồm PDF digital, PDF scan và ảnh; không xây OCR hay LLM mới từ đầu. LLM có thể được dùng qua API hoặc triển khai cục bộ. Các trường có thể là thông tin định danh hoặc nội dung nghiệp vụ cần phân tích/tổng hợp ngữ nghĩa.
+Bài toán **F(D, S) → Y** nhận tài liệu hành chính tiếng Việt `D` và Target Schema `S` do người dùng cung cấp, rồi trả dữ liệu có cấu trúc `Y` theo schema. Tập field thay đổi theo yêu cầu trích xuất. Các ví dụ trong tài liệu minh họa hợp đồng dữ liệu.
 
-Giữ kiến trúc bốn module:
+- **Đầu vào:** PDF digital có lớp văn bản hoặc PDF scanned cần OCR, cùng Target Schema mô tả các field cần trích xuất.
+- **Đầu ra:** JSON phẳng `{field_id: value}` với đầy đủ key trong Target Schema. Field không tìm được giá trị hoặc vẫn chưa có giá trị hợp lệ sau giới hạn xử lý được giữ là `null`.
 
-1. **M1 — Document Processing:** tạo biểu diễn tài liệu gồm text, vị trí và các retrieval unit.
-2. **M2 — Field-guided Retrieval:** chọn retrieval unit ứng viên theo mô tả từng field; giữ hướng truy hồi ngữ nghĩa trong proposal.
-3. **M3 — LLM Extraction:** trích xuất giá trị ứng viên từ ngữ cảnh được chọn.
-4. **M4 — Validation / Grounding and Verification:** kiểm tra nguồn bằng chứng, chuẩn hóa và quyết định giá trị được chấp nhận.
+Framework gồm bốn module:
 
-**Target Schema động** nghĩa là tập field đến từ dữ liệu đầu vào, không viết cố định trong code. Các field `document_number`, `issue_date`, `signer` trong ví dụ không giới hạn framework vào ba field này.
+1. **M1 — Document Processing:** trích xuất văn bản, chuẩn hóa dòng nguồn và trả `DocumentRepresentation`.
+2. **M2 — Field-guided Retrieval:** tạo retrieval unit từ các dòng nguồn và xếp hạng unit theo từng field. Baseline dùng mỗi dòng làm một unit.
+3. **M3 — LLM Extraction.** Dùng ngữ cảnh M2 đã chọn để trích xuất toàn bộ các field trong một lần gọi LLM ở lượt đầu và trả JSON phẳng.
+4. **M4 — Validation and Correction.** Kiểm tra cấu trúc, tập key, kiểu và ràng buộc của Target Schema. Yêu cầu M3 trích xuất lại các field cần sửa.
 
-Chọn tổ chức **modular monolith**: mỗi module cung cấp hàm xử lý chính; main.py gọi trực tiếp các hàm trong cùng tiến trình Python. Chưa cần CLI hoặc executable riêng cho từng module.
-
-Tài liệu tập trung vào contract/interface để bắt đầu hiện thực. Thuật toán gom retrieval unit, retriever cụ thể, embedding model, prompt, grounding và retry vẫn là **TBD**, có trade-off ở mục 10.
-
-### Luồng dữ liệu nền
+### Luồng dữ liệu
 
 ```text
-DocumentInput ── M1 ──> DocumentRepresentation
-                               │
-TargetSchema + DocumentRepresentation ── M2 ──> RetrievalResult
-                                                    │
-TargetSchema + DocumentRepresentation + RetrievalResult
-                            └── M3 ──> ExtractionResult
-                                              │
-TargetSchema + DocumentRepresentation + ExtractionResult
-                            └── M4 ──> ValidationResult
-                                              │
-                       chiếu theo TargetSchema ──> FinalOutput
+DocumentInput → M1 → DocumentRepresentation
+DocumentRepresentation + TargetSchema → M2 → RetrievalResult
+Ngữ cảnh từ RetrievalResult + TargetSchema → M3 → ExtractionResult
+RetrievalResult + TargetSchema + ExtractionResult → M4 → ValidationResult
+ValidationResult → runner → FinalOutput
+                    └─ gọi lại M3 cho nhóm field cần sửa
 ```
 
-Đây là luồng một lượt để đặc tả I/O. Vòng phản hồi kiểm chứng–trích xuất lại theo proposal vẫn là hướng cần khảo sát; chưa chốt cách điều phối hoặc điều kiện retry.
-
-JSON M2 chỉ chứa tham chiếu retrieval unit. Do đó M3 phải nhận cả DocumentRepresentation để tra nội dung, không chỉ nhận RetrievalResult. M4 cũng cần DocumentRepresentation để đối chiếu bằng chứng.
+Runner điều phối trong cùng tiến trình Python. `RetrievalResult` chứa các unit và danh sách ứng viên theo field. Runner dùng kết quả M2 để chuẩn bị ngữ cảnh cho M3 và chuyển cùng kết quả đó vào M4.
 
 ## 2. Quy ước chung
 
-| Thành phần | Quy ước v2 |
+| Thành phần | Quy ước |
 | --- | --- |
-| JSON | UTF-8, JSON hợp lệ; không dùng dấu phẩy thừa, `...`, NaN hoặc Infinity trong file thực tế. |
-| Tên thuộc tính | `snake_case`; M1 có hai dict cấp tài liệu: `lines` và `retrieval_units`. Các payload sau giữ `results`, `fields`, `evidence`. |
-| `document_id` | Chuỗi không rỗng định danh tài liệu; thống nhất qua các module. |
-| `schema_id` | Chuỗi không rỗng định danh một định nghĩa schema. Khi thay đổi tập field hoặc ý nghĩa/type/mô tả, cấp id mới. |
-| `field_id` | Tham chiếu đúng `TargetSchema.fields[].id`, phân biệt hoa/thường; không suy từ tên hiển thị. |
-| Line/unit ID | Duy nhất trong từng dict của một DocumentRepresentation; ví dụ line `p1_l1`, unit `ru_0001`. Key dict phải bằng thuộc tính `id` của object tương ứng. |
-| Trang | Đánh số từ 1; mỗi line có `page` trong 1..total_pages. Trang rỗng được tính trong total_pages nhưng không có line; không cần object trang riêng. |
-| `bbox` | Thuộc line nguồn: [xmin, ymin, xmax, ymax], chuẩn hóa về [0, 1], gốc trên trái, x sang phải, y xuống dưới; xmin < xmax, ymin < ymax. RetrievalUnit không có bbox duy nhất. |
-| `reading_order` | Thuộc line: thứ tự đọc trong từng trang, bắt đầu từ 1 và liên tục. Không suy thứ tự đọc từ thứ tự key trong dict; thuật toán xác định là TBD. |
-| `ocr_confidence` | Số hữu hạn trong [0, 1] hoặc `null`. PDF digital dùng `null` vì không thực hiện OCR; OCR không cung cấp confidence cũng dùng `null`. |
-| Thiếu giá trị | Dùng `null`, không dùng chuỗi rỗng, `"null"` hoặc giá trị giả. Lỗi xử lý không được biến thành kết quả thiếu dữ liệu. |
-| Tập field | M2, M3, M4 có đúng một mục cho mỗi field, theo thứ tự Target Schema. Final có đủ key schema và không có key ngoài schema. |
-| Tham chiếu | M2 `unit_id` và M3/M4 `evidence_ids` trỏ tới retrieval_units; RetrievalUnit.line_ids trỏ tới lines. Không dùng lẫn line ID với unit ID. |
-| Thay đổi contract | Cập nhật đồng thời tài liệu, model và nơi đọc/ghi khi đổi tên, ý nghĩa hoặc ràng buộc bắt buộc. Các ví dụ trong tài liệu cùng thuộc contract v2. |
+| JSON | UTF-8, key duy nhất trong mỗi object và số hữu hạn. |
+| Tên thuộc tính | Dùng `snake_case` cho các thuộc tính cố định. Key của M3 và đầu ra cuối lấy từ ID trong Target Schema. |
+| `document_id` | Chuỗi không rỗng định danh tài liệu, thống nhất giữa M1 và M2. |
+| `schema_id` | Chuỗi không rỗng định danh một định nghĩa schema. Cấp ID mới khi đổi tập field, ý nghĩa, kiểu hoặc mô tả. |
+| `field_id` | Lấy đúng từ `TargetSchema.fields[].id` và phân biệt hoa/thường. |
+| Line/unit ID | Duy nhất trong mapping tương ứng. Key phải trùng thuộc tính `id` của object. |
+| Trang | Đánh số từ 1. Trang trống vẫn được tính vào `total_pages`. |
+| `bbox` | Thuộc dòng nguồn, theo thứ tự `[xmin, ymin, xmax, ymax]`, chuẩn hóa về `[0, 1]`. Gốc tọa độ ở trên trái, x sang phải, y xuống dưới. |
+| `reading_order` | Thứ tự đọc của dòng trong mỗi trang, bắt đầu từ 1. Tra thứ tự qua thuộc tính này thay vì thứ tự key trong dict. |
+| `ocr_confidence` | Thuộc dòng nguồn. Giá trị là số hữu hạn trong `[0, 1]` hoặc `null`. PDF digital dùng `null`. |
+| Tham chiếu | `unit_id` của ứng viên trỏ vào `RetrievalResult.retrieval_units`. Mỗi `line_id` của unit trỏ vào `DocumentRepresentation.lines`. |
+| Giá trị thiếu | Dùng JSON `null`. Một key có giá trị `null` và một key bị thiếu là hai trường hợp khác nhau. |
 
-Các artefact M1–M4 phải thuộc cùng tài liệu, cùng schema và cùng lần xử lý. ID retrieval unit chỉ ổn định trong biểu diễn đã lưu. Chạy lại M1 với cách gom retrieval unit khác thì phải chạy lại các bước phụ thuộc; không ghép retrieval cũ với document mới chỉ vì trùng `document_id`. Contract v2 chưa có hash/version tự phát hiện mọi trường hợp trộn artefact.
+Runner ghép các artefact thuộc cùng tài liệu, schema và lần xử lý. Khi đổi cách tạo unit, có thể dùng lại biểu diễn tài liệu của M1 và chạy lại M2. Unit ID được tra trong chính kết quả M2 đã tạo ra nó.
 
 ## 3. Target Schema
 
@@ -74,14 +60,14 @@ Các artefact M1–M4 phải thuộc cùng tài liệu, cùng schema và cùng l
     {
       "id": "document_number",
       "name": "Số ký hiệu",
-      "description": "Số và ký hiệu định danh văn bản, không gồm nhãn Số:",
+      "description": "Số và ký hiệu định danh văn bản",
       "type": "string"
     },
     {
       "id": "issue_date",
       "name": "Ngày ban hành",
-      "description": "Ngày ban hành của văn bản đang xét, không phải ngày của văn bản được viện dẫn",
-      "type": "date"
+      "description": "Ngày ban hành của văn bản",
+      "type": "string"
     },
     {
       "id": "signer",
@@ -96,78 +82,59 @@ Các artefact M1–M4 phải thuộc cùng tài liệu, cùng schema và cùng l
 - `id`: khóa dùng trong code, retrieval, extraction và Final; duy nhất trong schema.
 - `name`: tên dễ đọc cho người dùng/mô hình.
 - `description`: mô tả ý nghĩa và phạm vi field, giúp phân biệt các thông tin gần nhau.
-- `type`: một trong `string`, `date`, `number` ở v2.
-- Schema có ít nhất một field. Không thêm `required`: mọi field đều được yêu cầu trích xuất và phải xuất hiện ở Final; không tìm thấy thì trả `null`.
+- `type`: `string` hoặc `number`.
 
-### Kiểu tại Final
+### Kiểu giá trị
 
 | `type` | Giá trị hợp lệ ngoài `null` | Ví dụ |
 | --- | --- | --- |
-| `string` | Chuỗi không rỗng sau khi bỏ khoảng trắng hai đầu | `"123/QĐ-UBND"` |
-| `date` | Ngày hợp lệ theo lịch, dạng chuỗi `YYYY-MM-DD` | `"2026-11-05"` |
-| `number` | JSON number hữu hạn; không phải boolean hoặc chuỗi số | `123`, `12.5` |
+| `string` | Chuỗi không rỗng sau khi bỏ khoảng trắng hai đầu | `"123/QĐ-UBND"`, `"2026-11-05"` |
+| `number` | Số hữu hạn theo kiểu JSON number | `123`, `12.5` |
 
-M4 chịu trách nhiệm chuẩn hóa giá trị cuối. Không tự điền phần ngày bị thiếu hoặc đoán cách đọc một chuỗi số mơ hồ; quy tắc chuyển đổi chi tiết là TBD.
+Ngày ban hành (ví dụ `issue_date`) dùng kiểu `string`.
 
-Field nghiệp vụ như nội dung quyết định, trách nhiệm hoặc điều kiện có thể biểu diễn bằng `string` ở v2, kể cả khi giá trị cần tổng hợp từ nhiều retrieval unit. V2 chưa hỗ trợ array/object hoặc nhiều giá trị riêng biệt cho một field. Khi cần, mở rộng contract thay vì nhét JSON con vào một chuỗi.
+Field nghiệp vụ như nội dung quyết định, trách nhiệm hoặc điều kiện có thể biểu diễn bằng `string`, kể cả khi giá trị cần tổng hợp từ nhiều retrieval unit. Chưa hỗ trợ array/object hoặc nhiều giá trị riêng biệt cho một field. Khi cần, mở rộng contract thay vì nhét JSON con vào một chuỗi.
 
 ## 4. M1 — Document Processing
 
 ### 4.1. Đầu vào
 
+M1 tiếp nhận PDF digital hoặc PDF scanned. Payload `DocumentInput` gồm đường dẫn đến tệp PDF và mã dùng để nhận diện tệp trong các kết quả trung gian.
+
 ```json
 {
   "document_id": "doc_0001",
-  "source_path": "data/raw/digital_pdf/doc_0001.pdf",
-  "source_type": "pdf",
-  "mode": "digital"
+  "source_path": "data/raw/digital_pdf/doc_0001.pdf"
 }
 ```
 
-- `source_path`: đường dẫn tài liệu mà tiến trình đọc được; chỉ là tham số chạy, không đưa vào prompt.
-- `source_type`: `pdf` hoặc `image`. V2 quy ước một file ảnh là một trang; nhiều ảnh thành một tài liệu là phần mở rộng TBD.
-- `mode`: `digital`, `scanned` hoặc `auto`.
-- Nhánh PDF digital định hướng dùng **PyMuPDF**; PDF scan/ảnh dùng **PaddleOCR**, theo thiết kế hiện có.
-- Ảnh chỉ dùng `scanned` hoặc `auto`; `digital` cho ảnh là cấu hình không hợp lệ.
-- Tiêu chí `auto`, xử lý PDF trộn digital/scan và fallback là TBD. Nếu adapter/nhánh chưa hiện thực thì báo lỗi rõ, không ngầm trả kết quả rỗng.
-- M1 không cần Target Schema; biểu diễn tài liệu có thể dùng lại cho schema khác.
+M1 tự chọn nhánh xử lý dựa trên PDF. Biểu diễn tài liệu tạo ra có thể dùng lại với nhiều Target Schema.
 
-### 4.2. Line và RetrievalUnit
+### 4.2. Dòng nguồn
 
-- **SourceLine:** dòng do tầng trích xuất/OCR tạo ra, gồm id, text, page, bbox, reading_order và ocr_confidence. Đây là dữ liệu nguồn phục vụ truy vết vị trí.
-- **RetrievalUnit:** đơn vị nội dung để M2 truy hồi, gồm id, text, line_ids và ocr_confidence. Không giả định unit là một khối bố cục hoặc một đoạn văn.
-- Một unit có thể tham chiếu nhiều line không liền kề, trên nhiều trang. Các unit có thể dùng chung line; không yêu cầu chúng phân hoạch toàn bộ tài liệu.
-- Unit không có một page/bbox/reading_order không gian duy nhất. Vị trí nguồn được lấy qua line_ids; thứ tự line_ids thể hiện trình tự nguồn được dùng cho unit, không phụ thuộc thứ tự key trong dict.
-- Unit.text cần được hỗ trợ bởi các line nguồn. Chưa bắt buộc text bằng phép nối toàn bộ line: unit có thể dùng một phần nội dung line. Cách phân đoạn, kết hợp, xử lý phần chồng lấn và tạo text là **TBD**.
-- Confidence của line là giá trị engine cung cấp hoặc null. Confidence của unit chỉ có nếu đã định nghĩa cách tổng hợp từ nguồn; chưa có quy tắc thì null. Không tự coi đây là độ tin cậy của extraction.
+- **SourceLine** là một dòng văn bản sau khi trích xuất hoặc OCR, gồm `id`, `text`, `page`, `bbox`, `reading_order` và `ocr_confidence`.
 
-### 4.3. Đầu ra: DocumentRepresentation — M1 → M2
+### 4.3. Phương pháp dự kiến
 
-Hai thuộc tính **lines** và **retrieval_units** là dict bắt buộc, ở cấp tài liệu:
+1. Với PDF digital, dự kiến dùng PyMuPDF để lấy văn bản và tọa độ từ lớp văn bản.
+2. Với PDF scanned, kết xuất các trang thành ảnh rồi dùng PaddleOCR để nhận dạng dòng tiếng Việt, vị trí và độ tin cậy.
+3. Chuyển kết quả hai nhánh về cùng biểu diễn theo dòng. Chuẩn hóa bbox theo kích thước trang và xác định thứ tự đọc. Quy tắc xử lý khoảng trắng, ranh giới dòng, nhiễu và cấu hình OCR sẽ được xác định khi thử nghiệm.
+4. Trả `DocumentRepresentation` để M2 dùng các dòng nguồn khi tạo unit.
 
-- `lines: dict[line_id, SourceLine]`
-- `retrieval_units: dict[unit_id, RetrievalUnit]`
-- Mỗi entry có dạng `id → {id, các thuộc tính tương ứng}`. Key phải khớp chính xác object.id; ID được giữ trong object để object vẫn đầy đủ khi được lấy ra riêng.
-- Không có text thì hai dict là {}; không bỏ key hoặc dùng null.
-- Không cần dựng thêm index từ list để tra theo ID. Khi đọc JSON thành typed models, hai trường vẫn là dict.
+### 4.4. Đầu ra: DocumentRepresentation — M1 → M2
 
-Ví dụ dưới đây có một unit tham chiếu nguồn trên hai trang. Các unit dùng cho số hiệu/ngày ở các module sau vẫn là ru_0001 và ru_0002.
+`DocumentRepresentation` gồm `document_id`, `total_pages` và `lines`. `lines` là dict ánh xạ `line_id` tới `SourceLine`, với key khớp `id` của object. Tài liệu không có dòng văn bản dùng `"lines": {}`.
 
 ```json
 {
   "document_id": "doc_0001",
-  "total_pages": 2,
+  "total_pages": 1,
   "lines": {
     "p1_l1": {
       "id": "p1_l1",
       "page": 1,
       "text": "Số: 123/QĐ-UBND",
-      "bbox": [
-        0.1,
-        0.12,
-        0.4,
-        0.15
-      ],
+      "bbox": [0.1, 0.12, 0.4, 0.15],
       "reading_order": 1,
       "ocr_confidence": null
     },
@@ -175,87 +142,15 @@ Ví dụ dưới đây có một unit tham chiếu nguồn trên hai trang. Các
       "id": "p1_l2",
       "page": 1,
       "text": "Hà Nội, ngày 05 tháng 11 năm 2026",
-      "bbox": [
-        0.55,
-        0.12,
-        0.95,
-        0.15
-      ],
+      "bbox": [0.55, 0.12, 0.95, 0.15],
       "reading_order": 2,
-      "ocr_confidence": null
-    },
-    "p1_l3": {
-      "id": "p1_l3",
-      "page": 1,
-      "text": "Điều 1. Giao Phòng A thực hiện nhiệm vụ.",
-      "bbox": [
-        0.1,
-        0.4,
-        0.9,
-        0.45
-      ],
-      "reading_order": 3,
-      "ocr_confidence": null
-    },
-    "p2_l1": {
-      "id": "p2_l1",
-      "page": 2,
-      "text": "Hoàn thành trước ngày 30 tháng 11 năm 2026.",
-      "bbox": [
-        0.1,
-        0.12,
-        0.9,
-        0.16
-      ],
-      "reading_order": 1,
-      "ocr_confidence": null
-    }
-  },
-  "retrieval_units": {
-    "ru_0001": {
-      "id": "ru_0001",
-      "text": "Số: 123/QĐ-UBND",
-      "line_ids": [
-        "p1_l1"
-      ],
-      "ocr_confidence": null
-    },
-    "ru_0002": {
-      "id": "ru_0002",
-      "text": "Hà Nội, ngày 05 tháng 11 năm 2026",
-      "line_ids": [
-        "p1_l2"
-      ],
-      "ocr_confidence": null
-    },
-    "ru_0003": {
-      "id": "ru_0003",
-      "text": "Điều 1. Giao Phòng A thực hiện nhiệm vụ.\nHoàn thành trước ngày 30 tháng 11 năm 2026.",
-      "line_ids": [
-        "p1_l3",
-        "p2_l1"
-      ],
       "ocr_confidence": null
     }
   }
 }
 ```
 
-Truy vấn trong Python:
-
-```python
-unit = document.retrieval_units["ru_0003"]
-source_lines = [document.lines[line_id] for line_id in unit.line_ids]
-locations = [(line.page, line.bbox) for line in source_lines]
-```
-
-Ví dụ này trả vị trí nguồn trên trang 1 và trang 2; không tạo một bbox bao gộp qua hai trang.
-
-Thay đổi này thay contract cũ `pages[].blocks[]` bằng hai mapping toàn tài liệu. Thông tin không gian của dữ liệu nguồn được giữ tại line; retrieval unit lưu tham chiếu nguồn thay cho một bbox duy nhất. Lines và line_ids nay bắt buộc có để M4 truy nguyên từ unit về nguồn.
-
-M2 đổi `block_id` thành `unit_id`. M3/M4 giữ tên `evidence_ids` nhưng các ID này tham chiếu retrieval unit. Artefact theo contract cũ phải được chuyển đổi hoặc tạo lại đồng bộ; đổi tên ID đơn thuần không đủ nếu nội dung/nguồn của unit đã thay đổi.
-
-Lỗi mở tài liệu, lỗi OCR hoặc nhánh chưa hỗ trợ là lỗi thực thi. Không xuất kết quả thiếu trang do chỉ xử lý thành công một phần. ID không tồn tại hoặc key khác object.id là lỗi contract, không được coi là không có thông tin.
+Lỗi mở tài liệu, lỗi OCR hoặc nhánh chưa hỗ trợ được báo riêng. Key trong `lines` khác `id` của object là lỗi contract.
 
 ## 5. M2 — Field-guided Retrieval
 
@@ -263,25 +158,50 @@ Lỗi mở tài liệu, lỗi OCR hoặc nhánh chưa hỗ trợ là lỗi thự
 
 **Đầu vào đầy đủ:** DocumentRepresentation + TargetSchema + `top_k` (số nguyên dương từ cấu hình chạy).
 
-M2 sử dụng `id`, `name`, `description`, `type` để định hướng tìm retrieval unit cho từng field. Proposal định hướng biểu diễn vector và tương đồng ngữ nghĩa; embedding model, cách tạo query, xếp hạng, BM25 làm đối chứng hay hybrid đều chưa chốt.
+### Tạo retrieval unit
+
+M2 tạo các unit từ `document.lines` trước khi đưa văn bản vào mô hình embedding. Ranh giới của unit quyết định nội dung được biểu diễn thành vector, nên cách chia hoặc gom dòng có thể làm thay đổi điểm và thứ hạng dù vẫn dùng cosine similarity.
+
+**Baseline tạm thời dùng mỗi `SourceLine` làm một unit.** Mỗi unit có `id` riêng, `text` lấy từ dòng nguồn và `line_ids` chứa đúng một ID dòng. `line_ids` vẫn là danh sách để thử gom nhiều dòng sau này. Page, bbox và confidence được tra từ dòng nguồn khi cần.
+
+### Phương pháp dự kiến
+
+1. Tạo retrieval unit từ các dòng M1 trả về theo quy tắc trên.
+2. Tách từ cho nội dung unit và nội dung mô tả từng field trước khi đưa vào cùng mô hình embedding `bkai-foundation-models/vietnamese-bi-encoder`. [Hướng dẫn của mô hình](https://huggingface.co/bkai-foundation-models/vietnamese-bi-encoder)
+3. Tính cosine similarity giữa vector của field và vector của từng unit.
+4. Giữ các unit đạt ngưỡng, xếp hạng theo điểm giảm dần và lấy tối đa `top_k` ứng viên cho mỗi field. Cách kết hợp tên và mô tả field thành truy vấn, ngưỡng điểm và giá trị `top_k` sẽ được xác định khi triển khai.
 
 ### Đầu ra: RetrievalResult — M2 → M3
+
+`RetrievalResult` chứa `retrieval_units` để tra unit theo ID và `results` để lưu ứng viên theo từng field.
 
 ```json
 {
   "document_id": "doc_0001",
   "schema_id": "admin_doc",
+  "retrieval_units": {
+    "ru_0001": {
+      "id": "ru_0001",
+      "text": "Số: 123/QĐ-UBND",
+      "line_ids": ["p1_l1"]
+    },
+    "ru_0002": {
+      "id": "ru_0002",
+      "text": "Hà Nội, ngày 05 tháng 11 năm 2026",
+      "line_ids": ["p1_l2"]
+    }
+  },
   "results": [
     {
       "field_id": "document_number",
       "evidence": [
-        {"unit_id": "ru_0001", "rank": 1, "score": 8.3}
+        {"unit_id": "ru_0001", "rank": 1, "score": 0.83}
       ]
     },
     {
       "field_id": "issue_date",
       "evidence": [
-        {"unit_id": "ru_0002", "rank": 1, "score": 6.7}
+        {"unit_id": "ru_0002", "rank": 1, "score": 0.67}
       ]
     },
     {
@@ -292,125 +212,34 @@ M2 sử dụng `id`, `name`, `description`, `type` để định hướng tìm r
 }
 ```
 
+- Key trong `retrieval_units` khớp `id` của unit. Mọi `unit_id` trong `results` tra được trong mapping này. Các `line_ids` tra trong `document.lines` của M1.
 - Mỗi field có 0 đến `top_k` ứng viên; không lặp retrieval unit trong cùng field. Một retrieval unit có thể là ứng viên của nhiều field.
 - `rank` bắt đầu từ 1, liên tục, không trùng trong từng field; evidence được sắp theo rank.
-- `score` là điểm retrieval hữu hạn hoặc `null` nếu backend chỉ có thứ hạng. Điểm ví dụ chỉ minh họa contract, không thuộc một retriever đã chọn.
-- Score không mặc định nằm trong [0, 1], không phải xác suất đúng, không so trực tiếp giữa các phương pháp/field. Chiều điểm và cách xử lý hòa điểm thuộc cấu hình retriever; rank là thứ tự ưu tiên cuối.
-- Evidence tại M2 là **ứng viên**, chưa phải bằng chứng đã được xác thực cho giá trị.
-- Không có ứng viên thì `evidence: []`, không bỏ field khỏi results.
-- Bổ sung `schema_id` để gắn kết quả với schema đã sử dụng.
+
+- `score` là cosine similarity trong `[-1, 1]`. Các điểm trong ví dụ chỉ minh họa.
+- `evidence` lưu danh sách ứng viên truy hồi của field. Nếu không có ứng viên thì danh sách rỗng.
+- `schema_id` gắn kết quả với schema đã dùng để truy hồi.
+
+Ví dụ tra nội dung ứng viên đầu tiên và vị trí của các dòng nguồn:
+
+```python
+candidate = retrieval.results[0].evidence[0]
+unit = retrieval.retrieval_units[candidate.unit_id]
+text = unit.text
+source_lines = [document.lines[line_id] for line_id in unit.line_ids]
+locations = [(line.page, line.bbox) for line in source_lines]
+```
 
 ## 6. M3 — LLM Extraction
 
-### Đầu vào và trách nhiệm
+### Đầu vào
 
-**Đầu vào đầy đủ:** RetrievalResult + DocumentRepresentation + TargetSchema.
+- Toàn bộ các field của Target Schema ở lượt đầu. Ở lượt chỉnh sửa, đầu vào gồm các field cần trích xuất lại và phản hồi kiểm tra tương ứng.
+- Nội dung các retrieval unit M2 đã chọn cho từng field. Runner tra qua `retrieval.retrieval_units[unit_id].text` theo thứ hạng M2 rồi cấp nội dung cho M3.
 
-M3 tra `document.retrieval_units[unit_id].text` từ M1 và xây ngữ cảnh từ các ứng viên M2 của từng field. Nhận toàn bộ DocumentRepresentation trong hàm Python không đồng nghĩa đưa toàn văn vào LLM.
+### Đầu ra
 
-V2 yêu cầu evidence M3 chọn nằm trong tập ứng viên của **chính field đó**. Nếu cần retrieval unit lân cận, M2 phải bổ sung chúng trước khi đưa sang M3.
-
-### Đầu ra: ExtractionResult — M3 → M4
-
-```json
-{
-  "document_id": "doc_0001",
-  "schema_id": "admin_doc",
-  "fields": [
-    {
-      "field_id": "document_number",
-      "raw_value": "123/QĐ-UBND",
-      "value": "123/QĐ-UBND",
-      "evidence_ids": ["ru_0001"]
-    },
-    {
-      "field_id": "issue_date",
-      "raw_value": "ngày 05 tháng 11 năm 2026",
-      "value": "05/11/2026",
-      "evidence_ids": ["ru_0002"]
-    },
-    {
-      "field_id": "signer",
-      "raw_value": null,
-      "value": null,
-      "evidence_ids": []
-    }
-  ]
-}
-```
-
-- `raw_value`: nội dung nguồn dùng làm cơ sở cho ứng viên, giữ nguyên văn. Với nhiều đoạn nguồn, có thể nối các đoạn nguyên văn bằng xuống dòng; không yêu cầu toàn chuỗi phải là một substring liên tục của một retrieval unit. Không dùng trường này để lưu lời giải thích của mô hình.
-- `value`: giá trị ứng viên; có thể đã diễn giải/tổng hợp ngữ nghĩa nhưng chưa đảm bảo đúng định dạng đích. V2 cho phép chuỗi, số hữu hạn hoặc `null`; không dùng boolean, object, array.
-- `evidence_ids`: danh sách **unit ID**, trỏ tới `document.retrieval_units`; các retrieval unit thực sự dùng cho ứng viên, không lặp và thuộc tập ứng viên của field. Không sao chép mọi retrieval unit M2 nếu không sử dụng.
-- Ứng viên khác `null` phải có raw_value không rỗng và ít nhất một evidence. ID hợp lệ chưa đủ chứng minh giá trị đúng.
-- Không rút ra được ứng viên thì raw_value và value đều `null`, evidence_ids rỗng. Candidate evidence vẫn được giữ trong artefact M2.
-- M3 có thể tổng hợp nội dung từ nhiều retrieval unit; việc kiểm chứng cần xét ý nghĩa, không chỉ so chuỗi.
-- Prompt, model LLM, gọi theo field/batch, giới hạn token và xử lý nhiều đoạn nguồn là TBD.
-- Output LLM sai JSON, thiếu field hoặc sai hình dạng là lỗi contract; không coi là không tìm thấy dữ liệu. Retry/repair chưa chốt.
-
-## 7. M4 — Validation và Final Output
-
-### 7.1. Đầu vào và trách nhiệm
-
-**Đầu vào đầy đủ:** ExtractionResult + TargetSchema + DocumentRepresentation.
-
-M4:
-
-1. Kiểm tra tài liệu/schema, tập field và các evidence tham chiếu; resolve theo `evidence_ids → retrieval_units[id] → line_ids → lines[id]` để lấy trang/bbox nguồn.
-2. Kiểm tra ứng viên có được nội dung evidence hỗ trợ không (**grounding**).
-3. Chuẩn hóa theo type của field và kiểm tra kiểu/định dạng đích.
-4. Trả quyết định cho từng field; giá trị chưa được chấp nhận không đi ra Final dưới dạng khác `null`.
-
-Kiểm tra hình dạng, ID tồn tại và kiểu dữ liệu là kiểm tra xác định. Cách kiểm tra grounding, fuzzy match, luật hoặc LLM verifier là **TBD**. Khớp ký tự chưa đủ xác nhận đúng field, ví dụ nhầm ngày viện dẫn với ngày ban hành. Giá trị tổng hợp cần kiểm tra sự hỗ trợ về ngữ nghĩa từ các retrieval unit nguồn.
-
-M4 không tự tìm retrieval unit mới hoặc gọi M2/M3 trong luồng nền. Nếu có vòng phản hồi, runner điều phối; điều kiện retry, phạm vi truy hồi lại và điều kiện dừng là TBD theo hướng nghiên cứu của proposal.
-
-### 7.2. Đầu ra kiểm tra: ValidationResult
-
-```json
-{
-  "document_id": "doc_0001",
-  "schema_id": "admin_doc",
-  "fields": [
-    {
-      "field_id": "document_number",
-      "value": "123/QĐ-UBND",
-      "evidence_ids": ["ru_0001"],
-      "status": "accepted",
-      "messages": []
-    },
-    {
-      "field_id": "issue_date",
-      "value": "2026-11-05",
-      "evidence_ids": ["ru_0002"],
-      "status": "accepted",
-      "messages": []
-    },
-    {
-      "field_id": "signer",
-      "value": null,
-      "evidence_ids": [],
-      "status": "not_found",
-      "messages": []
-    }
-  ]
-}
-```
-
-Ví dụ minh họa hình dạng kết quả khi bộ kiểm tra chấp nhận ứng viên, không khẳng định một thuật toán grounding đã được lựa chọn.
-
-| status | Ý nghĩa | value |
-| --- | --- | --- |
-| `accepted` | Đã qua grounding, chuẩn hóa và kiểm tra kiểu theo chính sách được hiện thực | Giá trị đúng kiểu, khác null |
-| `not_found` | M3 không có ứng viên | null |
-| `rejected` | Có ứng viên nhưng bị bác bỏ, như ngày không hợp lệ hoặc không có nguồn hỗ trợ | null |
-| `unverified` | Có ứng viên nhưng chưa thể kết luận, như bước kiểm chứng chưa hiện thực | null |
-
-`messages` ghi lý do cho rejected/unverified. Hai trạng thái này giữ evidence_ids hợp lệ đã xét để kiểm tra; ứng viên gốc vẫn nằm trong ExtractionResult. Không gán accepted chỉ vì JSON/type hợp lệ.
-
-Lỗi cấu trúc/tham chiếu đầu vào là lỗi contract của lời gọi module, không phải rejected của field. Lỗi engine/API là lỗi thực thi, không đổi thành not_found/unverified.
-
-### 7.3. FinalOutput
+M3 trả JSON phẳng. Mỗi key là ID của field được yêu cầu. Mỗi value là giá trị ứng viên, hoặc `null` nếu M3 không tìm thấy thông tin trong ngữ cảnh được cấp.
 
 ```json
 {
@@ -420,20 +249,43 @@ Lỗi cấu trúc/tham chiếu đầu vào là lỗi contract của lời gọi 
 }
 ```
 
-Giữ JSON phẳng như bản phác thảo:
+### Phương pháp dự kiến
 
-- Key là `TargetSchema.fields[].id`, không phải name.
-- Giá trị lấy từ ValidationResult sau chuẩn hóa; chỉ accepted có giá trị khác null.
-- Không thêm document_id, status hoặc evidence vào Final; chúng nằm ở artefact riêng.
-- Hàm `to_final` kiểm tra và chiếu theo schema, không trích xuất hoặc quyết định grounding.
+1. Soạn một prompt gồm tên, mô tả, kiểu dữ liệu của tất cả các field trong lượt và ngữ cảnh M2 đã chọn riêng cho từng field.
+2. Gọi LLM một lần cho toàn bộ các field trong prompt. Ở lượt đầu, một phản hồi JSON chứa toàn bộ kết quả theo Target Schema. Mỗi lượt chỉnh sửa gọi lại M3 với tập field cần xử lý và ngữ cảnh ban đầu tương ứng.
+3. Dự kiến thử prompt trong Google AI Studio trước khi sử dụng Gemini 3.8 Flash qua Gemini API. [Tài liệu Gemini API](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)
+
+## 7. M4 — Validation and Correction
+
+### Đầu vào
+
+- `RetrievalResult` từ M2, gồm nội dung các unit và danh sách ứng viên theo từng field.
+- Target Schema với tập field cần kiểm tra trong lượt.
+- Kết quả trích xuất từ M3.
+
+### Phương pháp dự kiến
+
+| Trường hợp | Cách xử lý |
+| --- | --- |
+| Phản hồi sai cấu trúc JSON key–value | Yêu cầu M3 trả lại phản hồi đúng cấu trúc. |
+| Key ngoài tập field được yêu cầu trong lượt | Loại bỏ key đó. |
+| Thiếu key của field được yêu cầu | Đưa field đó và lý do thiếu key vào yêu cầu trích xuất lại. |
+| Giá trị sai kiểu hoặc ràng buộc trong schema | Đưa field đó và lý do không hợp lệ vào yêu cầu trích xuất lại. |
+| Có key với value `null` | Kiểm tra theo quy ước của schema. Hiện tại `null` biểu diễn thông tin không tìm được. |
+
+M4 kiểm tra phản hồi theo Target Schema. Khi cần trích xuất lại, `RetrievalResult` cung cấp ngữ cảnh ban đầu theo thứ hạng ứng viên của từng field. Runner gom các field cần sửa trong cùng lượt, cấp lại ngữ cảnh tương ứng và gọi M3 một lần. Sau đó, M4 kiểm tra phần kết quả mới và runner giữ các field đã hợp lệ từ các lượt trước. Giới hạn số lượt chỉnh sửa và cách xử lý phản hồi sai cấu trúc sẽ được xác định khi thử nghiệm.
+
+### Đầu ra
+
+M4 trả `ValidationResult` cho runner, gồm kết quả kiểm tra của lượt và thông tin theo từng field.
+
+Kết quả cuối có cùng cấu trúc JSON phẳng với ví dụ ở M3 và có đủ key của Target Schema. Khi hết giới hạn xử lý mà một field vẫn chưa có giá trị hợp lệ, runner trả `null` cho field đó.
 
 ## 8. Typed models và interface Python
 
 ### 8.1. Data models
 
-Model dùng chung được đặt trong `src/models.py`, theo hướng Pydantic đã ghi trong README/requirements. Ví dụ dùng Pydantic 2 và Python 3.10+.
-
-Đây là model ở mức interface: kiểm tra hình dạng và một số ràng buộc cục bộ, **chưa hiện thực thuật toán của module**. Các ràng buộc liên đối tượng ở mục 8.2 cần được kiểm tra thêm tại biên module.
+Các kiểu dưới đây mô tả hợp đồng dự kiến. `ExtractionResult` là kết quả JSON `{field_id: value}` của M3.
 
 ```python
 from typing import Annotated, Literal, TypeAlias
@@ -444,9 +296,10 @@ NonEmpty: TypeAlias = Annotated[str, Field(min_length=1)]
 PositiveInt: TypeAlias = Annotated[int, Field(ge=1)]
 BBox: TypeAlias = Annotated[list[float], Field(min_length=4, max_length=4)]
 Confidence: TypeAlias = Annotated[float, Field(ge=0.0, le=1.0)]
-FieldType: TypeAlias = Literal["string", "date", "number"]
+FieldType: TypeAlias = Literal["string", "number"]
 Value: TypeAlias = StrictStr | StrictInt | StrictFloat | None
 FinalOutput: TypeAlias = dict[str, Value]
+ExtractionResult: TypeAlias = dict[str, Value]
 
 
 class ContractModel(BaseModel):
@@ -468,8 +321,6 @@ class TargetSchema(ContractModel):
 class DocumentInput(ContractModel):
     document_id: NonEmpty
     source_path: NonEmpty
-    source_type: Literal["pdf", "image"]
-    mode: Literal["auto", "digital", "scanned"]
 
 
 class SourceLine(ContractModel):
@@ -481,32 +332,29 @@ class SourceLine(ContractModel):
     ocr_confidence: Confidence | None
 
 
-class RetrievalUnit(ContractModel):
-    id: NonEmpty
-    text: NonEmpty
-    line_ids: list[NonEmpty] = Field(min_length=1)
-    ocr_confidence: Confidence | None
-
-
 class DocumentRepresentation(ContractModel):
     document_id: NonEmpty
     total_pages: PositiveInt
     lines: dict[NonEmpty, SourceLine]
-    retrieval_units: dict[NonEmpty, RetrievalUnit]
 
     @model_validator(mode="after")
     def check_mapping_ids(self) -> "DocumentRepresentation":
-        for collection in (self.lines, self.retrieval_units):
-            for key, item in collection.items():
-                if key != item.id:
-                    raise ValueError(f"Mapping key {key!r} differs from id {item.id!r}")
+        for key, line in self.lines.items():
+            if key != line.id:
+                raise ValueError(f"Mapping key {key!r} differs from id {line.id!r}")
         return self
+
+
+class RetrievalUnit(ContractModel):
+    id: NonEmpty
+    text: NonEmpty
+    line_ids: list[NonEmpty] = Field(min_length=1)
 
 
 class CandidateEvidence(ContractModel):
     unit_id: NonEmpty
     rank: PositiveInt
-    score: float | None
+    score: Annotated[float, Field(ge=-1.0, le=1.0)]
 
 
 class FieldRetrieval(ContractModel):
@@ -517,73 +365,51 @@ class FieldRetrieval(ContractModel):
 class RetrievalResult(ContractModel):
     document_id: NonEmpty
     schema_id: NonEmpty
+    retrieval_units: dict[NonEmpty, RetrievalUnit]
     results: list[FieldRetrieval]
 
-
-class ExtractedField(ContractModel):
-    field_id: NonEmpty
-    raw_value: str | None
-    value: Value
-    evidence_ids: list[NonEmpty]
-
-
-class ExtractionResult(ContractModel):
-    document_id: NonEmpty
-    schema_id: NonEmpty
-    fields: list[ExtractedField]
+    @model_validator(mode="after")
+    def check_retrieval_units(self) -> "RetrievalResult":
+        for key, unit in self.retrieval_units.items():
+            if key != unit.id:
+                raise ValueError(f"Mapping key {key!r} differs from id {unit.id!r}")
+        for result in self.results:
+            for candidate in result.evidence:
+                if candidate.unit_id not in self.retrieval_units:
+                    raise ValueError(f"Unknown retrieval unit id {candidate.unit_id!r}")
+        return self
 
 
 class ValidatedField(ContractModel):
     field_id: NonEmpty
     value: Value
-    evidence_ids: list[NonEmpty]
-    status: Literal["accepted", "not_found", "rejected", "unverified"]
+    status: Literal["ok", "invalid", "missing", "unvalidated"]
     messages: list[str]
 
 
 class ValidationResult(ContractModel):
     document_id: NonEmpty
     schema_id: NonEmpty
+    status: Literal["ok", "failed"]
     fields: list[ValidatedField]
-
-
-class PipelineResult(ContractModel):
-    validation: ValidationResult
-    final: FinalOutput
 ```
-
-Các thuộc tính nullable vẫn bắt buộc có key trong JSON; `null` không đồng nghĩa được bỏ key. `lines` và `retrieval_units` là dict bắt buộc; `line_ids` là danh sách nguồn bắt buộc, không rỗng cho mỗi unit. Validator kiểm tra key == id trong cả hai dict. `Value` loại boolean và tránh tự đổi chuỗi số thành số. Kiểu cụ thể theo từng field cần kiểm tra cùng TargetSchema ở M4; chỉ annotation `FinalOutput` chưa đảm bảo điều này.
 
 ### 8.2. Ràng buộc tại biên module
 
-| Biên | Kiểm tra cần thêm ngoài hình dạng model |
+| Biên | Kiểm tra |
 | --- | --- |
-| Input/schema | Chuỗi định danh, tên và mô tả không chỉ có khoảng trắng; field ID không trùng; file truy cập được; source_type/mode tương thích. Không âm thầm sửa ID. |
-| M1 | Đúng document_id đầu vào; hai dict bắt buộc; key == object.id; không trùng key JSON; line.page trong 1..total_pages; bbox line hợp lệ; reading_order line liên tục theo trang; unit.line_ids không rỗng, không lặp, tra được trong lines và bao phủ nguồn nội dung unit. Cho phép nhiều trang/chồng lấn giữa unit. |
-| M2 | Đúng document/schema và tập field; evidence tồn tại, không trùng; rank liên tục; số ứng viên không vượt top_k. |
-| M3 | Đúng document/schema và tập field; quan hệ raw_value/value/null hợp lệ; evidence tồn tại, không trùng và nằm trong ứng viên của field ở M2. |
-| M4 | Kiểm tra lại đầu vào theo schema/document; status/value/evidence/messages nhất quán; accepted đúng kiểu field và có evidence; not_found không có evidence. Chính sách grounding là TBD. |
-| Final | Key đúng tập field; chỉ nhận giá trị accepted hoặc null; chuỗi không rỗng, ngày hợp lệ theo lịch, số hữu hạn và không phải boolean. |
+| Input/schema | Tệp PDF truy cập được, các chuỗi định danh, tên và mô tả có nội dung, field ID duy nhất, kiểu là `string` hoặc `number`. |
+| M1 | `document_id` khớp đầu vào. Key trong `lines` trùng ID của dòng. Page, bbox và thứ tự đọc hợp lệ. |
+| M2 | Kết quả khớp tài liệu và schema. Key trong `retrieval_units` trùng ID của unit. Mỗi `line_id` trỏ về dòng của M1. Ở baseline, mỗi unit lấy nguyên text của một dòng. Mỗi field có một mục với tối đa `top_k` ứng viên, rank liên tục và các `unit_id` hợp lệ, duy nhất trong field. |
+| M3 | Một lần gọi LLM cho tất cả các field được yêu cầu trong lượt. Trả một JSON `{field_id: value}` chứa kết quả của các field đó. |
+| M4 | Nhận kết quả M2, schema và kết quả M3. Kiểm tra cấu trúc object, tập key, kiểu giá trị và ràng buộc theo các field được yêu cầu trong lượt. |
+| Final | Có đúng tập key của Target Schema. Giá trị ngoài `null` thỏa kiểu và ràng buộc đã khai báo. |
 
-Hiện chưa tạo contracts.py hoặc interfaces.py. Ràng buộc thuộc một đối tượng được đặt trong model; các kiểm tra liên đối tượng sẽ được đặt trong module liên quan khi hiện thực. Kiểm tra cần nhiều đối tượng phải nhận đủ schema/document/retrieval, không trông chờ model đơn lẻ tự biết dữ liệu bên ngoài.
+Khi đọc JSON, kiểm tra key trùng trong cùng object trước khi chuyển thành dict. Kiểu Pydantic kiểm tra hình dạng dữ liệu. Ràng buộc cần đối chiếu nhiều object được kiểm tra tại biên sử dụng các object đó.
 
-### 8.3. Chữ ký hàm của các module
-
-Mỗi module cung cấp một hàm xử lý chính. Các chữ ký dưới đây chỉ chốt kiểu đầu vào/đầu ra; phần thân và cơ chế xử lý là TBD.
+### 8.3. Chữ ký hàm dự kiến
 
 ```python
-from src.models import (
-    DocumentInput,
-    DocumentRepresentation,
-    ExtractionResult,
-    FinalOutput,
-    PipelineResult,
-    RetrievalResult,
-    TargetSchema,
-    ValidationResult,
-)
-
-
 def process_document(source: DocumentInput) -> DocumentRepresentation:
     ...
 
@@ -598,25 +424,19 @@ def retrieve_fields(
 
 
 def extract_fields(
-    document: DocumentRepresentation,
-    schema: TargetSchema,
-    retrieval: RetrievalResult,
+    fields: list[FieldSpec],
+    context_by_field: dict[str, list[str]],
+    *,
+    feedback: str | None = None,
 ) -> ExtractionResult:
     ...
 
 
 def validate_fields(
-    document: DocumentRepresentation,
+    retrieval: RetrievalResult,
     schema: TargetSchema,
     extraction: ExtractionResult,
 ) -> ValidationResult:
-    ...
-
-
-def to_final(
-    validation: ValidationResult,
-    schema: TargetSchema,
-) -> FinalOutput:
     ...
 
 
@@ -625,125 +445,111 @@ def run_pipeline(
     schema: TargetSchema,
     *,
     top_k: int,
-) -> PipelineResult:
+) -> FinalOutput:
     ...
 ```
 
-Các hàm nhận/trả typed objects trong bộ nhớ. JSON dùng để lưu/đọc artefact; không bắt buộc serialize rồi deserialize ở mỗi lời gọi.
+Runner dựng `context_by_field` từ `RetrievalResult` bằng cách tra text của từng ứng viên theo thứ hạng. Ở lượt đầu, runner gọi `extract_fields` một lần với toàn bộ `schema.fields`. Hàm này gọi LLM một lần cho toàn bộ danh sách được truyền vào. Khi gọi lại M3, runner truyền tập field cần xử lý cùng ngữ cảnh ban đầu và dùng `feedback` để chuyển yêu cầu sửa cấu trúc hoặc lý do cần trích xuất lại vào prompt.
 
-Hiện giữ dependencies tường minh: M3 và M4 vẫn nhận DocumentRepresentation cùng schema. Cách gói toàn bộ dữ liệu thành output bước trước hoặc một context dùng chung để refactor luồng truyền dữ liệu là **TBD**, chưa thay đổi ở bản này.
+### 8.4. Mapping JSON và kiểu Python
 
-top_k phải là số nguyên dương, không phải boolean. Cấu hình engine/model và tham số thuật toán sẽ được bổ sung khi thiết kế cơ chế bên trong module.
-
-### 8.4. Mapping JSON ↔ code
-
-| Payload | Model/kiểu | Hàm nhận hoặc tạo |
+| Payload | Kiểu Python | Sử dụng |
 | --- | --- | --- |
-| Target Schema | `TargetSchema`, `FieldSpec` | M2, M3, M4, runner và to_final |
-| Input tài liệu | `DocumentInput` | process_document nhận |
-| M1 → M2 | `DocumentRepresentation` | M1 tạo; M2/M3/M4 nhận |
-| `lines[line_id]` | `SourceLine` | Tra trực tiếp line nguồn, gồm page/bbox |
-| `retrieval_units[unit_id]` | `RetrievalUnit` | Tra trực tiếp đơn vị truy hồi; line_ids dẫn về nguồn |
-| M2 → M3 | `RetrievalResult` | M2 tạo; M3 nhận |
-| M3 → M4 | `ExtractionResult` | M3 tạo; M4 nhận |
-| Kết quả M4 | `ValidationResult` | M4 tạo; to_final nhận |
-| Final phẳng | `FinalOutput` | to_final tạo |
-| Kết quả runner | `PipelineResult` | Gồm validation và final trong bộ nhớ; không thay định dạng file Final |
+| Target Schema | `TargetSchema`, `FieldSpec` | Runner đọc và cấp cho các bước theo nhu cầu. |
+| Input tài liệu | `DocumentInput` | M1 nhận. |
+| M1 → M2 | `DocumentRepresentation` | M2 lấy dòng nguồn để tạo unit. |
+| `document.lines[line_id]` | `SourceLine` | Tra nội dung và vị trí dòng nguồn. |
+| `retrieval.retrieval_units[unit_id]` | `RetrievalUnit` | Tra nội dung unit và các line ID tương ứng. |
+| M2 → runner, M4 | `RetrievalResult` | Kết quả truy hồi theo field để chuẩn bị ngữ cảnh trích xuất và dùng lại trong lượt sửa. |
+| M3 → M4 | `ExtractionResult` | JSON `{field_id: value}` từ M3. |
+| M4 → runner | `ValidationResult` | Kết quả kiểm tra nội bộ theo field. |
+| Kết quả cuối | `FinalOutput` | Runner ghi JSON phẳng với các key lấy từ Target Schema. |
 
-Key dict là định danh tra cứu; object bên trong luôn giữ id trùng key. JSON parser phải từ chối key trùng trong cùng object trước khi chuyển thành dict; nếu để parser ghi đè key thì model không còn phát hiện được dữ liệu đã mất.
-
-Sau bước kiểm tra key JSON trùng, adapter Pydantic có thể đọc bằng `Model.model_validate_json(text)`; riêng lời gọi này không thay thế kiểm tra key trùng. Ghi bằng `obj.model_dump_json(indent=2)`; JSON `null` tương ứng Python `None`. Final là dict động, được ghi bằng bộ ghi JSON chuẩn sau khi to_final đã kiểm tra theo schema. Không tạo class có tên field cố định theo ví dụ.
-
-### 8.5. Kết quả dữ liệu và lỗi
-
-- Không tìm thấy thông tin: trả field có value null theo contract.
-- Input/output sai cấu trúc, thiếu field, ID sai hoặc tham chiếu không tồn tại: báo lỗi contract, dừng lời gọi.
-- Không mở được file, engine/API lỗi hoặc adapter chưa hiện thực: báo lỗi thực thi, không chuyển thành null.
-- Quyết định bác bỏ hoặc chưa kiểm chứng được một ứng viên hợp lệ: trả trạng thái field ở ValidationResult như mục 7.
-- Hàm Python báo lỗi bằng exception, có thể dùng hai loại chung `ContractError`, `ModuleExecutionError`; chưa cần chốt hệ mã lỗi chi tiết.
+Các module gọi nhau qua typed objects trong bộ nhớ. JSON dùng khi đọc đầu vào hoặc lưu artefact. JSON `null` tương ứng Python `None`.
 
 ## 9. Tổ chức module và runner
 
-### 9.1. Khung file hiện tại
+Các module cung cấp hàm xử lý. `src/main.py` điều phối M1 → M2 → M3 → M4, giữ ngữ cảnh ban đầu và gọi lại M3 theo yêu cầu kiểm tra của M4. Mỗi lần kiểm tra lại chỉ cập nhật các field đang được xử lý.
 
-Mỗi module có một file hiện thực chứa hàm xử lý chính và __init__.py rỗng đánh dấu package. Các main.py chạy thử riêng đã tạm gỡ; src/main.py gọi trực tiếp các hàm module.
+Cấu trúc khung code trong workspace hiện tại:
 
 ```text
 src/
 ├── __init__.py
-├── models.py
 ├── main.py
-├── m1_document_processing/
+├── contract/
 │   ├── __init__.py
-│   └── processor.py
-├── m2_semantic_retriever/
-│   ├── __init__.py
-│   └── retriever.py
-├── m3_llm_extractor/
-│   ├── __init__.py
-│   └── extractor.py
-└── m4_grounding_verifier/
+│   └── models.py
+└── modules/
     ├── __init__.py
-    └── validator.py
+    ├── m1_document_processing/
+    │   ├── __init__.py
+    │   └── processor.py
+    ├── m2_semantic_retriever/
+    │   ├── __init__.py
+    │   └── retriever.py
+    ├── m3_llm_extractor/
+    │   ├── __init__.py
+    │   └── extractor.py
+    └── m4_grounding_verifier/
+        ├── __init__.py
+        └── validator.py
 ```
 
-models.py chứa kiểu dữ liệu dùng chung. Chưa tạo contracts.py, interfaces.py hoặc artifact_io.py; phần đọc/ghi tối thiểu nằm trong src/main.py.
+Model, hàm khung, tên thư mục M4 và cấu hình hiện có vẫn theo hợp đồng cũ ở một số chỗ. Các chữ ký trong mục 8 là thiết kế để cập nhật code trong bước hiện thực.
 
-Khung hiện có chữ ký hàm và các model; hàm xử lý M1–M4 cùng to_final báo NotImplementedError cho đến khi được hiện thực. run_pipeline trong src/main.py đã nối lời gọi tuần tự nhưng chưa thể xử lý tài liệu end-to-end.
+## 10. Thiết kế dataset
 
-Có thể xem tham số chạy thử từ thư mục workspace bằng:
+### 10.1. Câu hỏi đánh giá
 
-```text
-python -m src.main --help
-```
+Dataset phục vụ nghiên cứu cách tổ chức và lựa chọn ngữ cảnh cho LLM để tận dụng khả năng xử lý ngữ nghĩa, giảm nội dung không liên quan và hỗ trợ kiểm chứng kết quả trích xuất.
 
-Chỉ giữ src/main.py làm điểm chạy chung. Các module được import và gọi như hàm Python. Khi phần xử lý còn TBD, chạy input hợp lệ báo chưa hiện thực và không ghi output giả.
+1. **EQ1 — Hiệu quả truy hồi:** Truy hồi ngữ nghĩa theo field có chọn được nội dung chứa bằng chứng liên quan và giảm ngữ cảnh thừa không?
+2. **EQ2 — Ảnh hưởng đến trích xuất:** Ngữ cảnh truy hồi ảnh hưởng thế nào đến độ chính xác và hiệu quả xử lý khi so với việc đưa toàn văn bản vào LLM?
+3. **EQ3 — Hiệu quả kiểm tra và chỉnh sửa:** M4 có cải thiện mức độ tuân thủ Target Schema, tính hợp lệ và độ chính xác của kết quả không?
 
-Runner gọi process_document → retrieve_fields → extract_fields → validate_fields → to_final. run_pipeline trả PipelineResult; main.py hiện chỉ ghi final.json theo đường dẫn --output. Các file đầu ra dùng chế độ tạo mới, không ghi đè file đã tồn tại.
+### 10.2. Nguồn dữ liệu và phạm vi
 
-Lưu đủ artefact từng bước, kiểm tra key JSON trùng và các kiểm tra liên đối tượng ở mục 8.2 vẫn là TODO; chưa được hiện thực chỉ bởi việc tạo các file này. Baseline và hệ đánh giá được thiết kế sau.
+Dự kiến thu thập khoảng 50 văn bản hành chính tiếng Việt từ Cổng Thông tin điện tử Chính phủ, tập trung vào quyết định và nghị quyết. Lưu các PDF gốc, gồm cả PDF digital và PDF scanned, cùng metadata như số ký hiệu, loại văn bản, ngày ban hành và đường dẫn nguồn.
 
-### 9.2. Tham chiếu code M1 cũ khi hiện thực lại
+### 10.3. Target Schema dùng để đánh giá
 
-Code M1 phác thảo cũ đã gỡ khỏi nhánh design và còn ở commit cdab410 trên main. Khi hiện thực lại, có thể tham khảo cách chuyển dữ liệu cũ sang contract theo bảng dưới; không cần giữ cách tổ chức code cũ:
+Xây dựng tập trường mục tiêu `S` gồm thông tin định danh, hành chính và nội dung nghiệp vụ. Mỗi Target Schema đánh giá lấy một tập con khác nhau của `S`. Nhờ vậy, một tài liệu có thể dùng cho nhiều yêu cầu trích xuất với cùng dữ liệu gán nhãn.
 
-| Dữ liệu nội bộ | Contract chung |
+Nhóm cân nhắc các schema gồm 3, 5 và 7 field. Tập field cụ thể và quy mô cuối cùng sẽ được xác định dựa trên khối lượng gán nhãn.
+
+### 10.4. Dữ liệu gán nhãn
+
+- **Extraction label:** Giá trị chuẩn của mỗi field xác định từ tài liệu gốc. Nếu thông tin không có trong tài liệu, gán `null`.
+- **Evidence label:** Một hoặc nhiều đoạn nguồn làm căn cứ xác định giá trị, lưu cùng nội dung và vị trí. Tạo nhãn từ tài liệu gốc để có thể dùng lại khi thay đổi cách tạo retrieval unit.
+
+Extraction label dùng để đối chiếu kết quả trích xuất. Evidence label dùng để đánh giá nội dung M2 truy hồi trong thí nghiệm.
+
+> **TODO:** Chốt khối lượng tài liệu và field cần gán nhãn, sau đó tạo hai loại nhãn theo tập `S`.
+
+### 10.5. Tổ chức trường hợp đánh giá
+
+Một **Evaluation Case** là một cặp `(Document, Target Schema)`, gồm tham chiếu tới tài liệu, schema và dữ liệu gán nhãn. Mỗi case được đánh giá trên các field của schema tương ứng.
+
+- **Pilot Set:** Dự kiến 10 tài liệu để chạy thử, phân tích lỗi và chọn cấu hình.
+- **Test Set:** Dự kiến 40 tài liệu để đánh giá cấu hình đã chọn.
+
+Chia theo tài liệu để mọi case của cùng một tài liệu thuộc cùng một tập.
+
+> **TODO:** Chốt cột của `evaluation_cases.csv`. Bản nháp đề xuất ID của case, tài liệu và schema, cùng tham chiếu extraction label và evidence label.
+
+## 11. Các quyết định thiết kế
+
+| Đã chốt cho thiết kế hiện tại | Còn để mở |
 | --- | --- |
-| RawLine | Mỗi object trong `lines[line_id]`, giữ id bên trong |
-| page_number | SourceLine.page |
-| Bbox point/pixel và kích thước trang | SourceLine.bbox chuẩn hóa theo trang nguồn |
-| Thứ tự dòng | SourceLine.reading_order theo từng trang |
-| Confidence digital mặc định 1.0 | ocr_confidence: null |
-| Kết quả phân đoạn nội dung M1 | `retrieval_units[unit_id]`, giữ id, text và line_ids nguồn |
-| SpatialBlock/block_id cũ | Không ánh xạ máy móc thành unit; điều chỉnh theo phương pháp tạo RetrievalUnit được chọn sau |
+| M1 nhận PDF qua `DocumentInput` gồm `source_path` và `document_id`. M1 trả các dòng nguồn cùng vị trí, thứ tự đọc và độ tin cậy OCR nếu có. | Quy tắc làm sạch, xác định ranh giới và thứ tự dòng, cấu hình OCR. |
+| M2 tạo unit từ các dòng M1, dùng embedding tiếng Việt, cosine similarity và chọn tối đa `top_k` theo field. Baseline tạo một unit cho mỗi dòng. | Cách gom nhiều dòng sau baseline, cách tạo truy vấn, ngưỡng điểm và giá trị `top_k`. |
+| M3 gọi LLM một lần cho tất cả các field trong lượt và trả JSON phẳng. | Cấu trúc prompt và ngân sách ngữ cảnh. |
+| M4 kiểm tra phản hồi theo Target Schema. Runner yêu cầu M3 sửa các field cần xử lý và trả JSON phẳng. | Giới hạn số lượt chỉnh sửa và cách xử lý phản hồi sai cấu trúc. |
 
-Không yêu cầu một retrieval unit tương ứng đúng một spatial block cũ. Bbox và thông tin trang được giữ trên line nguồn; không tạo hộp bao chung cho unit đa trang.
+## 12. Kiểm tra contract bằng bộ ví dụ
 
-Các ngưỡng/luật TODO trong code là ghi chú phương án, chưa phải quyết định thiết kế phương pháp.
-
-## 10. Ranh giới giữa interface và phương án xử lý
-
-| Chốt ở mức interface | Để TBD khi thiết kế phương pháp |
-| --- | --- |
-| M1 trả lines và retrieval_units dạng dict id → object; unit truy vết về line | Cách tạo line/unit, phân đoạn ngữ nghĩa, kết hợp nguồn, thứ tự đọc và phân vùng bố cục |
-| M1 có nhánh đầu vào digital/scanned/auto | Tiêu chí auto, fallback, PDF mixed, cấu hình OCR và tổng hợp confidence |
-| M2 nhận document + schema, trả ứng viên theo field | Embedding, BM25 đối chứng/dense/hybrid, query, scoring, ngưỡng và top_k phù hợp |
-| M3 nhận schema + document + retrieval, trả ứng viên kèm nguồn | Model LLM, prompt, gọi từng field/batch, giới hạn ngữ cảnh |
-| M4 nhận schema + document + extraction, trả quyết định/giá trị chuẩn | Luật chuẩn hóa chi tiết, grounding, fuzzy match hay verifier |
-| Runner gọi các hàm module và có thể lưu artefact | Cách gói dữ liệu giữa các bước; retry, truy hồi/trích xuất lại có mục tiêu, giới hạn số vòng |
-
-Trade-off để lưu ý khi chọn phương án sau: retrieval unit nhỏ định vị chính xác hơn nhưng dễ thiếu ngữ cảnh; tăng ngữ cảnh có thể tăng recall và chi phí/nhiễu; grounding chặt hơn có thể giảm kết quả sai nhưng tăng số field bị để null. Chưa lựa chọn phương án hoặc ngưỡng nào từ các nhận xét này.
-
-## 11. Kiểm tra contract bằng bộ ví dụ
-
-Trước khi hiện thực thuật toán, có thể kiểm tra các interface bằng fixture/mock:
-
-- Ba field đi xuyên suốt JSON mẫu; signer không có dữ liệu nhưng vẫn có key với null ở Final.
-- Hai dict dùng key trùng object.id; mọi unit_id/line_id tham chiếu đều tồn tại. Evidence M3 thuộc ứng viên M2 của đúng field.
-- Unit ru_0003 tham chiếu line ở hai trang, không cần một bbox duy nhất; nhiều unit có thể chia sẻ line.
-- Key khác id, key JSON trùng hoặc line_id không tồn tại phải bị báo lỗi contract.
-- M3 giữ nguồn ngày nguyên văn, M4 minh họa giá trị chuẩn `2026-11-05`; không cần chốt thuật toán parse ngày để thống nhất định dạng đích.
-- Đổi sang schema có field khác mà không sửa tên field trong interface/code điều phối.
-- Input thiếu field, rank trùng, evidence sai, output LLM sai JSON phải bị phân biệt với trường hợp không tìm thấy thông tin.
-
-Các kiểm tra này xác nhận dữ liệu nối được giữa module, chưa xác nhận chất lượng OCR, retrieval, extraction hoặc grounding.
+- Với baseline, mỗi dòng trong ví dụ M1 tương ứng một unit do M2 tạo với cùng text. Các `line_ids` của M2 tra được trong `DocumentRepresentation.lines` của M1.
+- Mọi `unit_id` của ứng viên M2 tra được trong `RetrievalResult.retrieval_units`. Runner lấy nội dung từ mapping này để cấp cho M3. Trường người ký có danh sách ứng viên rỗng.
+- Lượt đầu của M3 dùng một lần gọi LLM cho cả ba field và trả `issue_date` dưới dạng chuỗi. Nếu có nhiều field bị thiếu hoặc sai kiểu, runner gom chúng vào cùng một lượt gọi lại. `"signer": null` vẫn là một key có mặt.
+- Thử schema có tập field khác để kiểm tra runner lấy key từ schema.

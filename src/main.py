@@ -1,59 +1,129 @@
-"""Pipeline runner. Run from the workspace: python -m src.main --help."""
+"""Run the KIE pipeline and export each stage as JSON."""
 
 import argparse
 import json
 from pathlib import Path
 
-from src.contract.models import DocumentInput, TargetSchema, PipelineResult
+from src.contract.models import (
+    DocumentInput,
+    DocumentRepresentation,
+    ExtractionResult,
+    PipelineResult,
+    RetrievalResult,
+    TargetSchema,
+)
 from src.modules.m1_document_processing.processor import process_document
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields
 from src.modules.m3_llm_extractor.extractor import extract_fields
-from src.modules.m4_grounding_verifier.validator import validate_fields, to_final
+from src.modules.m4_grounding_verifier.validator import validate_and_correct_fields
+
+DEFAULT_TOP_K = 5
+
+
+def _module_outputs(
+    schema: TargetSchema,
+    document: DocumentRepresentation,
+    retrieval: RetrievalResult,
+    extraction: ExtractionResult,
+    result: PipelineResult,
+) -> dict[str, dict]:
+    """Add missing content to retrieval references for JSON export."""
+    m1 = document.model_dump(mode="json")
+    m2 = retrieval.model_dump(mode="json")
+    m3 = extraction.model_dump(mode="json")
+    m4 = result.model_dump(mode="json")
+
+    field_specs = {field.id: field.model_dump(mode="json") for field in schema.fields}
+    units = m2["retrieval_units"]
+
+    for field in m2["results"]:
+        field["field_spec"] = field_specs.get(field["field_id"])
+        for candidate in field["evidence"]:
+            candidate["unit_text"] = units[candidate["unit_id"]]["text"]
+
+    return {"m1.json": m1, "m2.json": m2, "m3.json": m3, "m4.json": m4}
+
+
+def _write_json_outputs(outputs: list[tuple[Path, object]]) -> None:
+    paths = [path.resolve() for path, _ in outputs]
+    if len(paths) != len(set(paths)):
+        raise ValueError("Final output and module outputs must use distinct paths.")
+    for path, _ in outputs:
+        if path.exists():
+            raise FileExistsError(f"Output file already exists: {path}")
+
+    payloads = [
+        (path, json.dumps(data, ensure_ascii=False, allow_nan=False, indent=2) + "\n")
+        for path, data in outputs
+    ]
+    created: list[Path] = []
+    try:
+        for path, payload in payloads:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("x", encoding="utf-8", newline="\n") as stream:
+                created.append(path)
+                stream.write(payload)
+    except OSError:
+        for path in created:
+            path.unlink(missing_ok=True)
+        raise
 
 
 def run_pipeline(
     source: DocumentInput,
     schema: TargetSchema,
     *,
-    top_k: int,
+    top_k: int = DEFAULT_TOP_K,
+    modules_output_dir: Path | None = None,
+    final_output: Path | None = None,
 ) -> PipelineResult:
+    """Run M1–M4 and optionally write their results and the final output."""
     if type(top_k) is not int or top_k < 1:
         raise ValueError("top_k must be a positive integer")
+
     document = process_document(source)
     retrieval = retrieve_fields(document, schema, top_k=top_k)
-    extraction = extract_fields(document, schema, retrieval)
-    validation = validate_fields(document, schema, extraction)
-    return PipelineResult(validation=validation, final=to_final(validation, schema))
+    extraction = extract_fields(schema, retrieval)
+    result = validate_and_correct_fields(retrieval, schema, extraction)
+
+    outputs: list[tuple[Path, object]] = []
+    if modules_output_dir is not None:
+        snapshots = _module_outputs(schema, document, retrieval, extraction, result)
+        outputs.extend((modules_output_dir / name, data) for name, data in snapshots.items())
+    if final_output is not None:
+        outputs.append((final_output, result.final))
+    if outputs:
+        _write_json_outputs(outputs)
+
+    return result
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the KIE pipeline (module implementations TBD).")
-    # chỉ giữ lại tham số: input doc path, input schema path, pipeline config path, modules output directory, output final path
-    # parser.add_argument("--input", type=Path, required=True)
-    # parser.add_argument("--input-type", choices=["pdf", "image"], required=True)
-    # parser.add_argument("--document-id", required=True)
-    # parser.add_argument("--mode", choices=["digital", "scanned", "auto"], required=True)
-    # parser.add_argument("--schema", type=Path, required=True)
-    # parser.add_argument("--top-k", type=int, required=True)
-    parser.add_argument("--output", type=Path, required=True)
-    args = parser.parse_args()
-    if args.top_k < 1:
-        parser.error("--top-k must be positive")    
-    source = DocumentInput(
-        document_id=args.document_id,
-        source_path=str(args.input),
-        source_type=args.input_type,
-        mode=args.mode,
+    parser = argparse.ArgumentParser(description="Run the KIE pipeline and write JSON output.")
+    parser.add_argument("--schema", type=Path, required=True, help="Target schema JSON file.")
+    parser.add_argument("--doc", type=Path, required=True, help="Input document.")
+    parser.add_argument(
+        "--modules-output-dir",
+        type=Path,
+        required=True,
+        help="Directory for m1.json, m2.json, m3.json, and m4.json.",
     )
-    schema = TargetSchema.model_validate_json(args.schema.read_text(encoding="utf-8"))
+    parser.add_argument("--output", type=Path, required=True, help="Final IE result JSON file.")
+    args = parser.parse_args()
+
     try:
-        result = run_pipeline(source, schema, top_k=args.top_k)
-    except NotImplementedError as exc:
+        if not args.doc.is_file():
+            raise FileNotFoundError(f"Input document not found: {args.doc}")
+        source = DocumentInput(document_id=args.doc.stem, source_path=str(args.doc))
+        schema = TargetSchema.model_validate_json(args.schema.read_text(encoding="utf-8-sig"))
+        run_pipeline(
+            source,
+            schema,
+            modules_output_dir=args.modules_output_dir,
+            final_output=args.output,
+        )
+    except (OSError, ValueError, NotImplementedError) as exc:
         parser.exit(2, f"{exc}\n")
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    with args.output.open("x", encoding="utf-8") as stream:
-        json.dump(result.final, stream, ensure_ascii=False, allow_nan=False, indent=2)
-        stream.write("\n")
 
 
 if __name__ == "__main__":

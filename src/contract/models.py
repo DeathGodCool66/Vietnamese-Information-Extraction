@@ -8,7 +8,7 @@ NonEmpty: TypeAlias = Annotated[str, Field(min_length=1)]
 PositiveInt: TypeAlias = Annotated[int, Field(ge=1)]
 BBox: TypeAlias = Annotated[list[float], Field(min_length=4, max_length=4)]
 Confidence: TypeAlias = Annotated[float, Field(ge=0.0, le=1.0)]
-FieldType: TypeAlias = Literal["string", "date", "number"]
+FieldType: TypeAlias = Literal["string", "number"]
 Value: TypeAlias = StrictStr | StrictInt | StrictFloat | None
 FinalOutput: TypeAlias = dict[str, Value]
 
@@ -32,8 +32,6 @@ class TargetSchema(ContractModel):
 class DocumentInput(ContractModel):
     document_id: NonEmpty
     source_path: NonEmpty
-    source_type: Literal["pdf", "image"]
-    mode: Literal["auto", "digital", "scanned"]
 
 
 class SourceLine(ContractModel):
@@ -45,26 +43,23 @@ class SourceLine(ContractModel):
     ocr_confidence: Confidence | None
 
 
-class RetrievalUnit(ContractModel):
-    id: NonEmpty
-    text: NonEmpty
-    line_ids: list[NonEmpty] = Field(min_length=1)
-    ocr_confidence: Confidence | None   # Always None
-    
-
 class DocumentRepresentation(ContractModel):
     document_id: NonEmpty
     total_pages: PositiveInt
     lines: dict[NonEmpty, SourceLine]
-    retrieval_units: dict[NonEmpty, RetrievalUnit]
 
     @model_validator(mode="after")
     def check_mapping_ids(self) -> "DocumentRepresentation":
-        for collection in (self.lines, self.retrieval_units):
-            for key, item in collection.items():
-                if key != item.id:
-                    raise ValueError(f"Mapping key {key!r} differs from id {item.id!r}")
+        for key, line in self.lines.items():
+            if key != line.id:
+                raise ValueError(f"Mapping key {key!r} differs from id {line.id!r}")
         return self
+
+
+class RetrievalUnit(ContractModel):
+    id: NonEmpty
+    text: NonEmpty
+    line_ids: list[NonEmpty] = Field(min_length=1)
 
 
 class CandidateEvidence(ContractModel):
@@ -81,12 +76,23 @@ class FieldRetrieval(ContractModel):
 class RetrievalResult(ContractModel):
     document_id: NonEmpty
     schema_id: NonEmpty
+    retrieval_units: dict[NonEmpty, RetrievalUnit]
     results: list[FieldRetrieval]
+
+    @model_validator(mode="after")
+    def check_retrieval_units(self) -> "RetrievalResult":
+        for key, unit in self.retrieval_units.items():
+            if key != unit.id:
+                raise ValueError(f"Mapping key {key!r} differs from id {unit.id!r}")
+        for result in self.results:
+            for candidate in result.evidence:
+                if candidate.unit_id not in self.retrieval_units:
+                    raise ValueError(f"Unknown retrieval unit id {candidate.unit_id!r}")
+        return self
 
 
 class ExtractedField(ContractModel):
     field_id: NonEmpty
-    raw_value: str | None
     value: Value
     # evidence_ids: list[NonEmpty]
 
@@ -100,14 +106,15 @@ class ExtractionResult(ContractModel):
 class ValidatedField(ContractModel):
     field_id: NonEmpty
     value: Value
-    evidence_ids: list[NonEmpty]
-    status: Literal["accepted", "not_found", "rejected", "unverified"]
+    # evidence_ids: list[NonEmpty]
+    status: Literal["ok", "invalid", "missing", "unvalidated"]
     messages: list[str]
 
 
 class ValidationResult(ContractModel):
     document_id: NonEmpty
     schema_id: NonEmpty
+    status: Literal["ok", "failed"]
     fields: list[ValidatedField]
 
 
