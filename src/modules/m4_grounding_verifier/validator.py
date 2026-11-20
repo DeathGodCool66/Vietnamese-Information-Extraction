@@ -35,4 +35,9 @@ def validate_and_correct_fields(
     Define fallbacks in case correction fails.
 
     """
+    # TODO: Match extracted fields to the schema and validate each requested field.
+    # TODO: Retry missing or invalid fields using their M2 context and feedback.
+    # TODO: Revalidate corrected fields and keep those already accepted.
+    # TODO: Stop when no fields need correction or the retry limit is reached.
+    # TODO: Return validation details and final values, using null for unresolved fields.
     raise NotImplementedError("M4: validation and correction are not implemented yet.")

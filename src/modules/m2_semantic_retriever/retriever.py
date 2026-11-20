@@ -84,14 +84,18 @@ def retrieve_fields(
     score_fn: ScoreFunction = cosine_scores,
 ) -> RetrievalResult:
     """Run M2 with a scorer that returns one score per unit; higher is better."""
+    
+    # Create units from the M1 lines and reserve an evidence list for each field.
     units = build_retrieval_units(document)
     results = [FieldRetrieval(field_id=field.id, evidence=[]) for field in schema.fields]
 
+    # Embed once and reuse the unit vectors for every field.
     if units:
         field_vectors, unit_vectors = embed_fields_and_units(schema.fields, units)
         if len(unit_vectors) != len(units):
             raise ValueError("M2: expected one vector per retrieval unit.")
 
+        # Score and select the top candidates separately for each field.
         for result, field_vector in zip(results, field_vectors, strict=True):
             candidates = select_top_k(
                 field_vector,
@@ -100,6 +104,7 @@ def retrieve_fields(
                 top_k=top_k,
                 min_score=min_score,
             )
+            # Store the selected unit IDs so M3 can look up their text.
             result.evidence = [
                 CandidateEvidence(unit_id=units[index].id, rank=rank, score=score)
                 for rank, (index, score) in enumerate(candidates, start=1)

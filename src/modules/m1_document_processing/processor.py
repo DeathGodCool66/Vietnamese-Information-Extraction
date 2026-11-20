@@ -32,9 +32,12 @@ def postprocess_document(document: DocumentRepresentation) -> DocumentRepresenta
 
 def process_document(source: DocumentInput) -> DocumentRepresentation:
     """Select the extraction branch and postprocess its output."""
+    # Route digital PDFs to text-layer extraction and scanned PDFs to OCR.
     pdf_type = detect_pdf_type(Path(source.source_path))
     if pdf_type == "digital":
         document = process_digital_pdf(source)
     else:
         document = extract_scanned_text(source)
+
+    # Apply the same cleanup to the lines from either branch.
     return postprocess_document(document)

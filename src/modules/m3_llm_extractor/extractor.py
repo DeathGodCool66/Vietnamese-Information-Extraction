@@ -26,8 +26,11 @@ def normalize_response(response: str, schema: TargetSchema) -> list[ExtractedFie
 
 def extract_fields(schema: TargetSchema, retrieval: RetrievalResult) -> ExtractionResult:
     """Build the prompt, call the LLM, and package its normalized results."""
+    # Build one prompt using the schema and each field's retrieved context.
     prompt = build_prompt(schema, retrieval)
     response = call_llm(prompt)
+
+    # Check the JSON format and package the extracted fields for M4.
     fields = normalize_response(response, schema)
     return ExtractionResult(
         document_id=retrieval.document_id,
