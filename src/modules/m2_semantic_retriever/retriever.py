@@ -12,8 +12,7 @@ from src.contract.models import (
     TargetSchema,
 )
 
-Vector = Sequence[float]
-ScoreFunction = Callable[[Vector, Sequence[Vector]], Sequence[float]]
+ScoreFunction = Callable[[FieldSpec, RetrievalUnit], float]
 
 ########################################
 #     Create retrieval units           #
@@ -26,26 +25,13 @@ def build_retrieval_units(document: DocumentRepresentation) -> list[RetrievalUni
 
 
 ########################################
-#     Embed fields and units           #
+#     Scoring functions                #
 ########################################
 
-def embed_fields_and_units(
-    fields: Sequence[FieldSpec],
-    units: Sequence[RetrievalUnit],
-) -> tuple[Sequence[Vector], Sequence[Vector]]:
-    """Return field vectors and unit vectors, each in its input order."""
-    # TODO: Segment Vietnamese text and encode both groups with the same model.
-    raise NotImplementedError("M2: embedding is not implemented yet.")
-
-
-########################################
-#     Scoring  functions               #
-########################################
-
-def cosine_scores(field_vector: Vector, unit_vectors: Sequence[Vector]) -> Sequence[float]:
-    """Return one cosine similarity per unit, in unit order."""
-    # TODO: Compute cosine similarity for one field against all units.
-    raise NotImplementedError("M2: cosine scoring is not implemented yet.")
+def scorer(field: FieldSpec, unit: RetrievalUnit) -> float:
+    """Return the similarity of one field and one retrieval unit."""
+    # TODO: score similarity between field and unit.
+    raise NotImplementedError("M2: scoring is not implemented yet.")
 
 
 ########################################
@@ -54,19 +40,17 @@ def cosine_scores(field_vector: Vector, unit_vectors: Sequence[Vector]) -> Seque
 
 
 def select_top_k(
-    field_vector: Vector,
-    unit_vectors: Sequence[Vector],
+    field: FieldSpec,
+    units: Sequence[RetrievalUnit],
     *,
     score_fn: ScoreFunction,
     top_k: int,
     min_score: float | None = None,
 ) -> list[tuple[int, float]]:
-    """Score the units and return up to top_k (unit index, score) pairs."""
-    scores = score_fn(field_vector, unit_vectors)
-    if len(scores) != len(unit_vectors):
-        raise ValueError("M2: expected one score per retrieval unit.")
+    """Score each unit for the field and return up to top_k (unit index, score) pairs."""
+    scores = [score_fn(field, unit) for unit in units]
 
-    # TODO: Filter by min_score when provided, then select the highest scores.
+    # TODO: Filter scores by min_score, then select the highest scores with their unit indices.
     raise NotImplementedError("M2: top-k selection is not implemented yet.")
 
 
@@ -81,25 +65,20 @@ def retrieve_fields(
     *,
     top_k: int,
     min_score: float | None = None,
-    score_fn: ScoreFunction = cosine_scores,
+    score_fn: ScoreFunction = scorer,
 ) -> RetrievalResult:
-    """Run M2 with a scorer that returns one score per unit; higher is better."""
-    
+    """Run M2 with a scorer where higher scores mean more relevant pairs."""
+
     # Create units from the M1 lines and reserve an evidence list for each field.
     units = build_retrieval_units(document)
     results = [FieldRetrieval(field_id=field.id, evidence=[]) for field in schema.fields]
 
-    # Embed once and reuse the unit vectors for every field.
+    # Score and select the top candidates separately for each field.
     if units:
-        field_vectors, unit_vectors = embed_fields_and_units(schema.fields, units)
-        if len(unit_vectors) != len(units):
-            raise ValueError("M2: expected one vector per retrieval unit.")
-
-        # Score and select the top candidates separately for each field.
-        for result, field_vector in zip(results, field_vectors, strict=True):
+        for field, result in zip(schema.fields, results, strict=True):
             candidates = select_top_k(
-                field_vector,
-                unit_vectors,
+                field,
+                units,
                 score_fn=score_fn,
                 top_k=top_k,
                 min_score=min_score,
