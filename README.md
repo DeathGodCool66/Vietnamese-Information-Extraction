@@ -1,39 +1,59 @@
 ## Để tránh tình trạng 2 người cùng sửa một file rồi đè lên nhau, nguyên tắc là KHÔNG COMMIT THẲNG VÀO NHÁNH main.
 
-## 1. Cấu trúc Thư mục Dự án
+## 1. Cấu trúc mã nguồn
 
 ```text
-Project/
-├── .venv/                            # Môi trường ảo Python (không đẩy lên Git)
-├── data/
-│   ├── raw/
-│   │   ├── digital_pdf/              # Chứa ~25 văn bản PDF điện tử
-│   │   └── scanned_pdf/              # Chứa ~25 văn bản PDF scan / ảnh chụp
-│   ├── processed_blocks/             # Lưu JSON đầu ra của Module 1 (SpatialBlocks)
-│   └── ground_truth/                 # Lưu 50 tệp JSON nhãn chuẩn dùng để đánh giá
-├── docs/
-│   ├── 01_input_and_data_contract.md # Đặc tả đầu vào Nghị định 30 & Data Contract
-│   ├── 02_module_architecture_design.md # Thiết kế chi tiết giải thuật 4 Module
-│   └── 03_prompt_specification.md    # Đặc tả System/User Prompt cho M3 & Baseline 1
-├── src/
+src/
+├── __init__.py
+├── main.py
+├── contract/
 │   ├── __init__.py
-│   ├── schemas.py                    # Data Contract (Pydantic)
-│   ├── m1_document_processing/       # Mã nguồn Module 1
-│   ├── m2_semantic_retriever/        # Mã nguồn Module 2
-│   ├── m3_llm_extractor/             # Mã nguồn Module 3
-│   ├── m4_grounding_verifier/        # Mã nguồn Module 4
-│   └── baselines/                    # Mã nguồn Baseline 1 (OCR + Full-Context LLM)
-├── requirements.txt                  # Danh sách thư viện phụ thuộc (chưa cần import, nào hiện thực thử rồi chạy sau)
-└── README.md                         # Tài liệu hướng dẫn dự án
+│   └── models.py
+└── modules/
+    ├── __init__.py
+    ├── m1_document_processing/
+    │   ├── __init__.py
+    │   └── processor.py
+    ├── m2_semantic_retriever/
+    │   ├── __init__.py
+    │   └── retriever.py
+    ├── m3_llm_extractor/
+    │   ├── __init__.py
+    │   └── extractor.py
+    └── m4_grounding_verifier/
+        ├── __init__.py
+        └── validator.py
 ```
 
-## 2. Cài môi trường ảo
-* **Tạo môi trường ảo:**
-py -m venv .venv
+- `src/contract/models.py` chứa các model Pydantic dùng chung.
+- **M1** biểu diễn tài liệu thành các dòng nguồn có vị trí và thứ tự đọc.
+- **M2** tạo retrieval unit từ các dòng nguồn và chọn tối đa `top_k` ứng viên cho mỗi field.
+- **M3** tạo prompt từ schema và ngữ cảnh M2, gọi LLM và chuẩn hóa phản hồi JSON.
+- **M4** kiểm tra và sửa kết quả theo schema, sau đó đóng gói kết quả cuối.
+- `src/main.py` điều phối M1 → M2 → M3 → M4 và ghi các file JSON đầu ra.
 
-* **Kích hoạt môi trường ảo**
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process -Force
+## 2. Cài môi trường và chạy pipeline
+
+Mở PowerShell tại thư mục gốc của dự án, tạo môi trường ảo và cài các thư viện:
+
+```powershell
+py -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+Thay `schema.json` và `document.pdf` bằng đường dẫn đến schema và tài liệu đầu vào:
+
+```powershell
+python -m src.main --schema schema.json --doc document.pdf --modules-output-dir outputs --output final.json
+```
+
+- `--modules-output-dir` là thư mục chứa `m1.json`, `m2.json`, `m3.json` và `m4.json`. Trong `m2.json`, ứng viên có thêm `unit_text` và kết quả theo field có thêm `field_spec` để đọc được nội dung tương ứng với ID.
+- `--output` là đường dẫn tới JSON phẳng của tác vụ trích xuất, ví dụ `{ "document_number": "123/QĐ-UBND" }`.
+
+`document_id` lấy từ tên file tài liệu bỏ phần mở rộng. M2 mặc định lấy tối đa 5 ứng viên mỗi field. Hãy dùng đường dẫn đầu ra mới cho mỗi lần chạy vì chương trình giữ các file đã tồn tại.
+
+Hiện đã có khung điều phối và ghi JSON. Các bước xử lý trong M1–M4 vẫn còn TODO, nên lệnh chưa chạy hết pipeline trên tài liệu thật.
 
 ## 3. Các yêu cầu trong video
 
@@ -44,7 +64,3 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process -Force
 5. Main target: Nên sử dụng cái có sẵn và nối lại thành pipeline của framework.
 6. Môn này trình bày các phương pháp làm trước nhiều hơn. Tìm hiểu và đánh giá các phương pháp đi trước chi tiết hơn. Đánh giá về số trong bài báo thì càng tốt.
 7. Plan thêm phần chia công việc vì có đánh giá làm nhóm. Dùng template gg sheet.
-
-## 4. Cập nhật file build_dataset_catalog.py
-
-File này dùng fitz trong PyMuPDF để xác định cái nào là scan hay digital để lấy dataset dễ dàng hơn. Nếu scan mà nằm trong data/raw/digital thì sẽ cảnh báo khi chạy.
