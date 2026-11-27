@@ -6,16 +6,23 @@ from typing import Literal
 
 import pymupdf
 
-from src.contract.models import DocumentInput, DocumentRepresentation
+from src.contract.models import DocumentInput, DocumentRepresentation, SourceLine
+
+from .digital_pdf import process_digital_pdf
+from .scanned_pdf import extract_scanned_text
+
+# The OCR demo imports this alias to report the chosen device.
+from .scanned_pdf import _select_ocr_device as _select_ocr_device
 
 
 def detect_pdf_type(source_path: Path) -> Literal["digital", "scanned"]:
-    """Classify a PDF using its text layer and displayed image coverage."""
-    # Sample up to five representative pages (first, second, middle, penultimate,
-    # and last). Mark a page as scanned when a displayed image covers at least
-    # 70 percent of it or it contains fewer than 40 non-whitespace characters.
-    # Classify the PDF as scanned when at least 50 percent of the sampled pages
-    # are scanned; otherwise classify it as digital.
+    """Classify a PDF using its text layer and displayed image coverage.
+
+    Sample the first, second, middle, penultimate, and last pages, counting
+    each page once. A page counts as scanned if it has fewer than 40
+    non-whitespace characters or a single image covers at least 70% of it.
+    Return "scanned" when at least half of the sampled pages meet either rule.
+    """
     with pymupdf.open(source_path) as pdf:
         if pdf.needs_pass:
             raise ValueError("PDF is password-protected")
@@ -57,33 +64,44 @@ def detect_pdf_type(source_path: Path) -> Literal["digital", "scanned"]:
         )
 
 
-def process_digital_pdf(source: DocumentInput) -> DocumentRepresentation:
-    """Extract lines and their positions from a digital PDF's text layer."""
-    raise NotImplementedError("M1: digital PDF processing is not implemented yet.")
-
-
-def extract_scanned_text(source: DocumentInput) -> DocumentRepresentation:
-    """Extract lines and their positions from a scanned PDF using OCR."""
-    raise NotImplementedError("M1: scanned PDF text extraction is not implemented yet.")
-
-
 def postprocess_document(document: DocumentRepresentation) -> DocumentRepresentation:
-    """Clean up extracted document lines."""
-    # TODO: Normalize redundant whitespace and trim each line.
-    # TODO: Remove blank lines.
-    # TODO: Trim lines outside the content under consideration.
-    # TODO: Update reading_order after removing lines.
-    raise NotImplementedError("M1: document postprocessing is not implemented yet.")
+    """Collapse whitespace, trim line text, and discard blank lines.
+
+    Renumber reading_order from 1 on each page and preserve existing line IDs.
+    Keep text at the page margins, including signer information and page numbers.
+    """
+    lines: dict[str, SourceLine] = {}
+    page_orders: dict[int, int] = {}
+    ordered_lines = sorted(
+        document.lines.values(), key=lambda line: (line.page, line.reading_order)
+    )
+    for line in ordered_lines:
+        text = " ".join(line.text.split())
+        if not text:
+            continue
+
+        reading_order = page_orders.get(line.page, 0) + 1
+        page_orders[line.page] = reading_order
+        lines[line.id] = line.model_copy(
+            update={"text": text, "reading_order": reading_order}
+        )
+
+    return DocumentRepresentation(
+        document_id=document.document_id,
+        total_pages=document.total_pages,
+        lines=lines,
+    )
 
 
 def process_document(source: DocumentInput) -> DocumentRepresentation:
-    """Select the extraction branch and postprocess its output."""
-    # Route digital PDFs to text-layer extraction and scanned PDFs to OCR.
+    """Detect the PDF type and return the cleaned extraction result.
+
+    Digital PDFs use the text layer. Scanned PDFs use PaddleOCR.
+    """
     pdf_type = detect_pdf_type(Path(source.source_path))
     if pdf_type == "digital":
         document = process_digital_pdf(source)
     else:
         document = extract_scanned_text(source)
 
-    # Apply the same cleanup to the lines from either branch.
     return postprocess_document(document)
