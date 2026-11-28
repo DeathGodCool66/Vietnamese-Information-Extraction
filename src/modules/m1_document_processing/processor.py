@@ -1,6 +1,7 @@
 """Document processing and routing for M1."""
 
 import re
+from collections.abc import Callable
 from pathlib import Path
 from typing import Literal
 
@@ -9,10 +10,7 @@ import pymupdf
 from src.contract.models import DocumentInput, DocumentRepresentation, SourceLine
 
 from .digital_pdf import process_digital_pdf
-from .scanned_pdf import extract_scanned_text
-
-# The OCR demo imports this alias to report the chosen device.
-from .scanned_pdf import _select_ocr_device as _select_ocr_device
+from .scanned_pdf import extract_with_paddleocr, extract_with_vietocr_in_paddleocr, extract_with_vietocr
 
 
 def detect_pdf_type(source_path: Path) -> Literal["digital", "scanned"]:
@@ -93,15 +91,19 @@ def postprocess_document(document: DocumentRepresentation) -> DocumentRepresenta
     )
 
 
-def process_document(source: DocumentInput) -> DocumentRepresentation:
-    """Detect the PDF type and return the cleaned extraction result.
+def process_document(
+    source: DocumentInput,
+    *,
+    scanned_pdf_processor: Callable[[DocumentInput], DocumentRepresentation] = extract_with_vietocr_in_paddleocr,
+) -> DocumentRepresentation:
+    """Route a PDF to text-layer extraction or the supplied scan extractor.
 
-    Digital PDFs use the text layer. Scanned PDFs use PaddleOCR.
+    Both extractors return a DocumentRepresentation for shared postprocessing.
     """
     pdf_type = detect_pdf_type(Path(source.source_path))
     if pdf_type == "digital":
         document = process_digital_pdf(source)
     else:
-        document = extract_scanned_text(source)
+        document = scanned_pdf_processor(source)
 
     return postprocess_document(document)
