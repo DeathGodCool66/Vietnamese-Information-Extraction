@@ -1,85 +1,70 @@
 """Document processing and routing for M1."""
 
-import re
+from collections.abc import Callable
 from pathlib import Path
 from typing import Literal
 
 from src.contract.models import DocumentInput, DocumentRepresentation, SourceLine
-from src.modules.m1_document_processing.digital import (
+
+from .digital import (
     detect_pdf_type_from_text_layer,
-    extract_digital_document,
     is_decorative_separator_line,
     is_digital_signature_stamp,
     is_isolated_page_number,
 )
+from .digital_pdf import process_digital_pdf
+from .scanned_pdf import extract_with_vietocr_in_paddleocr
 
 
 def detect_pdf_type(source_path: Path) -> Literal["digital", "scanned"]:
-    """Classify the PDF to select its text extraction method."""
+    """Classify the PDF from image coverage and text across its pages."""
     return detect_pdf_type_from_text_layer(source_path)
 
 
-def process_digital_pdf(source: DocumentInput) -> DocumentRepresentation:
-    """Extract lines and their positions from a digital PDF's text layer."""
-    return extract_digital_document(source)
-
-
-def extract_scanned_text(source: DocumentInput) -> DocumentRepresentation:
-    """Extract lines and their positions from a scanned PDF using OCR."""
-    # TODO (Teammate): Plug OCR branch here and return DocumentRepresentation
-    # with bbox normalized to [0.0, 1.0] and reading_order starting at 1 per page.
-    raise NotImplementedError("M1: scanned PDF text extraction is not implemented yet.")
-
-
 def postprocess_document(document: DocumentRepresentation) -> DocumentRepresentation:
-    """Clean up extracted document lines from either digital or scanned branch."""
-    sorted_lines = sorted(
+    """Clean extracted lines and renumber reading order while preserving line IDs."""
+    ordered_lines = sorted(
         document.lines.values(),
-        key=lambda ln: (ln.page, ln.reading_order, ln.bbox[1], ln.bbox[0]),
+        key=lambda line: (line.page, line.reading_order, line.bbox[1], line.bbox[0]),
     )
-
-    cleaned_lines: dict[str, SourceLine] = {}
+    lines: dict[str, SourceLine] = {}
     order_by_page: dict[int, int] = {}
 
-    for line in sorted_lines:
-        # 1. Normalize redundant whitespace and trim.
-        clean_text = re.sub(r"\s+", " ", line.text).strip()
-        # 2. Remove blank and decorative separator lines.
-        if not clean_text or is_decorative_separator_line(clean_text):
-            continue
-        # 3. Trim lines outside main content (signature stamp header, isolated page numbers).
-        if is_digital_signature_stamp(clean_text, line.bbox, line.page):
-            continue
-        if is_isolated_page_number(clean_text, line.bbox):
+    for line in ordered_lines:
+        text = " ".join(line.text.split())
+        if (
+            not text
+            or is_decorative_separator_line(text)
+            or is_digital_signature_stamp(text, line.bbox, line.page)
+            or is_isolated_page_number(text, line.bbox)
+        ):
             continue
 
-        # 4. Update reading_order contiguously per page after removals.
-        next_order = order_by_page.get(line.page, 0) + 1
-        order_by_page[line.page] = next_order
-        new_id = f"p{line.page}_l{next_order}"
-
-        cleaned_lines[new_id] = SourceLine(
-            id=new_id,
-            page=line.page,
-            text=clean_text,
-            bbox=line.bbox,
-            reading_order=next_order,
-            ocr_confidence=line.ocr_confidence,
+        reading_order = order_by_page.get(line.page, 0) + 1
+        order_by_page[line.page] = reading_order
+        lines[line.id] = line.model_copy(
+            update={"text": text, "reading_order": reading_order}
         )
 
     return DocumentRepresentation(
         document_id=document.document_id,
         total_pages=document.total_pages,
-        lines=cleaned_lines,
+        lines=lines,
     )
 
 
-def process_document(source: DocumentInput) -> DocumentRepresentation:
-    """Select the extraction branch and postprocess its output."""
+def process_document(
+    source: DocumentInput,
+    *,
+    scanned_pdf_processor: Callable[
+        [DocumentInput], DocumentRepresentation
+    ] = extract_with_vietocr_in_paddleocr,
+) -> DocumentRepresentation:
+    """Choose digital extraction or OCR, then clean the resulting lines."""
     pdf_type = detect_pdf_type(Path(source.source_path))
     if pdf_type == "digital":
         document = process_digital_pdf(source)
     else:
-        document = extract_scanned_text(source)
+        document = scanned_pdf_processor(source)
 
     return postprocess_document(document)

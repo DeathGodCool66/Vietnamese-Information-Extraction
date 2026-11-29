@@ -1,0 +1,10 @@
+# Optional inference dependencies for extract_with_vietocr. Install requirements.txt first.
+# Install these into a separate target and add it to PYTHONPATH when running VietOCR:
+# python -m pip install --no-deps --target .venv/vietocr-runtime -r requirements-vietocr.txt
+# VietOCR's published training dependencies pull in additional packages sharing cv2.
+vietocr==0.3.13
+torchvision==0.29.2
+einops==0.2.0
+gdown==6.5.2
+beautifulsoup4==4.15.0
+soupsieve==4.1.3
