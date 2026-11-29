@@ -1,5 +1,6 @@
 """Public functions for validation and correction."""
 
+import logging
 from collections.abc import Callable
 
 from src.contract.models import (
@@ -15,10 +16,42 @@ from src.contract.models import (
 )
 
 
+logger = logging.getLogger(__name__)
+
 CorrectionFunction = Callable[
     [ValidatedField, FieldSpec, tuple[str, ...]],
     ExtractedField | None,
 ]
+
+
+class CorrectionAttemptError(Exception):
+    """Temporary provider failure that consumes one correction attempt."""
+
+
+def gemini_correct_fn(
+    field: ValidatedField,
+    spec: FieldSpec,
+    unit_texts: tuple[str, ...],
+) -> ExtractedField | None:
+    """Correct one field with the default Gemini model when configured."""
+    if not unit_texts:
+        return None
+
+    # The adapter imports the callback contract and retryable error from this module.
+    from src.modules.m4_grounding_verifier.gemini import (
+        MissingGeminiAPIKey,
+        create_gemini_client,
+        make_gemini_corrector,
+    )
+
+    try:
+        client = create_gemini_client()
+    except MissingGeminiAPIKey:
+        return None
+
+    with client:
+        correct_fn = make_gemini_corrector(client)
+        return correct_fn(field, spec, unit_texts)
 
 
 def validate_field(
@@ -62,7 +95,12 @@ def correct_field(
     if correct_fn is None:
         return None
 
-    corrected = correct_fn(field, spec, unit_texts)
+    try:
+        corrected = correct_fn(field, spec, unit_texts)
+    except CorrectionAttemptError as exc:
+        logger.warning("Correction attempt for field %r failed: %s", spec.id, exc)
+        return None
+
     if corrected is not None and corrected.field_id == spec.id:
         return corrected
     return None
@@ -73,11 +111,12 @@ def validate_and_correct_fields(
     schema: TargetSchema,
     extraction: ExtractionResult,
     *,
-    correct_fn: CorrectionFunction | None = None,
+    correct_fn: CorrectionFunction | None = gemini_correct_fn,
     max_rounds: int = 2,
 ) -> PipelineResult:
     """Validate in schema order and retry each unresolved field independently.
 
+    Pass None to run validation only.
     Each field gets up to max_rounds calls to correct_fn. A missing or unrelated
     correction response consumes an attempt and preserves the current validation.
     """
@@ -92,7 +131,9 @@ def validate_and_correct_fields(
         field = validate_field(extracted_by_id.get(spec.id), spec)
         if field.status != "ok" and correct_fn is not None and max_rounds > 0:
             candidates = sorted(evidence_by_id.get(spec.id, ()), key=lambda candidate: candidate.rank)
-            unit_texts = tuple(retrieval.retrieval_units[candidate.unit_id].text for candidate in candidates)
+            unit_texts = tuple(
+                retrieval.retrieval_units[candidate.unit_id].text for candidate in candidates
+            )
 
             for _ in range(max_rounds):
                 corrected = correct_field(field, spec, unit_texts, correct_fn=correct_fn)

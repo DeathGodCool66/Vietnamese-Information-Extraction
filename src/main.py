@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from contextlib import ExitStack
 from pathlib import Path
 
 from src.contract.models import (
@@ -15,7 +16,17 @@ from src.contract.models import (
 from src.modules.m1_document_processing.processor import process_document
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields
 from src.modules.m3_llm_extractor.extractor import extract_fields
-from src.modules.m4_grounding_verifier.validator import validate_and_correct_fields
+from src.modules.m4_grounding_verifier.gemini import (
+    DEFAULT_GEMINI_MODEL,
+    MissingGeminiAPIKey,
+    create_gemini_client,
+    make_gemini_corrector,
+)
+from src.modules.m4_grounding_verifier.validator import (
+    CorrectionFunction,
+    gemini_correct_fn,
+    validate_and_correct_fields,
+)
 
 DEFAULT_TOP_K = 5
 
@@ -76,6 +87,7 @@ def run_pipeline(
     top_k: int = DEFAULT_TOP_K,
     modules_output_dir: Path | None = None,
     final_output: Path | None = None,
+    correct_fn: CorrectionFunction | None = gemini_correct_fn,
 ) -> PipelineResult:
     """Run M1–M4 and optionally write their results and the final output."""
     if type(top_k) is not int or top_k < 1:
@@ -84,7 +96,7 @@ def run_pipeline(
     document = process_document(source)
     retrieval = retrieve_fields(document, schema, top_k=top_k)
     extraction = extract_fields(schema, retrieval)
-    result = validate_and_correct_fields(retrieval, schema, extraction)
+    result = validate_and_correct_fields(retrieval, schema, extraction, correct_fn=correct_fn)
 
     outputs: list[tuple[Path, object]] = []
     if modules_output_dir is not None:
@@ -109,6 +121,13 @@ def main() -> None:
         help="Directory for m1.json, m2.json, m3.json, and m4.json.",
     )
     parser.add_argument("--output", type=Path, required=True, help="Final IE result JSON file.")
+    parser.add_argument(
+        "--m4-gemini",
+        nargs="?",
+        const=DEFAULT_GEMINI_MODEL,
+        metavar="MODEL",
+        help=f"Select the M4 Gemini model (default: {DEFAULT_GEMINI_MODEL}).",
+    )
     args = parser.parse_args()
 
     try:
@@ -116,12 +135,23 @@ def main() -> None:
             raise FileNotFoundError(f"Input document not found: {args.doc}")
         source = DocumentInput(document_id=args.doc.stem, source_path=str(args.doc))
         schema = TargetSchema.model_validate_json(args.schema.read_text(encoding="utf-8-sig"))
-        run_pipeline(
-            source,
-            schema,
-            modules_output_dir=args.modules_output_dir,
-            final_output=args.output,
-        )
+        with ExitStack() as stack:
+            correct_fn: CorrectionFunction | None = None
+            try:
+                client = stack.enter_context(create_gemini_client())
+            except MissingGeminiAPIKey:
+                if args.m4_gemini is not None:
+                    raise
+            else:
+                model = DEFAULT_GEMINI_MODEL if args.m4_gemini is None else args.m4_gemini
+                correct_fn = make_gemini_corrector(client, model=model)
+            run_pipeline(
+                source,
+                schema,
+                modules_output_dir=args.modules_output_dir,
+                final_output=args.output,
+                correct_fn=correct_fn,
+            )
     except (OSError, ValueError, NotImplementedError) as exc:
         parser.exit(2, f"{exc}\n")
 
