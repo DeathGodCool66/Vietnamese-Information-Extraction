@@ -1,8 +1,10 @@
-"""Field-guided semantic retrieval for M2 (Hybrid PhoBERT + BM25 + Spatial Prior + Anchor)."""
+"""Field-guided retrieval with configurable unit, scoring, and selection strategies."""
 
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
+from functools import cache
 import re
+from typing import Protocol
 
 from pyvi import ViTokenizer
 from rank_bm25 import BM25Okapi
@@ -20,6 +22,26 @@ from src.contract.models import (
 from src.modules.m2_semantic_retriever.block_aggregator import aggregate_lines_to_units
 
 ScoreFunction = Callable[[FieldSpec, RetrievalUnit], float]
+UnitBuilder = Callable[[DocumentRepresentation], Sequence[RetrievalUnit]]
+ScorerFactory = Callable[
+    [DocumentRepresentation, Sequence[FieldSpec], Sequence[RetrievalUnit]],
+    ScoreFunction,
+]
+
+
+class TopKFunction(Protocol):
+    def __call__(
+        self,
+        field: FieldSpec,
+        units: Sequence[RetrievalUnit],
+        *,
+        document: DocumentRepresentation,
+        score_fn: ScoreFunction,
+        top_k: int,
+        min_score: float | None,
+    ) -> list[tuple[int, float]]:
+        ...
+
 
 MODEL_NAME = "bkai-foundation-models/vietnamese-bi-encoder"
 DEFAULT_MIN_SCORE = 0.20
@@ -53,13 +75,11 @@ APPENDIX_BOUNDARY_PATTERN = re.compile(
 
 
 @dataclass
-class _EnrichedUnit:
+class _LocatedUnit:
     index: int
     unit: RetrievalUnit
     page: int
     bbox: list[float]  # [x0, y0, x1, y1] in [0.0, 1.0]
-    segmented_text: str
-    bm25_tokens: list[str]
 
 
 def get_bi_encoder() -> SentenceTransformer:
@@ -95,10 +115,19 @@ def build_retrieval_units(document: DocumentRepresentation) -> list[RetrievalUni
     return aggregate_lines_to_units(document)
 
 
-def _enrich_units(
+def build_line_units(document: DocumentRepresentation) -> list[RetrievalUnit]:
+    """Build one unit per source line, in page and reading order."""
+    ordered_lines = sorted(document.lines.values(), key=lambda line: (line.page, line.reading_order))
+    return [
+        RetrievalUnit(id=f"ru_{line.id}", text=line.text, line_ids=[line.id])
+        for line in ordered_lines
+    ]
+
+
+def _locate_units(
     document: DocumentRepresentation, units: Sequence[RetrievalUnit]
-) -> list[_EnrichedUnit]:
-    enriched: list[_EnrichedUnit] = []
+) -> list[_LocatedUnit]:
+    enriched: list[_LocatedUnit] = []
     for idx, unit in enumerate(units):
         matched_lines = [document.lines[lid] for lid in unit.line_ids if lid in document.lines]
         if matched_lines:
@@ -114,13 +143,11 @@ def _enrich_units(
             union_bbox = [0.0, 0.0, 1.0, 1.0]
 
         enriched.append(
-            _EnrichedUnit(
+            _LocatedUnit(
                 index=idx,
                 unit=unit,
                 page=page_num,
                 bbox=union_bbox,
-                segmented_text=segment_vietnamese_text(unit.text),
-                bm25_tokens=tokenize_for_bm25(unit.text, strip_negative=False),
             )
         )
     return enriched
@@ -145,7 +172,7 @@ def _is_signer_field(field: FieldSpec) -> bool:
 
 def _compute_spatial_and_pattern_prior(
     field: FieldSpec,
-    enriched: _EnrichedUnit,
+    enriched: _LocatedUnit,
     total_pages: int,
 ) -> float:
     """Tính điểm thưởng/phạt dựa trên tọa độ 2D [0, 1], số trang và thể thức Nghị định 30."""
@@ -244,7 +271,7 @@ def _starts_new_major_article(text: str) -> bool:
 
 def _propagate_anchor_scores(
     field: FieldSpec,
-    enriched_units: list[_EnrichedUnit],
+    enriched_units: list[_LocatedUnit],
     base_scores: list[float],
 ) -> list[float]:
     """Lan tỏa điểm từ Tiêu đề Điều xuống Khoản con và từ Chức vụ ký xuống Tên người ký."""
@@ -285,7 +312,7 @@ def _propagate_anchor_scores(
 
 
 def _select_article_count_candidates(
-    enriched_units: list[_EnrichedUnit],
+    enriched_units: list[_LocatedUnit],
 ) -> list[tuple[int, float]]:
     """Lấy toàn bộ các khối đầu mục Điều <số> (không giới hạn top_k) + mốc ranh giới phụ lục."""
     article_indices = [
@@ -317,13 +344,72 @@ def _select_article_count_candidates(
     return [(idx, selected[idx]) for idx in sorted(selected)]
 
 
-def scorer(field: FieldSpec, unit: RetrievalUnit) -> float:
-    """Fallback single-pair lexical overlap scorer in [0.0, 1.0]."""
-    q_tokens = set(tokenize_for_bm25(f"{field.name} {field.description}", strip_negative=True))
-    u_tokens = set(tokenize_for_bm25(unit.text, strip_negative=False))
-    if not q_tokens or not u_tokens:
-        return 0.0
-    return round(len(q_tokens & u_tokens) / len(q_tokens), 4)
+def make_cosine_scorer(
+    _document: DocumentRepresentation,
+    fields: Sequence[FieldSpec],
+    units: Sequence[RetrievalUnit],
+) -> ScoreFunction:
+    """Prepare a cosine scorer that encodes and compares the inputs once per run."""
+    field_indices = {field.id: index for index, field in enumerate(fields)}
+    unit_indices = {unit.id: index for index, unit in enumerate(units)}
+
+    @cache
+    def cosine_matrix():
+        model = get_bi_encoder()
+        unit_embeddings = model.encode(
+            [segment_vietnamese_text(unit.text) for unit in units],
+            convert_to_tensor=True,
+            normalize_embeddings=True,
+        )
+        field_embeddings = model.encode(
+            [segment_vietnamese_text(f"{field.name}: {field.description}") for field in fields],
+            convert_to_tensor=True,
+            normalize_embeddings=True,
+        )
+        return util.cos_sim(field_embeddings, unit_embeddings)
+
+    @cache
+    def scores_for_field(field_id: str) -> list[float]:
+        return cosine_matrix()[field_indices[field_id]].tolist()
+
+    def score(field: FieldSpec, unit: RetrievalUnit) -> float:
+        return scores_for_field(field.id)[unit_indices[unit.id]]
+
+    return score
+
+
+def make_hybrid_scorer(
+    document: DocumentRepresentation,
+    fields: Sequence[FieldSpec],
+    units: Sequence[RetrievalUnit],
+) -> ScoreFunction:
+    """Score a field against the document's units once, then look up each pair."""
+    located_units = _locate_units(document, units)
+    unit_indices = {item.unit.id: item.index for item in located_units}
+    fields_by_id = {field.id: field for field in fields}
+    dense_score = make_cosine_scorer(document, fields, units)
+    bm25_corpus = [tokenize_for_bm25(unit.text) or ["_empty_"] for unit in units]
+    bm25_index = BM25Okapi(bm25_corpus)
+
+    @cache
+    def scores_for_field(field_id: str) -> list[float]:
+        field = fields_by_id[field_id]
+        query = tokenize_for_bm25(f"{field.name} {field.description}", strip_negative=True)
+        raw_scores = bm25_index.get_scores(query) if query else [0.0] * len(units)
+        max_bm25 = float(max(raw_scores))
+        base_scores: list[float] = []
+        for item, raw_score in zip(located_units, raw_scores, strict=True):
+            bm25 = float(raw_score) / max_bm25 if max_bm25 > 1e-6 else 0.0
+            prior = _compute_spatial_and_pattern_prior(field, item, document.total_pages)
+            combined = 0.65 * max(0.0, dense_score(field, item.unit)) + 0.35 * bm25 + prior
+            base_scores.append(max(0.0, min(1.0, combined)))
+
+        return _propagate_anchor_scores(field, located_units, base_scores)
+
+    def score(field: FieldSpec, unit: RetrievalUnit) -> float:
+        return scores_for_field(field.id)[unit_indices[unit.id]]
+
+    return score
 
 
 ########################################
@@ -338,19 +424,42 @@ def select_top_k(
     score_fn: ScoreFunction,
     top_k: int,
     min_score: float | None = None,
+    document: DocumentRepresentation | None = None,
 ) -> list[tuple[int, float]]:
-    """Score each unit for the field and return up to top_k (unit index, score) pairs."""
+    """Score and rank up to top_k units. With no threshold, keep any score."""
     if top_k < 1:
         raise ValueError("top_k must be a positive integer")
 
     scored: list[tuple[int, float]] = []
-    for idx, unit in enumerate(units):
-        sc = float(score_fn(field, unit))
-        if min_score is None or sc >= min_score:
-            scored.append((idx, sc))
+    for index, unit in enumerate(units):
+        score = float(score_fn(field, unit))
+        if min_score is None or score >= min_score:
+            scored.append((index, score))
 
     scored.sort(key=lambda item: (-item[1], item[0]))
     return scored[:top_k]
+
+
+def select_hybrid_top_k(
+    field: FieldSpec,
+    units: Sequence[RetrievalUnit],
+    *,
+    document: DocumentRepresentation,
+    score_fn: ScoreFunction,
+    top_k: int,
+    min_score: float | None = None,
+) -> list[tuple[int, float]]:
+    """Apply the current threshold and preserve the article-count exception."""
+    if _is_article_count_field(field):
+        return _select_article_count_candidates(_locate_units(document, units))
+
+    return select_top_k(
+        field,
+        units,
+        score_fn=score_fn,
+        top_k=top_k,
+        min_score=DEFAULT_MIN_SCORE if min_score is None else min_score,
+    )
 
 
 ########################################
@@ -364,122 +473,35 @@ def retrieve_fields(
     *,
     top_k: int = 5,
     min_score: float | None = None,
-    score_fn: ScoreFunction | None = None,
+    build_units: UnitBuilder = build_retrieval_units,
+    make_scorer: ScorerFactory = make_hybrid_scorer,
+    top_k_fn: TopKFunction = select_hybrid_top_k,
 ) -> RetrievalResult:
-    """Run M2 Hybrid Retrieval (PhoBERT + BM25 + Spatial Prior + Anchor Propagation)."""
+    """Build units and let the selected top-k function score and rank them."""
     if top_k < 1:
         raise ValueError("top_k must be a positive integer")
 
-    units = build_retrieval_units(document)
+    units = build_units(document)
     unit_map = {unit.id: unit for unit in units}
     if len(unit_map) != len(units):
-        raise ValueError("build_retrieval_units produced duplicate unit IDs")
+        raise ValueError("The unit builder produced duplicate IDs.")
 
     results = [FieldRetrieval(field_id=field.id, evidence=[]) for field in schema.fields]
-    if not units:
-        return RetrievalResult(
-            document_id=document.document_id,
-            schema_id=schema.schema_id,
-            retrieval_units=unit_map,
-            results=results,
-        )
-
-    # Nếu caller truyền custom score_fn (ví dụ unit test) -> dùng đường select_top_k chuẩn
-    if score_fn is not None:
+    if units:
+        score_fn = make_scorer(document, schema.fields, units)
         for field, result in zip(schema.fields, results, strict=True):
-            candidates = select_top_k(
+            candidates = top_k_fn(
                 field,
                 units,
+                document=document,
                 score_fn=score_fn,
                 top_k=top_k,
                 min_score=min_score,
             )
             result.evidence = [
-                CandidateEvidence(
-                    unit_id=units[index].id,
-                    rank=rank,
-                    score=round(float(score), 4),
-                )
+                CandidateEvidence(unit_id=units[index].id, rank=rank, score=round(float(score), 4))
                 for rank, (index, score) in enumerate(candidates, start=1)
             ]
-        return RetrievalResult(
-            document_id=document.document_id,
-            schema_id=schema.schema_id,
-            retrieval_units=unit_map,
-            results=results,
-        )
-
-    # Đường mặc định: Hybrid PhoBERT + BM25 + Spatial Prior + Anchor Propagation
-    active_min_score = DEFAULT_MIN_SCORE if min_score is None else float(min_score)
-    enriched_units = _enrich_units(document, units)
-
-    model = get_bi_encoder()
-    block_embeddings = model.encode(
-        [item.segmented_text for item in enriched_units],
-        convert_to_tensor=True,
-        normalize_embeddings=True,
-    )
-    query_embeddings = model.encode(
-        [segment_vietnamese_text(f"{f.name}: {f.description}") for f in schema.fields],
-        convert_to_tensor=True,
-        normalize_embeddings=True,
-    )
-    cosine_matrix = util.cos_sim(query_embeddings, block_embeddings)
-
-    bm25_corpus = [item.bm25_tokens if item.bm25_tokens else ["_empty_"] for item in enriched_units]
-    bm25_index = BM25Okapi(bm25_corpus)
-
-    k_actual = min(top_k, len(units))
-
-    for f_idx, (field, result) in enumerate(zip(schema.fields, results, strict=True)):
-        # Trường đặc biệt: đếm số Điều cần toàn bộ các đầu mục Điều <số>
-        if _is_article_count_field(field):
-            candidates = _select_article_count_candidates(enriched_units)
-            result.evidence = [
-                CandidateEvidence(
-                    unit_id=units[index].id,
-                    rank=rank,
-                    score=round(float(score), 4),
-                )
-                for rank, (index, score) in enumerate(candidates, start=1)
-            ]
-            continue
-
-        dense_scores = cosine_matrix[f_idx].tolist()
-
-        q_bm25_tokens = tokenize_for_bm25(f"{field.name} {field.description}", strip_negative=True)
-        raw_bm25 = bm25_index.get_scores(q_bm25_tokens) if q_bm25_tokens else [0.0] * len(units)
-        max_bm25 = float(max(raw_bm25)) if len(raw_bm25) > 0 else 0.0
-        norm_bm25 = [float(x) / max_bm25 if max_bm25 > 1e-6 else 0.0 for x in raw_bm25]
-
-        base_scores: list[float] = []
-        for u_idx, item in enumerate(enriched_units):
-            prior = _compute_spatial_and_pattern_prior(field, item, document.total_pages)
-            combined = (
-                0.65 * max(0.0, float(dense_scores[u_idx]))
-                + 0.35 * norm_bm25[u_idx]
-                + prior
-            )
-            base_scores.append(max(0.0, min(1.0, combined)))
-
-        final_scores = _propagate_anchor_scores(field, enriched_units, base_scores)
-
-        scored_pairs = [
-            (u_idx, sc)
-            for u_idx, sc in enumerate(final_scores)
-            if sc >= active_min_score
-        ]
-        scored_pairs.sort(key=lambda pair: (-pair[1], pair[0]))
-        top_pairs = scored_pairs[:k_actual]
-
-        result.evidence = [
-            CandidateEvidence(
-                unit_id=units[u_idx].id,
-                rank=rank,
-                score=round(max(0.0, min(1.0, float(sc))), 4),
-            )
-            for rank, (u_idx, sc) in enumerate(top_pairs, start=1)
-        ]
 
     return RetrievalResult(
         document_id=document.document_id,
