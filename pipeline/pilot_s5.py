@@ -1,4 +1,4 @@
-"""Run and compare both M2 strategies on the predefined S5 pilot split."""
+"""Run and compare selected M2 strategies on the predefined S5 pilot split."""
 
 import argparse
 import csv
@@ -13,14 +13,19 @@ from time import perf_counter
 
 from dotenv import load_dotenv
 
-from pipeline import baseline, hybrid
-from src.contract.models import DocumentInput, TargetSchema
+from pipeline import baseline, hybrid, sentence, sentence_window
+from src.contract.models import DocumentInput, DocumentRepresentation, TargetSchema
 from src.main import run_pipeline
 from src.modules.m1_document_processing.processor import process_document
 from src.modules.m3_llm_extractor.llm_client import FLASH_LITE_MODEL
 from src.modules.m4_grounding_verifier.gemini import DEFAULT_GEMINI_MODEL
 
-VARIANTS = {"baseline": baseline.retrieve, "hybrid": hybrid.retrieve}
+VARIANTS = {
+    "baseline": baseline.retrieve,
+    "hybrid": hybrid.retrieve,
+    "sentence": sentence.retrieve,
+    "sentence_window": sentence_window.retrieve,
+}
 ARTIFACTS = ("m1.json", "m2.json", "m3.json", "m4.json", "final.json")
 
 
@@ -67,20 +72,38 @@ def load_cases(dataset: Path) -> tuple[TargetSchema, list[Case]]:
     return schema, cases
 
 
-def run_cases(output: Path, schema: TargetSchema, cases: list[Case]) -> None:
+def run_cases(
+    output: Path, schema: TargetSchema, cases: list[Case], variants: tuple[str, ...],
+    reuse_m1_from: Path | None = None,
+) -> None:
     for count, case in enumerate(cases, start=1):
         print(f"[{count}/{len(cases)}] {case.id} {case.pdf.name} ({case.pdf_type})", flush=True)
         source = DocumentInput(document_id=case.pdf.stem, source_path=str(case.pdf))
         m1_start = perf_counter()
         document = None
         m1_error = None
+        cached_m1 = None
         try:
-            document = process_document(source)
+            if reuse_m1_from is None:
+                document = process_document(source)
+            else:
+                cached_m1 = next(
+                    (reuse_m1_from / case.id / variant / "m1.json"
+                     for variant in VARIANTS
+                     if (reuse_m1_from / case.id / variant / "m1.json").is_file()),
+                    None,
+                )
+                if cached_m1 is None:
+                    raise FileNotFoundError(f"No earlier M1 output for {case.id}")
+                document = DocumentRepresentation.model_validate(read_json(cached_m1))
+                if document.document_id != source.document_id:
+                    raise ValueError(f"Earlier M1 output has the wrong document ID for {case.id}")
         except Exception as exc:
             m1_error = exc
         m1_seconds = perf_counter() - m1_start
 
-        for variant, retrieve in VARIANTS.items():
+        for variant in variants:
+            retrieve = VARIANTS[variant]
             directory = output / case.id / variant
             directory.mkdir(parents=True, exist_ok=False)
             started = perf_counter()
@@ -117,7 +140,8 @@ def run_cases(output: Path, schema: TargetSchema, cases: list[Case]) -> None:
                 "artifacts": artifacts,
                 "failed_stage": next_stage,
                 "error": failure,
-                "shared_m1_seconds": round(m1_seconds, 3),
+                "shared_m1_seconds": round(m1_seconds, 3) if reuse_m1_from is None else None,
+                "m1_reused_from": str(cached_m1) if cached_m1 else None,
                 "variant_seconds_excluding_m1": round(perf_counter() - started, 3),
             })
             status = f"stopped before {next_stage} ({failure['type'] if failure else 'incomplete'})" if next_stage else "completed"
@@ -183,7 +207,7 @@ def measure_run(directory: Path, case: Case, schema: TargetSchema, labels: dict)
         label = labels[field_id]
         evidence = [quote for quote in label["evidence"] if quote.strip()]
         chosen = [units[item["unit_id"]] for item in candidates.get(field_id, [])]
-        selected = {line_id for unit in chosen for line_id in unit["line_ids"]}
+        chosen_text = [canonical(unit["text"]) for unit in chosen]
         rows.append({
             "case": case.id, "pdf_type": case.pdf_type, "variant": directory.name, "field": field_id,
             "expected": label["value"],
@@ -195,22 +219,26 @@ def measure_run(directory: Path, case: Case, schema: TargetSchema, labels: dict)
             "final_correct": matches(final, field_id, label["value"]),
             "gold_evidence": len(evidence),
             "evidence_in_m1": count_evidence(evidence, full_text) if m1 is not None else None,
-            "evidence_in_m2": count_evidence(evidence, text_spans(lines, selected)) if m2 is not None else None,
+            "evidence_in_m2": count_evidence(evidence, chosen_text) if m2 is not None else None,
             "candidate_count": len(chosen) if m2 is not None else None,
             "candidate_chars": sum(len(unit["text"]) for unit in chosen) if m2 is not None else None,
         })
     return rows
 
 
-def write_analysis(output: Path, schema: TargetSchema, cases: list[Case]) -> None:
+def write_analysis(
+    output: Path, schema: TargetSchema, cases: list[Case], variant_roots: dict[str, Path]
+) -> None:
     rows = []
-    runs = {variant: [] for variant in VARIANTS}
+    runs: dict[str, list[dict]] = {variant: [] for variant in variant_roots}
     for case in cases:
         labels = read_json(case.annotation)["fields"]
-        for variant in VARIANTS:
-            directory = output / case.id / variant
+        for variant, root in variant_roots.items():
+            directory = root / case.id / variant
             rows.extend(measure_run(directory, case, schema, labels))
-            runs[variant].append(load_optional(directory, "run.json") or {"case_id": case.id, "status": "not_run"})
+            runs[variant].append(
+                load_optional(directory, "run.json") or {"case_id": case.id, "status": "not_run"}
+            )
 
     with (output / "fields.csv").open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
@@ -224,83 +252,88 @@ def write_analysis(output: Path, schema: TargetSchema, cases: list[Case]) -> Non
     def shared(metric: str) -> list[dict]:
         return [pair for pair in paired.values() if all(row[metric] is not None for row in pair.values())]
 
+    def sums(pairs: list[dict], variant: str, metric: str) -> int:
+        return sum(pair[variant][metric] for pair in pairs)
+
+    def table_row(label: str, values) -> str:
+        return "| " + " | ".join((label, *values)) + " |"
+
+    def fractions(pairs: list[dict], metric: str) -> list[str]:
+        values = []
+        for variant in variant_roots:
+            denominator = sums(pairs, variant, "gold_evidence") if metric.startswith("evidence_") else len(pairs)
+            values.append(f"{sums(pairs, variant, metric)}/{denominator}" if denominator else "—")
+        return values
+
     m2_pairs = shared("evidence_in_m2")
     m3_pairs = shared("m3_correct")
     final_pairs = shared("final_correct")
-    m1_pairs = shared("evidence_in_m1")
-
-    def sums(pairs: list[dict], variant: str, field: str) -> int:
-        return sum(pair[variant][field] for pair in pairs)
-
     report = [
-        "# So sánh hai pipeline trên pilot S5",
+        "# So sánh các pipeline trên pilot S5",
         "",
-        f"{len(cases)} tài liệu, 5 field mỗi tài liệu. Mỗi cặp dùng chung M1. "
-        f"M3 và M4 dùng cùng cấu hình giữa hai phương án, lần lượt {FLASH_LITE_MODEL} và {DEFAULT_GEMINI_MODEL}.",
+        f"{len(cases)} tài liệu, 5 field mỗi tài liệu. M3 dùng {FLASH_LITE_MODEL}; "
+        f"M4 dùng {DEFAULT_GEMINI_MODEL} khi cần sửa.",
         "",
-        "| Chỉ số | Baseline | Hybrid |",
-        "| --- | ---: | ---: |",
-        f"| Lượt hoàn thành | {sum(r['status'] == 'ok' for r in runs['baseline'])}/{len(cases)} "
-        f"| {sum(r['status'] == 'ok' for r in runs['hybrid'])}/{len(cases)} |",
+        table_row("Chỉ số", variant_roots),
+        table_row("---", ["---:"] * len(variant_roots)),
+        table_row("Lượt hoàn thành", [
+            f"{sum(r['status'] == 'ok' for r in runs[variant])}/{len(cases)}" for variant in variant_roots
+        ]),
     ]
     for label, pairs, metric in (
-        ("Đoạn bằng chứng tìm thấy trong M1", m1_pairs, "evidence_in_m1"),
-        ("Đoạn bằng chứng có trong ứng viên M2", m2_pairs, "evidence_in_m2"),
+        ("Đoạn bằng chứng tìm thấy trong M1", shared("evidence_in_m1"), "evidence_in_m1"),
+        ("Đoạn bằng chứng xuất hiện trong một unit M2 được chọn", m2_pairs, "evidence_in_m2"),
         ("Field khớp nhãn ở M3", m3_pairs, "m3_correct"),
         ("Field khớp nhãn ở final", final_pairs, "final_correct"),
     ):
-        cells = []
-        for variant in VARIANTS:
-            denominator = sums(pairs, variant, "gold_evidence") if metric.startswith("evidence_") else len(pairs)
-            cells.append(f"{sums(pairs, variant, metric)}/{denominator}" if denominator else "—")
-        report.append(f"| {label} | {cells[0]} | {cells[1]} |")
+        report.append(table_row(label, fractions(pairs, metric)))
     if m2_pairs:
-        totals = [sums(m2_pairs, variant, "candidate_chars") for variant in VARIANTS]
-        report.append(f"| Ký tự ứng viên M2 trung bình/field | {totals[0] / len(m2_pairs):.1f} | {totals[1] / len(m2_pairs):.1f} |")
+        report.append(table_row("Ký tự ứng viên M2 trung bình/field", [
+            f"{sums(m2_pairs, variant, 'candidate_chars') / len(m2_pairs):.1f}"
+            for variant in variant_roots
+        ]))
 
     report.extend([
         "",
-        "Các chỉ số theo giai đoạn chỉ dùng cặp có kết quả ở cả hai phương án. So khớp giá trị giữ phân biệt key thiếu và null; "
-        "với chuỗi, bỏ khác biệt hoa thường và khoảng trắng, giữ nguyên định dạng ngày. Chỉ số bằng chứng so khớp đoạn gán nhãn với "
-        "văn bản các dòng nguồn, nên lỗi OCR hoặc khác biệt dấu câu có thể làm giảm điểm. Số ký tự ứng viên được tính theo field và có thể đếm lặp giữa các field.",
-        "",
-        "| Field | Bằng chứng M2 baseline | Bằng chứng M2 hybrid | Final baseline | Final hybrid |",
-        "| --- | ---: | ---: | ---: | ---: |",
+        "Các chỉ số chỉ dùng các case có đủ kết quả tương ứng ở mọi phương án. So khớp giá trị giữ "
+        "phân biệt key thiếu và null; với chuỗi, bỏ khác biệt hoa thường và khoảng trắng, giữ nguyên "
+        "định dạng ngày. Bằng chứng M2 được so khớp với text thật của từng unit đã chọn. Điều này "
+        "tránh tính nhầm một đoạn văn bản chỉ vì một unit khác dùng chung ID dòng nguồn. Chỉ số này "
+        "khắt khe hơn cách nối dòng nguồn trong báo cáo pilot đầu tiên. Số ký tự tính theo field.",
     ])
-    for spec in schema.fields:
-        evidence_pairs = [pair for pair in m2_pairs if pair["baseline"]["field"] == spec.id]
-        field_pairs = [pair for pair in final_pairs if pair["baseline"]["field"] == spec.id]
-        n_evidence = sums(evidence_pairs, "baseline", "gold_evidence")
-        evidence = [f"{sums(evidence_pairs, variant, 'evidence_in_m2')}/{n_evidence}" if n_evidence else "—" for variant in VARIANTS]
-        finals = [f"{sums(field_pairs, variant, 'final_correct')}/{len(field_pairs)}" if field_pairs else "—" for variant in VARIANTS]
-        report.append(f"| {spec.id} | {evidence[0]} | {evidence[1]} | {finals[0]} | {finals[1]} |")
-
-    report.extend([
-        "",
-        "| Loại PDF | Bằng chứng M2 baseline | Bằng chứng M2 hybrid | Final baseline | Final hybrid |",
-        "| --- | ---: | ---: | ---: | ---: |",
-    ])
-    for pdf_type in ("digital", "scanned"):
-        evidence_pairs = [pair for pair in m2_pairs if pair["baseline"]["pdf_type"] == pdf_type]
-        value_pairs = [pair for pair in final_pairs if pair["baseline"]["pdf_type"] == pdf_type]
-        n_evidence = sums(evidence_pairs, "baseline", "gold_evidence")
-        evidence = [f"{sums(evidence_pairs, v, 'evidence_in_m2')}/{n_evidence}" if n_evidence else "—" for v in VARIANTS]
-        values = [f"{sums(value_pairs, v, 'final_correct')}/{len(value_pairs)}" if value_pairs else "—" for v in VARIANTS]
-        report.append(f"| {pdf_type} | {evidence[0]} | {evidence[1]} | {values[0]} | {values[1]} |")
+    for heading, dimension, groups in (
+        ("Field", "field", [field.id for field in schema.fields]),
+        ("Loại PDF", "pdf_type", ["digital", "scanned"]),
+    ):
+        report.extend([
+            "",
+            table_row(heading, [f"M2 {variant}" for variant in variant_roots]
+                      + [f"Final {variant}" for variant in variant_roots]),
+            table_row("---", ["---:"] * (len(variant_roots) * 2)),
+        ])
+        for group in groups:
+            evidence = [pair for pair in m2_pairs if next(iter(pair.values()))[dimension] == group]
+            values = [pair for pair in final_pairs if next(iter(pair.values()))[dimension] == group]
+            report.append(table_row(group, fractions(evidence, "evidence_in_m2") + fractions(values, "final_correct")))
 
     if final_pairs:
         report.extend(["", "Thay đổi từ M3 đến final trên các cặp có kết quả đầy đủ"])
-        for variant in VARIANTS:
+        for variant in variant_roots:
             stage_pairs = [pair[variant] for pair in final_pairs if pair[variant]["m3_correct"] is not None]
             improved = sum(not row["m3_correct"] and row["final_correct"] for row in stage_pairs)
             regressed = sum(row["m3_correct"] and not row["final_correct"] for row in stage_pairs)
             report.append(f"- {variant}: {improved} field từ sai thành đúng, {regressed} field từ đúng thành sai.")
 
-    if failures := [(variant, run) for variant, results in runs.items() for run in results if run["status"] != "ok"]:
+    if failures := [
+        (variant, run) for variant, results in runs.items() for run in results if run["status"] != "ok"
+    ]:
         report.extend(["", "Các lượt chưa hoàn thành"])
         for variant, run in failures:
             failure = run.get("error") or {}
-            report.append(f"- {run['case_id']} / {variant}: {run.get('failed_stage') or run['status']} ({failure.get('type', '—')}).")
+            report.append(
+                f"- {run['case_id']} / {variant}: {run.get('failed_stage') or run['status']} "
+                f"({failure.get('type', '—')})."
+            )
 
     (output / "summary.md").write_text("\n".join(report) + "\n", encoding="utf-8")
     print(f"Analysis: {output / 'summary.md'}", flush=True)
@@ -312,10 +345,23 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, required=True, help="New directory for the run, or an existing run for analysis.")
     parser.add_argument("--env-file", type=Path, help="Load Gemini settings from this .env file.")
     parser.add_argument("--analyze-only", action="store_true", help="Summarize the JSON files already present.")
+    parser.add_argument("--variant", action="append", choices=tuple(VARIANTS),
+                        help="Repeat to select variants (default: baseline and hybrid).")
+    parser.add_argument("--reuse-m1-from", type=Path,
+                        help="Reuse M1 and compare with other variants from an earlier pilot directory.")
+    parser.add_argument("--compare-with", action="append", type=Path, default=[],
+                        help="Include saved results from another pilot directory; repeat as needed.")
     args = parser.parse_args()
 
     schema, cases = load_cases(args.dataset.resolve())
     output = args.output_dir.resolve()
+    variants = tuple(dict.fromkeys(args.variant or ("baseline", "hybrid")))
+    earlier = args.reuse_m1_from.resolve() if args.reuse_m1_from else None
+    if earlier is not None and (not earlier.is_dir() or earlier == output):
+        parser.error("--reuse-m1-from requires a different existing pilot directory")
+    references = ([earlier] if earlier else []) + [root.resolve() for root in args.compare_with]
+    if any(not root.is_dir() or root == output for root in references):
+        parser.error("Comparison directories must exist and be different from --output-dir")
     if args.analyze_only:
         if not output.is_dir():
             parser.error("--analyze-only requires an existing output directory")
@@ -325,8 +371,18 @@ def main() -> None:
                 parser.error("--env-file must be an existing file")
             load_dotenv(args.env_file)
         output.mkdir(parents=True, exist_ok=False)
-        run_cases(output, schema, cases)
-    write_analysis(output, schema, cases)
+        run_cases(output, schema, cases, variants, earlier)
+
+    variant_roots = {}
+    for variant in VARIANTS:
+        if variant in variants:
+            variant_roots[variant] = output
+        else:
+            for root in references:
+                if any((root / case.id / variant / "run.json").is_file() for case in cases):
+                    variant_roots[variant] = root
+                    break
+    write_analysis(output, schema, cases, variant_roots)
 
 
 if __name__ == "__main__":
