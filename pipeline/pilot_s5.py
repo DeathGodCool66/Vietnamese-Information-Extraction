@@ -13,7 +13,7 @@ from time import perf_counter
 
 from dotenv import load_dotenv
 
-from pipeline import baseline, hybrid, sentence, sentence_window
+from pipeline import baseline, hybrid, sentence, sentence_minilm, sentence_window
 from src.contract.models import DocumentInput, DocumentRepresentation, TargetSchema
 from src.main import run_pipeline
 from src.modules.m1_document_processing.processor import process_document
@@ -25,6 +25,7 @@ VARIANTS = {
     "hybrid": hybrid.retrieve,
     "sentence": sentence.retrieve,
     "sentence_window": sentence_window.retrieve,
+    "sentence_minilm": sentence_minilm.retrieve,
 }
 ARTIFACTS = ("m1.json", "m2.json", "m3.json", "m4.json", "final.json")
 
