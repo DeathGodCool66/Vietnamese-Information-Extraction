@@ -289,6 +289,7 @@ def aggregate_lines_to_units(document: DocumentRepresentation) -> list[Retrieval
         if not page_lines:
             continue
 
+        # Groups are created in reading order at their first source line.
         grouped_lines = _merge_lines_on_page(page_lines, page_num)
         for b_idx, group in enumerate(grouped_lines, start=1):
             unit_text = "\n".join(ln.text.strip() for ln in group if ln.text.strip())
@@ -301,6 +302,7 @@ def aggregate_lines_to_units(document: DocumentRepresentation) -> list[Retrieval
                     id=f"p{page_num}_b{b_idx}",
                     text=unit_text,
                     line_ids=ref_line_ids,
+                    reading_order=len(units) + 1,
                 )
             )
 

@@ -21,32 +21,36 @@ def build_extraction_prompt(schema: TargetSchema, retrieval: RetrievalResult) ->
     """Build one prompt combining deduplicated M2 units, field specs, and flat JSON template."""
     evidence_map = {item.field_id: item.evidence for item in retrieval.results}
 
-    # Bảo toàn đúng thứ tự đọc tự nhiên từ dict retrieval_units của M2
-    unit_order = {uid: idx for idx, uid in enumerate(retrieval.retrieval_units)}
+    units = retrieval.retrieval_units
 
-    unique_unit_ids: set[str] = set()
-    for field in schema.fields:
-        for ev in evidence_map.get(field.id, []):
-            if ev.unit_id in retrieval.retrieval_units:
-                unique_unit_ids.add(ev.unit_id)
+    def reading_order_key(unit_id: str) -> tuple[bool, int]:
+        order = units[unit_id].reading_order
+        return order is None, order if order is not None else 0
 
-    sorted_unit_ids = sorted(unique_unit_ids, key=lambda uid: unit_order.get(uid, 10**6))
+    candidate_ids = {
+        field.id: sorted(
+            (ev.unit_id for ev in evidence_map.get(field.id, []) if ev.unit_id in units),
+            key=reading_order_key,
+        )
+        for field in schema.fields
+    }
+    unique_unit_ids = {uid for ids in candidate_ids.values() for uid in ids}
+    sorted_unit_ids = sorted(
+        (uid for uid in units if uid in unique_unit_ids),
+        key=reading_order_key,
+    )
 
     context_lines = ["[CONTEXT_BLOCKS]"]
     if sorted_unit_ids:
         for uid in sorted_unit_ids:
-            text = retrieval.retrieval_units[uid].text.strip()
+            text = units[uid].text.strip()
             context_lines.append(f"[{uid}]\n{text}\n")
     else:
         context_lines.append("(Không có khối văn bản ứng viên nào từ M2.)\n")
 
     field_lines = ["[TARGET_FIELDS]"]
     for field in schema.fields:
-        cand_ids = [
-            ev.unit_id
-            for ev in evidence_map.get(field.id, [])
-            if ev.unit_id in retrieval.retrieval_units
-        ]
+        cand_ids = candidate_ids[field.id]
         cand_note = ", ".join(cand_ids) if cand_ids else "không có"
         field_lines.append(
             f"- {field.id} (type: {field.type}) | {field.name}: {field.description} "

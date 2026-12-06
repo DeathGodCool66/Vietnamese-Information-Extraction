@@ -60,6 +60,7 @@ class RetrievalUnit(ContractModel):
     id: NonEmpty
     text: NonEmpty
     line_ids: list[NonEmpty] = Field(min_length=1)
+    reading_order: PositiveInt | None = None  # Document-wide order of the unit's start.
 
 
 class CandidateEvidence(ContractModel):

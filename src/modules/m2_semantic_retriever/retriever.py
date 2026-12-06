@@ -119,8 +119,10 @@ def build_line_units(document: DocumentRepresentation) -> list[RetrievalUnit]:
     """Build one unit per source line, in page and reading order."""
     ordered_lines = sorted(document.lines.values(), key=lambda line: (line.page, line.reading_order))
     return [
-        RetrievalUnit(id=f"ru_{line.id}", text=line.text, line_ids=[line.id])
-        for line in ordered_lines
+        RetrievalUnit(
+            id=f"ru_{line.id}", text=line.text, line_ids=[line.id], reading_order=order
+        )
+        for order, line in enumerate(ordered_lines, start=1)
     ]
 
 

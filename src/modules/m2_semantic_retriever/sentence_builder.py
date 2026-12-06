@@ -44,10 +44,12 @@ def build_sentence_units(document: DocumentRepresentation) -> list[RetrievalUnit
 
     def flush() -> None:
         if fragments:
+            order = len(units) + 1
             units.append(RetrievalUnit(
-                id=f"sentence_{len(units) + 1}",
+                id=f"sentence_{order}",
                 text=" ".join(fragments),
                 line_ids=list(line_ids),
+                reading_order=order,
             ))
             fragments.clear()
             line_ids.clear()
