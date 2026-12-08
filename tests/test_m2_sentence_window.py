@@ -2,7 +2,7 @@
 
 import unittest
 from functools import partial
-from unittest.mock import patch
+from unittest.mock import Mock
 
 from src.contract.models import DocumentRepresentation, FieldSpec, RetrievalUnit, TargetSchema
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields, select_top_k
@@ -34,20 +34,22 @@ class SentenceWindowTests(unittest.TestCase):
             "a:window:1": 0.89, "a:window:2": 0.92,
             "b:window:1": 0.85, "c:window:1": 0.66,
         }
-        with patch(
-            "src.modules.m2_semantic_retriever.window_scorer.make_cosine_scorer",
-            return_value=lambda field, window: scores[window.id],
-        ) as prepare_cosine:
-            result = retrieve_fields(
-                document,
-                schema,
-                top_k=2,
-                build_units=lambda document: parents,
-                make_scorer=partial(make_sentence_window_scorer, window_size=3, stride=2),
-                top_k_fn=select_top_k,
-            )
+        prepare_window_scorer = Mock(return_value=lambda field, window: scores[window.id])
+        result = retrieve_fields(
+            document,
+            schema,
+            top_k=2,
+            build_units=lambda document: parents,
+            make_scorer=partial(
+                make_sentence_window_scorer,
+                window_size=3,
+                stride=2,
+                make_window_scorer=prepare_window_scorer,
+            ),
+            top_k_fn=select_top_k,
+        )
 
-        prepare_cosine.assert_called_once()
+        prepare_window_scorer.assert_called_once()
         self.assertEqual(list(result.retrieval_units.values()), parents)
         self.assertEqual(
             [(item.unit_id, item.rank, item.score) for item in result.results[0].evidence],

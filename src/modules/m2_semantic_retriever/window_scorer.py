@@ -3,7 +3,11 @@
 from collections.abc import Sequence
 
 from src.contract.models import DocumentRepresentation, FieldSpec, RetrievalUnit
-from src.modules.m2_semantic_retriever.retriever import ScoreFunction, make_cosine_scorer
+from src.modules.m2_semantic_retriever.retriever import (
+    ScoreFunction,
+    ScorerFactory,
+    make_cosine_scorer,
+)
 
 WINDOW_SIZE = 12
 WINDOW_STRIDE = 6
@@ -28,8 +32,9 @@ def make_sentence_window_scorer(
     *,
     window_size: int = WINDOW_SIZE,
     stride: int = WINDOW_STRIDE,
+    make_window_scorer: ScorerFactory = make_cosine_scorer,
 ) -> ScoreFunction:
-    """Prepare one batched cosine scorer for the internal windows of all sentences."""
+    """Batch-score the internal windows and rank each sentence by its best window."""
     if not 1 <= stride <= window_size:
         raise ValueError("Expected 1 <= stride <= window_size.")
 
@@ -47,7 +52,7 @@ def make_sentence_window_scorer(
         windows_by_sentence[sentence.id] = windows
         all_windows.extend(windows)
 
-    score_window = make_cosine_scorer(document, fields, all_windows)
+    score_window = make_window_scorer(document, fields, all_windows)
 
     def score_sentence(field: FieldSpec, sentence: RetrievalUnit) -> float:
         return max(score_window(field, window) for window in windows_by_sentence[sentence.id])

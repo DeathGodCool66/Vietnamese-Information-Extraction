@@ -68,6 +68,19 @@ class RetrieverStrategyTests(unittest.TestCase):
         )
         self.assertEqual(model.encode.call_count, 2)
 
+    def test_percentile_selection_keeps_ties_at_the_cutoff(self):
+        document = make_document("one", "two", "three", "four", "five")
+        units = retriever.build_line_units(document)
+        field = FieldSpec(id="field", name="Field", description="Example", type="string")
+        score = Mock(side_effect=[-3.0, 1.0, 0.0, 1.0, 2.0])
+
+        selected = retriever.select_percentile_k(
+            field, units, score_fn=score, top_k=1, percentile=50,
+        )
+
+        self.assertEqual(selected, [(4, 2.0), (1, 1.0), (3, 1.0)])
+        self.assertEqual(score.call_count, len(units))
+
     def test_custom_scorer_still_uses_default_hybrid_selection(self):
         document = make_document(
             "\u0110i\u1ec1u 1. First",

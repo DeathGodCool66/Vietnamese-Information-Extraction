@@ -6,6 +6,7 @@ from functools import cache
 import re
 from typing import Protocol
 
+import numpy as np
 from pyvi import ViTokenizer
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer, util
@@ -442,6 +443,29 @@ def select_top_k(
     return scored[:top_k]
 
 
+def select_percentile_k(
+    field: FieldSpec,
+    units: Sequence[RetrievalUnit],
+    *,
+    score_fn: ScoreFunction,
+    top_k: int,
+    percentile: float,
+    min_score: float | None = None,
+    document: DocumentRepresentation | None = None,
+) -> list[tuple[int, float]]:
+    """Keep the units scoring at or above the field's percentile, including ties."""
+    if not 0 <= percentile <= 100:
+        raise ValueError("percentile must be between 0 and 100")
+    if not units:
+        return []
+
+    ranked = select_top_k(field, units, score_fn=score_fn, top_k=len(units))
+    threshold = float(np.percentile([score for _, score in ranked], percentile))
+    if min_score is not None:
+        threshold = max(threshold, min_score)
+    return [(index, score) for index, score in ranked if score >= threshold]
+
+
 def select_hybrid_top_k(
     field: FieldSpec,
     units: Sequence[RetrievalUnit],
@@ -510,4 +534,39 @@ def retrieve_fields(
         schema_id=schema.schema_id,
         retrieval_units=unit_map,
         results=results,
+    )
+
+
+def retrieve_full_text(
+    document: DocumentRepresentation,
+    schema: TargetSchema,
+    *,
+    top_k: int = 5,
+) -> RetrievalResult:
+    """Provide the entire document to each field as one unscored candidate."""
+    if top_k < 1:
+        raise ValueError("top_k must be a positive integer")
+
+    unit_id = "full_document"
+    units: dict[str, RetrievalUnit] = {}
+    if document.lines:
+        lines = sorted(document.lines.values(), key=lambda line: (line.page, line.reading_order))
+        units[unit_id] = RetrievalUnit(
+            id=unit_id,
+            text="\n".join(line.text for line in lines),
+            line_ids=[line.id for line in lines],
+            reading_order=1,
+        )
+
+    return RetrievalResult(
+        document_id=document.document_id,
+        schema_id=schema.schema_id,
+        retrieval_units=units,
+        results=[
+            FieldRetrieval(
+                field_id=field.id,
+                evidence=[CandidateEvidence(unit_id=unit_id, rank=1, score=None)] if units else [],
+            )
+            for field in schema.fields
+        ],
     )
