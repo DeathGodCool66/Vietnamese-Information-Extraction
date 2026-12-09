@@ -2,7 +2,7 @@
 
 import os
 import time
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 
 from dotenv import load_dotenv
 from google import genai
@@ -32,6 +32,7 @@ def _generate_with_models(
     retry_wait_seconds: int,
     timeout_seconds: int,
     retry_request_errors: bool,
+    on_prompt_tokens: Callable[[int | None], None] | None = None,
 ) -> str:
     key = api_key or os.getenv("GEMINI_API_KEY")
     if not key:
@@ -80,6 +81,9 @@ def _generate_with_models(
                 else:
                     elapsed = time.perf_counter() - started_at
                     print(f"[M3] Success with {model} in {elapsed:.2f}s", flush=True)
+                    if on_prompt_tokens is not None:
+                        usage = getattr(response, "usage_metadata", None)
+                        on_prompt_tokens(getattr(usage, "prompt_token_count", None))
                     return text
 
                 if attempt < max_retries:
@@ -124,6 +128,7 @@ def call_llm_flash_lite(
     max_retries: int = 2,
     retry_wait_seconds: int = 10,
     timeout_seconds: int = 45,
+    on_prompt_tokens: Callable[[int | None], None] | None = None,
 ) -> str:
     """Retry Gemini 3.5 Flash-Lite only. The attempt limit includes the first call."""
     return _generate_with_models(
@@ -134,4 +139,5 @@ def call_llm_flash_lite(
         retry_wait_seconds=retry_wait_seconds,
         timeout_seconds=timeout_seconds,
         retry_request_errors=True,
+        on_prompt_tokens=on_prompt_tokens,
     )

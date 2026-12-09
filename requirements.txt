@@ -13,3 +13,4 @@ rapidfuzz>=3.9.0
 openai>=1.30.0
 google-genai>=3.6.1,<4
 python-dotenv>=1.0.0
+filelock>=3.0

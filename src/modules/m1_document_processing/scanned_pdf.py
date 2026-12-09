@@ -1,5 +1,6 @@
 """Extract source lines from scanned PDF pages."""
 
+import os
 from pathlib import Path
 
 import pymupdf
@@ -205,7 +206,13 @@ def extract_with_vietocr_in_paddleocr(source: DocumentInput) -> DocumentRepresen
     from vietocr.tool.config import Cfg
     from vietocr.tool.predictor import Predictor
 
-    config = Cfg.load_config_from_name("vgg_seq2seq")
+    if assets := os.getenv("VIETOCR_ASSETS"):
+        directory = Path(assets)
+        config = Cfg.load_config_from_file(directory / "base.yml")
+        config.update(Cfg.load_config_from_file(directory / "vgg-seq2seq.yml"))
+        config["weights"] = str(directory / "vgg-seq2seq.pth")
+    else:
+        config = Cfg.load_config_from_name("vgg_seq2seq")
     config["device"] = "cuda:0" if torch.cuda.is_available() else "cpu"
     config["cnn"]["pretrained"] = False
     config["predictor"]["beamsearch"] = False

@@ -90,6 +90,7 @@ def run_pipeline(
     correct_fn: CorrectionFunction | None = gemini_correct_fn,
     retrieve_fn: RetrieveFunction = retrieve_fields,
     process_fn: Callable[[DocumentInput], DocumentRepresentation] = process_document,
+    extract_fn: Callable[[TargetSchema, RetrievalResult], ExtractionResult] = extract_fields,
     checkpoint_stages: bool = False,
 ) -> PipelineResult:
     """Run M1–M4 and optionally write their results and the final output."""
@@ -116,7 +117,7 @@ def run_pipeline(
     retrieval = retrieve_fn(document, schema, top_k=top_k)
     if modules_output_dir is not None:
         record_stage("m2.json", _retrieval_output(schema, retrieval))
-    extraction = extract_fields(schema, retrieval)
+    extraction = extract_fn(schema, retrieval)
     if modules_output_dir is not None:
         record_stage("m3.json", extraction.model_dump(mode="json"))
     result = validate_and_correct_fields(retrieval, schema, extraction, correct_fn=correct_fn)
