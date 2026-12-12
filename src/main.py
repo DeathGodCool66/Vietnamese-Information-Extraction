@@ -4,8 +4,13 @@ import argparse
 import json
 from collections.abc import Callable
 from contextlib import ExitStack
+from dataclasses import dataclass
+from functools import partial
 from pathlib import Path
+from time import perf_counter
 from typing import Protocol
+
+import torch
 
 from src.contract.models import (
     DocumentInput,
@@ -18,9 +23,9 @@ from src.contract.models import (
 from src.modules.m1_document_processing.processor import process_document
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields
 from src.modules.m3_llm_extractor.extractor import extract_fields
+from src.modules.m3_llm_extractor.llm_client import prompt_token_observer
 from src.modules.m4_grounding_verifier.gemini import (
     DEFAULT_GEMINI_MODEL,
-    MissingGeminiAPIKey,
     create_gemini_client,
     make_gemini_corrector,
 )
@@ -31,6 +36,17 @@ from src.modules.m4_grounding_verifier.validator import (
 )
 
 DEFAULT_TOP_K = 5
+
+
+@dataclass
+class PipelineMetrics:
+    before_extraction: Callable[[], None] | None = None
+    m1_seconds: float | None = None
+    m2_seconds: float | None = None
+    m3_prompt_tokens: int | None = None
+
+    def record_prompt_tokens(self, count: int) -> None:
+        self.m3_prompt_tokens = (self.m3_prompt_tokens or 0) + count
 
 
 class RetrieveFunction(Protocol):
@@ -92,6 +108,7 @@ def run_pipeline(
     process_fn: Callable[[DocumentInput], DocumentRepresentation] = process_document,
     extract_fn: Callable[[TargetSchema, RetrievalResult], ExtractionResult] = extract_fields,
     checkpoint_stages: bool = False,
+    metrics: PipelineMetrics | None = None,
 ) -> PipelineResult:
     """Run M1–M4 and optionally write their results and the final output."""
     if type(top_k) is not int or top_k < 1:
@@ -111,13 +128,35 @@ def run_pipeline(
         else:
             outputs.append(output)
 
+    started = perf_counter()
     document = process_fn(source)
+    if metrics is not None:
+        metrics.m1_seconds = round(perf_counter() - started, 6)
     if modules_output_dir is not None:
         record_stage("m1.json", document.model_dump(mode="json"))
+
+    measure_cuda = metrics is not None and torch.cuda.is_available()
+    if measure_cuda:
+        torch.cuda.synchronize()
+    started = perf_counter()
     retrieval = retrieve_fn(document, schema, top_k=top_k)
+    if measure_cuda:
+        torch.cuda.synchronize()
+    if metrics is not None:
+        metrics.m2_seconds = round(perf_counter() - started, 6)
     if modules_output_dir is not None:
         record_stage("m2.json", _retrieval_output(schema, retrieval))
-    extraction = extract_fn(schema, retrieval)
+
+    if metrics is None:
+        extraction = extract_fn(schema, retrieval)
+    else:
+        if metrics.before_extraction is not None:
+            metrics.before_extraction()
+        observer = prompt_token_observer.set(metrics.record_prompt_tokens)
+        try:
+            extraction = extract_fn(schema, retrieval)
+        finally:
+            prompt_token_observer.reset(observer)
     if modules_output_dir is not None:
         record_stage("m3.json", extraction.model_dump(mode="json"))
     result = validate_and_correct_fields(retrieval, schema, extraction, correct_fn=correct_fn)
@@ -134,6 +173,7 @@ def run_pipeline(
 
 def main(
     *,
+    run_fn: Callable[..., PipelineResult] | None = None,
     retrieve_fn: RetrieveFunction = retrieve_fields,
     description: str = "Run the KIE pipeline and write JSON output.",
 ) -> None:
@@ -161,23 +201,16 @@ def main(
             raise FileNotFoundError(f"Input document not found: {args.doc}")
         source = DocumentInput(document_id=args.doc.stem, source_path=str(args.doc))
         schema = TargetSchema.model_validate_json(args.schema.read_text(encoding="utf-8-sig"))
+        run = run_fn if run_fn is not None else partial(run_pipeline, retrieve_fn=retrieve_fn)
         with ExitStack() as stack:
-            correct_fn: CorrectionFunction | None = None
-            try:
+            if args.m4_gemini is not None:
                 client = stack.enter_context(create_gemini_client())
-            except MissingGeminiAPIKey:
-                if args.m4_gemini is not None:
-                    raise
-            else:
-                model = DEFAULT_GEMINI_MODEL if args.m4_gemini is None else args.m4_gemini
-                correct_fn = make_gemini_corrector(client, model=model)
-            run_pipeline(
+                run = partial(run, correct_fn=make_gemini_corrector(client, model=args.m4_gemini))
+            run(
                 source,
                 schema,
                 modules_output_dir=args.modules_output_dir,
                 final_output=args.output,
-                correct_fn=correct_fn,
-                retrieve_fn=retrieve_fn,
             )
     except (OSError, ValueError, NotImplementedError) as exc:
         parser.exit(2, f"{exc}\n")

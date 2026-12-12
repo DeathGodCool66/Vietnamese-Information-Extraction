@@ -2,7 +2,7 @@
 
 from functools import partial
 
-from src.main import main as run_cli
+from src.main import main as run_cli, run_pipeline
 from src.modules.m2_semantic_retriever.qwen_reranker_scorer import make_qwen_reranker_scorer
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields, select_top_k
 from src.modules.m2_semantic_retriever.sentence_builder import build_sentence_units
@@ -16,9 +16,12 @@ retrieve = partial(
 )
 
 
+run = partial(run_pipeline, retrieve_fn=retrieve)
+
+
 def main() -> None:
     run_cli(
-        retrieve_fn=retrieve,
+        run_fn=run,
         description="Run the KIE pipeline with sentence units and Qwen3 Reranker ranking.",
     )
 

@@ -28,3 +28,6 @@ venv/
 __pycache__/
 *.pyc
 .env
+
+# Pilot output
+/out/pilot_s5/

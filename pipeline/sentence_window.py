@@ -2,7 +2,7 @@
 
 from functools import partial
 
-from src.main import main as run_cli
+from src.main import main as run_cli, run_pipeline
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields, select_top_k
 from src.modules.m2_semantic_retriever.sentence_builder import build_sentence_units
 from src.modules.m2_semantic_retriever.window_scorer import make_sentence_window_scorer
@@ -16,9 +16,12 @@ retrieve = partial(
 )
 
 
+run = partial(run_pipeline, retrieve_fn=retrieve)
+
+
 def main() -> None:
     run_cli(
-        retrieve_fn=retrieve,
+        run_fn=run,
         description="Run the KIE pipeline with sentence windows for M2 scoring.",
     )
 

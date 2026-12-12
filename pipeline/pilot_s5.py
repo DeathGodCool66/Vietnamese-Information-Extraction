@@ -1,4 +1,4 @@
-"""Run and compare selected M2 strategies on the predefined S5 pilot split."""
+"""Run and compare independent pipelines on the predefined S5 pilot split."""
 
 import argparse
 import csv
@@ -10,7 +10,6 @@ import unicodedata
 from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass
-from functools import partial
 from pathlib import Path
 from statistics import mean, median
 from time import perf_counter, sleep
@@ -22,6 +21,7 @@ from sentence_transformers.util import get_device_name
 
 from pipeline import (
     baseline,
+    block_qwen_reranker,
     full_text,
     hybrid,
     sentence,
@@ -31,24 +31,21 @@ from pipeline import (
     sentence_window_minilm,
     sentence_window_minilm_percentile,
 )
-from src.contract.models import DocumentInput, DocumentRepresentation, RetrievalResult, TargetSchema
-from src.main import RetrieveFunction, run_pipeline
+from src.contract.models import DocumentInput, TargetSchema
+from src.main import PipelineMetrics
 from src.modules.m1_document_processing.scanned_pdf import select_paddleocr_device
-from src.modules.m1_document_processing.processor import process_document
-from src.modules.m3_llm_extractor.extractor import extract_fields
-from src.modules.m3_llm_extractor.llm_client import FLASH_LITE_MODEL, call_llm_flash_lite
-from src.modules.m4_grounding_verifier.gemini import DEFAULT_GEMINI_MODEL
 
-VARIANTS = {
-    "baseline": baseline.retrieve,
-    "hybrid": hybrid.retrieve,
-    "sentence": sentence.retrieve,
-    "sentence_window": sentence_window.retrieve,
-    "sentence_minilm": sentence_minilm.retrieve,
-    "full_text": full_text.retrieve,
-    "sentence_qwen_reranker": sentence_qwen_reranker.retrieve,
-    "sentence_window_minilm": sentence_window_minilm.retrieve,
-    "sentence_window_minilm_percentile": sentence_window_minilm_percentile.retrieve,
+PIPELINES = {
+    "baseline": baseline.run,
+    "hybrid": hybrid.run,
+    "sentence": sentence.run,
+    "sentence_window": sentence_window.run,
+    "sentence_minilm": sentence_minilm.run,
+    "full_text": full_text.run,
+    "sentence_qwen_reranker": sentence_qwen_reranker.run,
+    "sentence_window_minilm": sentence_window_minilm.run,
+    "sentence_window_minilm_percentile": sentence_window_minilm_percentile.run,
+    "block_qwen_reranker": block_qwen_reranker.run,
 }
 ARTIFACTS = ("m1.json", "m2.json", "m3.json", "m4.json", "final.json")
 M3_REQUEST_SPACING_SECONDS = 4.6
@@ -105,29 +102,11 @@ def completed(directory: Path) -> bool:
                 and all((directory / name).is_file() for name in ARTIFACTS))
 
 
-def load_document(
-    source: DocumentInput, output: Path, case: Case, reuse_m1_from: Path | None,
-) -> tuple[DocumentRepresentation, Path | None]:
-    cache = output / "shared_m1" / case.id / "m1.json"
-    existing = cache if cache.is_file() else None
-    if existing is None and reuse_m1_from is not None:
-        existing = next(
-            (path for variant in VARIANTS
-             if (path := reuse_m1_from / case.id / variant / "m1.json").is_file()),
-            None,
-        )
-        if existing is None:
-            raise FileNotFoundError(f"No earlier M1 output for {case.id}")
-    if existing is not None:
-        document = DocumentRepresentation.model_validate(read_json(existing))
-        if document.document_id != source.document_id:
-            raise ValueError(f"M1 output has the wrong document ID for {case.id}")
-    else:
-        document = process_document(source)
-    if existing != cache:
-        cache.parent.mkdir(parents=True, exist_ok=True)
-        write_json(cache, document.model_dump(mode="json"))
-    return document, existing
+def saved_run_directory(root: Path, variant: str, case_id: str) -> Path:
+    """Find a new run or an existing pilot saved in the earlier layout."""
+    current = root / variant / case_id
+    legacy = root / case_id / variant
+    return legacy if legacy.is_dir() and not current.exists() else current
 
 
 def archive_incomplete(output: Path, directory: Path) -> None:
@@ -143,50 +122,26 @@ def archive_incomplete(output: Path, directory: Path) -> None:
 
 def run_attempt(
     output: Path, schema: TargetSchema, case: Case, variant: str,
-    source: DocumentInput, document: DocumentRepresentation | None,
-    error: Exception | None, m1_seconds: float, cached_m1: Path | None,
     wait_for_m3: Callable[[], None],
 ) -> None:
-    directory = output / case.id / variant
+    directory = output / variant / case.id
     archive_incomplete(output, directory)
     directory.mkdir(parents=True)
+    source = DocumentInput(document_id=case.pdf.stem, source_path=str(case.pdf))
+    metrics = PipelineMetrics(before_extraction=wait_for_m3)
     started = perf_counter()
-    m2_seconds = None
-    prompt_tokens = None
-    retrieve: RetrieveFunction = VARIANTS[variant]
-
-    def measured_retrieval(document: DocumentRepresentation, schema: TargetSchema, *, top_k: int) -> RetrievalResult:
-        nonlocal m2_seconds
-        if torch.cuda.is_available():
-            torch.cuda.synchronize()
-        started = perf_counter()
-        result = retrieve(document, schema, top_k=top_k)
-        if torch.cuda.is_available():
-            torch.cuda.synchronize()
-        m2_seconds = round(perf_counter() - started, 6)
-        return result
-
-    def record_tokens(count: int | None) -> None:
-        nonlocal prompt_tokens
-        prompt_tokens = count
-
-    def measured_extraction(schema: TargetSchema, retrieval: RetrievalResult):
-        wait_for_m3()
-        return extract_fields(schema, retrieval, call_llm=partial(call_llm_flash_lite, on_prompt_tokens=record_tokens))
-
-    if document is not None:
-        try:
-            run_pipeline(
-                source, schema,
-                process_fn=lambda _source: document,
-                retrieve_fn=measured_retrieval,
-                extract_fn=measured_extraction,
-                modules_output_dir=directory,
-                final_output=directory / "final.json",
-                checkpoint_stages=True,
-            )
-        except Exception as exc:
-            error = exc
+    error = None
+    try:
+        PIPELINES[variant](
+            source,
+            schema,
+            modules_output_dir=directory,
+            final_output=directory / "final.json",
+            checkpoint_stages=True,
+            metrics=metrics,
+        )
+    except Exception as exc:
+        error = exc
 
     artifacts = [name for name in ARTIFACTS if (directory / name).is_file()]
     next_stage = next((name for name in ARTIFACTS if name not in artifacts), None)
@@ -207,20 +162,22 @@ def run_attempt(
         "artifacts": artifacts,
         "failed_stage": next_stage,
         "error": failure,
-        "shared_m1_seconds": round(m1_seconds, 3) if cached_m1 is None else None,
-        "m1_reused_from": str(cached_m1) if cached_m1 else None,
-        "m2_seconds": m2_seconds,
-        "m3_prompt_tokens": prompt_tokens,
-        "variant_seconds_excluding_m1": round(perf_counter() - started, 3),
+        "m1_seconds": metrics.m1_seconds,
+        "m2_seconds": metrics.m2_seconds,
+        "m3_prompt_tokens": metrics.m3_prompt_tokens,
+        "pipeline_seconds": round(perf_counter() - started, 3),
     })
     print(f"  {case.id} / {variant}: {status}" + (f" ({next_stage})" if next_stage else ""), flush=True)
 
 
 def run_cases(
     output: Path, schema: TargetSchema, cases: list[Case], variants: tuple[str, ...],
-    reuse_m1_from: Path | None = None, *, max_attempts: int = 1,
+    *, max_attempts: int = 1,
 ) -> int:
-    pending = {case.id: [name for name in variants if not completed(output / case.id / name)] for case in cases}
+    pending = {
+        variant: [case for case in cases if not completed(output / variant / case.id)]
+        for variant in variants
+    }
     last_m3_start = -float("inf")
 
     def wait_for_m3() -> None:
@@ -237,20 +194,13 @@ def run_cases(
             print(f"[Pilot] Waiting {delay}s before retrying.", flush=True)
             sleep(delay)
         print(f"[Pilot] Attempt {attempt}/{max_attempts}: {remaining} pending pairs", flush=True)
-        for case in cases:
-            if not pending[case.id]:
+        for variant, pending_cases in pending.items():
+            if not pending_cases:
                 continue
-            source = DocumentInput(document_id=case.pdf.stem, source_path=str(case.pdf))
-            started = perf_counter()
-            document = cached_m1 = error = None
-            try:
-                document, cached_m1 = load_document(source, output, case, reuse_m1_from)
-            except Exception as exc:
-                error = exc
-            m1_seconds = perf_counter() - started
-            for variant in pending[case.id]:
-                run_attempt(output, schema, case, variant, source, document, error, m1_seconds, cached_m1, wait_for_m3)
-            pending[case.id] = [variant for variant in pending[case.id] if not completed(output / case.id / variant)]
+            print(f"[Pilot] {variant}: {len(pending_cases)} documents to run.", flush=True)
+            for case in pending_cases:
+                run_attempt(output, schema, case, variant, wait_for_m3)
+            pending[variant] = [case for case in pending_cases if not completed(output / variant / case.id)]
     remaining = sum(map(len, pending.values()))
     print(f"[Pilot] Completed {len(cases) * len(variants) - remaining}/{len(cases) * len(variants)} pairs.", flush=True)
     return remaining
@@ -300,7 +250,7 @@ def load_optional(directory: Path, name: str):
         return None
 
 
-def measure_run(directory: Path, case: Case, schema: TargetSchema, labels: dict) -> list[dict]:
+def measure_run(directory: Path, case: Case, schema: TargetSchema, labels: dict, variant: str) -> list[dict]:
     m1 = load_optional(directory, "m1.json")
     m2 = load_optional(directory, "m2.json")
     m3 = load_optional(directory, "m3.json")
@@ -320,7 +270,7 @@ def measure_run(directory: Path, case: Case, schema: TargetSchema, labels: dict)
         chosen = [units[item["unit_id"]] for item in candidates.get(field_id, [])]
         chosen_text = [canonical(unit["text"]) for unit in chosen]
         rows.append({
-            "case": case.id, "pdf_type": case.pdf_type, "variant": directory.name, "field": field_id,
+            "case": case.id, "pdf_type": case.pdf_type, "variant": variant, "field": field_id,
             "expected": label["value"],
             "m3_value": extracted.get(field_id) if extracted is not None else None,
             "m3_present": field_id in extracted if extracted is not None else None,
@@ -345,8 +295,8 @@ def write_analysis(
     for case in cases:
         labels = read_json(case.annotation)["fields"]
         for variant, root in variant_roots.items():
-            directory = root / case.id / variant
-            rows.extend(measure_run(directory, case, schema, labels))
+            directory = saved_run_directory(root, variant, case.id)
+            rows.extend(measure_run(directory, case, schema, labels, variant))
             run = load_optional(directory, "run.json") or {}
             status = "ok" if completed(directory) else (
                 "failed" if run.get("status") == "failed" else "incomplete" if directory.exists() else "not_run"
@@ -382,8 +332,7 @@ def write_analysis(
     report = [
         "# So sánh các pipeline trên pilot S5",
         "",
-        f"{len(cases)} tài liệu, 5 field mỗi tài liệu. Module 3 dùng {FLASH_LITE_MODEL}. "
-        f"Module 4 dùng {DEFAULT_GEMINI_MODEL} khi cần sửa.",
+        f"{len(cases)} tài liệu, {len(schema.fields)} trường mỗi tài liệu.",
         "",
         table_row("Pipeline", [
             "Hoàn thành", "Bằng chứng M1", "Bằng chứng M2", "Đúng M3", "Đúng cuối",
@@ -467,9 +416,9 @@ def write_analysis(
 
 
 def ensure_run_settings(
-    output: Path, dataset: Path, cases: list[Case], variants: tuple[str, ...], earlier: Path | None,
+    output: Path, dataset: Path, cases: list[Case], variants: tuple[str, ...],
 ) -> None:
-    pending = any(not completed(output / case.id / variant) for case in cases for variant in variants)
+    pending = any(not completed(output / variant / case.id) for variant in variants for case in cases)
     setup_path = output / "setup.json"
     saved = read_json(setup_path) if setup_path.is_file() else None
 
@@ -479,13 +428,10 @@ def ensure_run_settings(
     settings = {
         "schema_sha256": digest(dataset / "schemas" / "S5.json"),
         "case_pdfs": {case.id: digest(case.pdf) for case in cases},
-        "variants": list(variants),
-        "m3_model": FLASH_LITE_MODEL,
-        "m4_model": DEFAULT_GEMINI_MODEL,
-        "m1_cache_source": str(earlier) if earlier else None,
+        "execution": "independent_pipelines",
     }
     if saved is not None and any(saved.get(key) != value for key, value in settings.items()):
-        raise ValueError("Pilot output already belongs to different inputs or variants. Choose another output directory.")
+        raise ValueError("Pilot output already belongs to different inputs or an incompatible execution layout. Choose another output directory.")
     if not pending:
         return
     if saved is None and any((output / case.id).exists() for case in cases):
@@ -497,13 +443,15 @@ def ensure_run_settings(
     local_devices = {
         "sentence_transformers": get_device_name(),
         "vietocr": "cuda" if torch.cuda.is_available() else "cpu",
-        "paddleocr": select_paddleocr_device() if earlier is None else None,
+        "paddleocr": select_paddleocr_device(),
     }
     if saved is not None and saved.get("devices") != local_devices:
         raise ValueError(f"The previous pilot used {saved.get('devices')}. The current runtime uses {local_devices}.")
     print(f"[Pilot] Devices: {local_devices}", flush=True)
-    if saved is None:
-        write_json(setup_path, {**settings, "devices": local_devices})
+    saved_variants = saved["variants"] if saved is not None else []
+    recorded_variants = list(dict.fromkeys((*saved_variants, *variants)))
+    if saved is None or recorded_variants != saved_variants:
+        write_json(setup_path, {**settings, "variants": recorded_variants, "devices": local_devices})
 
 
 def main() -> None:
@@ -513,14 +461,12 @@ def main() -> None:
     parser.add_argument("--env-file", type=Path, help="Load Gemini settings from this .env file.")
     parser.add_argument("--analyze-only", action="store_true", help="Summarize the JSON files already present.")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--variant", action="append", choices=tuple(VARIANTS),
+    selection.add_argument("--variant", action="append", choices=tuple(PIPELINES),
                            help="Repeat to select variants (default: baseline and hybrid).")
-    selection.add_argument("--all-variants", action="store_true", help="Run every supported M2 variant.")
+    selection.add_argument("--all-variants", action="store_true", help="Run every registered pipeline.")
     parser.add_argument("--resume", action="store_true", help="Keep completed pairs in an existing output directory.")
     parser.add_argument("--max-attempts", type=int, default=1, help="Attempts per pending pair, including the first.")
     parser.add_argument("--require-complete", action="store_true", help="Exit with an error if any selected pair did not finish.")
-    parser.add_argument("--reuse-m1-from", type=Path,
-                        help="Reuse M1 and compare with other variants from an earlier pilot directory.")
     parser.add_argument("--compare-with", action="append", type=Path, default=[],
                         help="Include saved results from another pilot directory; repeat as needed.")
     args = parser.parse_args()
@@ -530,11 +476,8 @@ def main() -> None:
     dataset = args.dataset.resolve()
     schema, cases = load_cases(dataset)
     output = args.output_dir.resolve()
-    variants = tuple(VARIANTS) if args.all_variants else tuple(dict.fromkeys(args.variant or ("baseline", "hybrid")))
-    earlier = args.reuse_m1_from.resolve() if args.reuse_m1_from else None
-    if earlier is not None and (not earlier.is_dir() or earlier == output):
-        parser.error("--reuse-m1-from requires a different existing pilot directory")
-    references = ([earlier] if earlier else []) + [root.resolve() for root in args.compare_with]
+    variants = tuple(PIPELINES) if args.all_variants else tuple(dict.fromkeys(args.variant or ("baseline", "hybrid")))
+    references = [root.resolve() for root in args.compare_with]
     if any(not root.is_dir() or root == output for root in references):
         parser.error("Comparison directories must exist and be different from --output-dir")
     if args.analyze_only:
@@ -548,19 +491,19 @@ def main() -> None:
         output.mkdir(parents=True, exist_ok=args.resume)
 
     variant_roots = {}
-    for variant in VARIANTS:
+    for variant in PIPELINES:
         if variant in variants:
             variant_roots[variant] = output
         else:
             for root in references:
-                if any((root / case.id / variant / "run.json").is_file() for case in cases):
+                if any((saved_run_directory(root, variant, case.id) / "run.json").is_file() for case in cases):
                     variant_roots[variant] = root
                     break
     try:
         with FileLock(output / ".pilot.lock", timeout=0):
             if not args.analyze_only:
-                ensure_run_settings(output, dataset, cases, variants, earlier)
-                remaining = run_cases(output, schema, cases, variants, earlier, max_attempts=args.max_attempts)
+                ensure_run_settings(output, dataset, cases, variants)
+                remaining = run_cases(output, schema, cases, variants, max_attempts=args.max_attempts)
                 if args.require_complete and remaining:
                     parser.exit(1, f"{remaining} pilot pairs are still incomplete. See run.json and run.log in {output}.\n")
             write_analysis(output, schema, cases, variant_roots)

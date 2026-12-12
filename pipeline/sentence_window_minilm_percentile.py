@@ -3,7 +3,7 @@
 from functools import partial
 
 from pipeline.sentence_window_minilm import retrieve as retrieve_window_minilm
-from src.main import main as run_cli
+from src.main import main as run_cli, run_pipeline
 from src.modules.m2_semantic_retriever.retriever import select_percentile_k
 
 
@@ -14,9 +14,12 @@ retrieve = partial(
 )
 
 
+run = partial(run_pipeline, retrieve_fn=retrieve)
+
+
 def main() -> None:
     run_cli(
-        retrieve_fn=retrieve,
+        run_fn=run,
         description="Run KIE with MiniLM window scores and a percentile cutoff per field.",
     )
 

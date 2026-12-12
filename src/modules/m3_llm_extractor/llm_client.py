@@ -3,6 +3,7 @@
 import os
 import time
 from collections.abc import Callable, Sequence
+from contextvars import ContextVar
 
 from dotenv import load_dotenv
 from google import genai
@@ -12,6 +13,10 @@ from google.genai.errors import APIError
 from .prompt_builder import SYSTEM_INSTRUCTION
 
 load_dotenv()
+
+prompt_token_observer: ContextVar[Callable[[int], None] | None] = ContextVar(
+    "prompt_token_observer", default=None
+)
 
 FLASH_LITE_MODEL = "gemini-3.5-flash-lite"
 FALLBACK_MODELS = (
@@ -81,9 +86,12 @@ def _generate_with_models(
                 else:
                     elapsed = time.perf_counter() - started_at
                     print(f"[M3] Success with {model} in {elapsed:.2f}s", flush=True)
+                    usage = getattr(response, "usage_metadata", None)
+                    token_count = getattr(usage, "prompt_token_count", None)
                     if on_prompt_tokens is not None:
-                        usage = getattr(response, "usage_metadata", None)
-                        on_prompt_tokens(getattr(usage, "prompt_token_count", None))
+                        on_prompt_tokens(token_count)
+                    if token_count is not None and (observer := prompt_token_observer.get()) is not None:
+                        observer(token_count)
                     return text
 
                 if attempt < max_retries:

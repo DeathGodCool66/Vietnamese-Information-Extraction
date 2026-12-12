@@ -57,7 +57,7 @@ python -m src.main --schema schema.json --doc document.pdf --modules-output-dir 
 
 Mở [notebooks/pilot_s5.ipynb](notebooks/pilot_s5.ipynb) và chọn **Run All**. Dùng kernel Python đã cài các phụ thuộc của dự án và VietOCR. Pipeline Qwen yêu cầu PyTorch có CUDA. Đặt `GEMINI_API_KEY` trong môi trường hoặc trong `.env` ở gốc dự án.
 
-Notebook mặc định đọc dataset từ `../dataset/main` và lưu kết quả vào `../results/pilot_s5`. Có thể đổi hai đường dẫn trong ô cấu hình. Mỗi cặp tài liệu và pipeline lưu đầu ra của cả bốn module cùng JSON cuối. Notebook giữ các lượt thành công, tự thử lại các lượt lỗi và hiển thị bảng tổng hợp khi đủ 90 lượt.
+Notebook mặc định đọc dataset từ `../dataset/main` và lưu kết quả vào `out/pilot_s5` trong repo. Có thể đổi hai đường dẫn trong ô cấu hình. Mỗi pipeline chạy độc lập từ M1 đến M4 và lưu đầu ra vào thư mục riêng theo dạng `<pipeline>/<case>/`. Notebook giữ các lượt thành công, tự thử lại các lượt lỗi và hiển thị bảng tổng hợp khi đủ kết quả của các pipeline đã chọn.
 
 ## 3. Các yêu cầu trong video
 

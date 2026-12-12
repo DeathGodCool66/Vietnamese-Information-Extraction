@@ -2,7 +2,7 @@
 
 from functools import partial
 
-from src.main import main as run_cli
+from src.main import main as run_cli, run_pipeline
 from src.modules.m2_semantic_retriever.retriever import (
     make_cosine_scorer,
     retrieve_fields,
@@ -19,9 +19,12 @@ retrieve = partial(
 )
 
 
+run = partial(run_pipeline, retrieve_fn=retrieve)
+
+
 def main() -> None:
     run_cli(
-        retrieve_fn=retrieve,
+        run_fn=run,
         description="Run the KIE pipeline with sentence units and baseline M2 ranking.",
     )
 
