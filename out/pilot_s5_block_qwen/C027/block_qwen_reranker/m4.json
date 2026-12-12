@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "document_id": "0009",
+    "schema_id": "S5",
+    "status": "ok",
+    "fields": [
+      {
+        "field_id": "document_number",
+        "value": "15/2026/TT-VKSTC",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "issue_date",
+        "value": "ngày 26 tháng 10năm 2026",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "signer_name",
+        "value": "Nguyễn Huy Tiến",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "first_referenced_document_number",
+        "value": "63/2014/QH13",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "article_count",
+        "value": 16,
+        "status": "ok",
+        "messages": []
+      }
+    ]
+  },
+  "final": {
+    "document_number": "15/2026/TT-VKSTC",
+    "issue_date": "ngày 26 tháng 10năm 2026",
+    "signer_name": "Nguyễn Huy Tiến",
+    "first_referenced_document_number": "63/2014/QH13",
+    "article_count": 16
+  }
+}

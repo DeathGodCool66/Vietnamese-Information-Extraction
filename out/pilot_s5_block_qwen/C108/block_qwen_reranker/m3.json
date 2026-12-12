@@ -1,0 +1,26 @@
+{
+  "document_id": "0036",
+  "schema_id": "S5",
+  "fields": [
+    {
+      "field_id": "document_number",
+      "value": "325/NQ-CP"
+    },
+    {
+      "field_id": "issue_date",
+      "value": null
+    },
+    {
+      "field_id": "signer_name",
+      "value": "Phan Văn Giang"
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "value": "191/2026/NĐ-CP"
+    },
+    {
+      "field_id": "article_count",
+      "value": 4
+    }
+  ]
+}

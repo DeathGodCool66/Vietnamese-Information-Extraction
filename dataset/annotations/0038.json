@@ -1,0 +1,37 @@
+{
+  "document_id": "0038",
+  "fields": {
+    "document_number": {
+      "value": "2019/QĐ-TTg",
+      "evidence": [
+        "Số: 2019 /QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 21 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 21 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Minh Hưng",
+      "evidence": [
+        "Lê Minh Hưng"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "70/2026/NĐ-CP",
+      "evidence": [
+        "Căn cứ Nghị định số 70/2026/NĐ-CP ngày 09 tháng 3 năm 2026 của Chính phủ quy định chi tiết một số điều của Luật Quy hoạch;"
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

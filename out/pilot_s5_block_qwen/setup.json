@@ -1,0 +1,26 @@
+{
+  "schema_sha256": "6332a81fae903c5f11517a5799b42c17d900b79e69a5b8550bc6f485fe019f7a",
+  "case_pdfs": {
+    "C027": "38bccf6c605de8af76c85a44372a9158fbda6873740450b98494f4d6823e7072",
+    "C039": "cc987a5387a3a05f5f5e19c7c8f16eeec4f9afd906db15b3cdb154067a18fc76",
+    "C048": "5cb778dd3605fed34e605686249bff838307f91bba1ec0cbdcae0f05141e20ae",
+    "C069": "b4ed9b383d46331baff568eaf30d191d8fae302fb9bb99f3aa9e3f675184e2df",
+    "C075": "debdeab2eac49de4181efff697964f28d8a15b1e5b3fef28d061ddd566a5720f",
+    "C084": "ac7488ec73440b92771eaa9adbf25e9d7fa9ca9dc3be42bf499203b737e8dff9",
+    "C087": "d65cdcc9713117596bc4a85fb005c07a47c4d5b49a502176ca99d047f507a8f4",
+    "C108": "6d6aef97b0711795309359d8393c13a3ec203d6a2fd2095044244bc0ce7f33b7",
+    "C111": "3c57fe88d900361af3faa1460cbae8962a9ed7ed8d147f0a2120682bb49a3739",
+    "C150": "a31239f8cf57e2d453e9f26ebfc0ce2e9d366a280ea79843bba8d7dbbebf75ff"
+  },
+  "variants": [
+    "block_qwen_reranker"
+  ],
+  "m3_model": "gemini-3.5-flash-lite",
+  "m4_model": "gemini-3.5-flash-lite",
+  "m1_cache_source": null,
+  "devices": {
+    "sentence_transformers": "cuda:0",
+    "vietocr": "cuda",
+    "paddleocr": "cpu"
+  }
+}

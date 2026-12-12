@@ -1,0 +1,33 @@
+{
+  "document_id": "0002",
+  "fields": {
+    "document_number": {
+      "value": "10927/VPCP-QHĐP",
+      "evidence": [
+        "Số: 10927/VPCP-QHĐP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 27 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 27 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Trần Anh Tiến",
+      "evidence": [
+        "Trần Anh Tiến"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "300/BC-UBTVQH16",
+      "evidence": [
+        "Ủy ban Thường vụ Quốc hội đã có Báo cáo số 300/BC-UBTVQH16 ngày 15 tháng 10 năm 2026 về kết quả giám sát việc giải quyết, trả lời kiến nghị của cử tri"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "document_id": "0005",
+  "fields": {
+    "document_number": {
+      "value": "553/TB-VPCP",
+      "evidence": [
+        "Số: 553/TB-VPCP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 27 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 27 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Trần Anh Tiến",
+      "evidence": [
+        "Trần Anh Tiến"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "51-TB/VPTW",
+      "evidence": [
+        "Tỉnh đã ban hành Kế hoạch cụ thể hóa các định hướng chỉ đạo chiến lược của đồng chí Tổng Bí thư, Chủ tịch nước Tô Lâm tại buổi làm việc với lãnh đạo Tỉnh tại Thông báo số 51-TB/VPTW ngày 11/5/2026 của Văn phòng Trung ương và đang tập trung quyết liệt triển khai thực hiện."
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

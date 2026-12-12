@@ -1,0 +1,36 @@
+{
+  "document_id": "0045",
+  "fields": {
+    "document_number": {
+      "value": "2292/QĐ-TTg",
+      "evidence": [
+        "Số: 2292/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 20 tháng 11 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 20 tháng 11 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Tiến Châu",
+      "evidence": [
+        "Lê Tiến Châu"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "191/2026/NĐ-CP",
+      "evidence": [
+        "Căn cứ Nghị định số 191/2026/NĐ-CP ngày 29 tháng 5 năm 2026 của Chính phủ ban hành Quy chế làm việc của Chính phủ;"
+      ]
+    },
+    "article_count": {
+      "value": 2,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2."
+      ]
+    }
+  }
+}

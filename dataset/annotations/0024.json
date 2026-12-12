@@ -1,0 +1,37 @@
+{
+  "document_id": "0024",
+  "fields": {
+    "document_number": {
+      "value": "2031/QĐ-TTg",
+      "evidence": [
+        "Số: 2031/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 22 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 22 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Minh Hưng",
+      "evidence": [
+        "Lê Minh Hưng"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "300/2025/NĐ-CP",
+      "evidence": [
+        "Căn cứ Nghị định số 300/2025/NĐ-CP ngày 17 tháng 11 năm 2025"
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

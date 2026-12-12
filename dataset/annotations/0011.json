@@ -1,0 +1,33 @@
+{
+  "document_id": "0011",
+  "fields": {
+    "document_number": {
+      "value": "10852/VPCP-KGVX",
+      "evidence": [
+        "Số: 10852/VPCP-KGVX"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 24 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 24 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Đỗ Ngọc Huỳnh",
+      "evidence": [
+        "Đỗ Ngọc Huỳnh"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "5952/BVHTTDL-KHCNĐTMT",
+      "evidence": [
+        "Về kiến nghị của Bộ Văn hóa, Thể thao và Du lịch tại văn bản số 5952/BVHTTDL-KHCNĐTMT ngày 16 tháng 9 năm 2026"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "document_id": "0014",
+  "fields": {
+    "document_number": {
+      "value": "3829/QĐ-UBND",
+      "evidence": [
+        "Số: 3829 /QĐ-UBND"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 20 tháng 10 năm 2026",
+      "evidence": [
+        "Ninh Bình, ngày 20 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Nguyễn Anh Chức",
+      "evidence": [
+        "Nguyễn Anh Chức"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "202/2025/QH15",
+      "evidence": [
+        "Căn cứ Nghị quyết số 202/2025/QH15 ngày 12 tháng 6 năm 2025 của Quốc hội về việc sắp xếp đơn vị hành chính cấp tỉnh;"
+      ]
+    },
+    "article_count": {
+      "value": 4,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4."
+      ]
+    }
+  }
+}

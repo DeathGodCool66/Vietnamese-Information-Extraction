@@ -1,0 +1,33 @@
+{
+  "document_id": "0032",
+  "fields": {
+    "document_number": {
+      "value": "10747/VPCP-CN",
+      "evidence": [
+        "Số: 10747/VPCP-CN"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 21 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 21 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Nguyễn Danh Huy",
+      "evidence": [
+        "Nguyễn Danh Huy"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "83/2014/NĐ-CP",
+      "evidence": [
+        "V/v hoàn thiện dự thảo Nghị định thay thế Nghị định số 83/2014/NĐ-CP của Chính phủ về kinh doanh xăng dầu và các nghị định sửa đổi, bổ sung Nghị định số 83/2014/NĐ-CP"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document_id": "0039",
+  "fields": {
+    "document_number": {
+      "value": "1900/QĐ-TTg",
+      "evidence": [
+        "Số:1900 /QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 01 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 01 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Minh Hưng",
+      "evidence": [
+        "Lê Minh Hưng"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "662/TTr-BNV",
+      "evidence": [
+        "Theo đề nghị của Bộ trưởng Bộ Nội vụ tại Tờ trình số 662/TTr-BNV ngày 19 tháng 9 năm 2026; ý kiến của Quân ủy Trung ương tại Tờ trình số 973-TTr/QUTW ngày 15 tháng 9 năm 2026;"
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

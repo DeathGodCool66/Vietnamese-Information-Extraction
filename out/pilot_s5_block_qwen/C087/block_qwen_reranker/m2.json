@@ -1,0 +1,652 @@
+{
+  "document_id": "0029",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "ỦY BAN NHÂN DÂN\nTỈNH ĐẮK LẮK\nSố: 127 /2026/QĐ-UBND",
+      "line_ids": [
+        "p1_l5",
+        "p1_l7",
+        "p1_l9"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nĐắk Lắk, ngày 22 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l6",
+        "p1_l8",
+        "p1_l10"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "QUYẾT ĐỊNH\nQuy định về cải tạo, chỉnh trang đối với các khu vực đô thị\nkhông bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy\ntheo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động\nphòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk",
+      "line_ids": [
+        "p1_l11",
+        "p1_l12",
+        "p1_l13",
+        "p1_l14",
+        "p1_l15"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;\nCăn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15;\nCăn cứ Nghị định số 105/2025/NĐ-CP của Chính phủ quy định chi tiết một\nsố điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;\nCăn cứ Nghị định số 140/2025/NĐ-CP của Chính phủ quy định về phân định\nthẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước\ncủa Bộ Xây dựng;\nCăn cứ Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 01:2021/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng;\nCăn cứ Thông tư số 06/2022/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình;\nCăn cứ Thông tư số 09/2023/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nSửa đổi 1:2023 QCVN 06:2022/BXD- Quy chuẩn kỹ thuật quốc gia về an toàn cháy\ncho nhà và công trình;",
+      "line_ids": [
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25",
+        "p1_l26",
+        "p1_l27",
+        "p1_l28",
+        "p1_l29"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Theo đề nghị của Giám đốc Sở Xây dựng tại Tờ trình số 708/TTr-SXD ngày\n25 tháng 9 năm 2026 và Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 20261;",
+      "line_ids": [
+        "p1_l30",
+        "p1_l31"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Ủy ban nhân dân ban hành Quyết định quy định về cải tạo, chỉnh trang đối\nvới các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ\nchữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng\ncháy và chữa cháy trên địa bàn tỉnh Đắk Lắk.",
+      "line_ids": [
+        "p1_l32",
+        "p1_l33",
+        "p1_l34",
+        "p1_l35"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "1 Tờ trình số 708/TTr-SXD ngày 25 tháng 9 năm 2026 của Sở Xây dựng về dự thảo Quyết định quy định\nvề cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước\nphục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa\ncháy trên địa bàn tỉnh Đắk Lắk;",
+      "line_ids": [
+        "p1_l36",
+        "p1_l37",
+        "p1_l38",
+        "p1_l39"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 2026 của Sở Xây dựng về việc tiếp thu, giải trình ý kiến\ngóp ý của thành viên UBND tỉnh về Dự thảo Quyết định quy định về cải tạo, chỉnh trang đối với các khu\nvực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp\nluật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk.",
+      "line_ids": [
+        "p1_l40",
+        "p1_l41",
+        "p1_l42",
+        "p1_l43"
+      ],
+      "reading_order": 8
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng",
+      "line_ids": [
+        "p2_l2"
+      ],
+      "reading_order": 9
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "1. Phạm vi điều chỉnh\na) Quyết định này quy định về cải tạo, chỉnh trang đối với các khu vực đô thị\nkhông bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy\nđịnh của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy\ntrên địa bàn tỉnh Đắk Lắk theo quy định tại điểm a khoản 6 Điều 55 Luật Phòng\ncháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15.\nb) Quyết định này chỉ áp dụng khi thực hiện cải tạo, chỉnh trang đối với các\nkhu vực đô thị hiện hữu, không áp dụng đối với các khu vực đô thị được quy hoạch,\nđầu tư xây dựng mới.\nc) Những nội dung không quy định trong Quyết định này thì thực hiện theo\nquy định của pháp luật hiện hành có liên quan. Trường hợp các văn bản quy phạm\npháp luật được viện dẫn trong Quyết định này được sửa đổi, bổ sung hoặc thay thế\nthì thực hiện theo các văn bản đó.",
+      "line_ids": [
+        "p2_l3",
+        "p2_l4",
+        "p2_l5",
+        "p2_l6",
+        "p2_l7",
+        "p2_l8",
+        "p2_l9",
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13",
+        "p2_l14",
+        "p2_l15"
+      ],
+      "reading_order": 10
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "2. Đối tượng áp dụng\nQuyết định này áp dụng đối với các cơ quan, đơn vị, địa phương, tổ chức, cá\nnhân có liên quan đến hoạt động cải tạo, chỉnh trang đối với các khu vực đô thị\nkhông bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy\nđịnh của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy\ntrên địa bàn tỉnh Đắk Lắk.",
+      "line_ids": [
+        "p2_l16",
+        "p2_l17",
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21"
+      ],
+      "reading_order": 11
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "Điều 2. Giải thích từ ngữ",
+      "line_ids": [
+        "p2_l22"
+      ],
+      "reading_order": 12
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "1. Khu vực đô thị không bảo đảm hạ tầng giao thông phục vụ chữa cháy là\nkhu vực đô thị có hệ thống hạ tầng giao thông không đáp ứng các yêu cầu tại Mục\n6.2 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và\ncông trình được ban hành kèm theo Thông tư số 06/2022/TT-BXD ngày 30 tháng\n11 năm 2022 của Bộ trưởng Bộ Xây dựng và Sửa đổi 1:2023 QCVN 06:2022/BXD\nQuy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình được ban hành\nkèm theo Thông tư số 09/2023/TT-BXD ngày 16 tháng 10 năm 2023 của Bộ trưởng\nBộ Xây dựng (viết tắt là QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN\n06:2022/BXD).",
+      "line_ids": [
+        "p2_l23",
+        "p2_l24",
+        "p2_l25",
+        "p2_l26",
+        "p2_l27",
+        "p2_l28",
+        "p2_l29",
+        "p2_l30",
+        "p2_l31"
+      ],
+      "reading_order": 13
+    },
+    "p2_b6": {
+      "id": "p2_b6",
+      "text": "2. Khu vực đô thị không bảo đảm nguồn nước phục vụ chữa cháy là khu vực\nđô thị không có nguồn nước hoặc có nguồn nước nhưng không đáp ứng các yêu cầu\nvề lưu lượng nước chữa cháy theo quy định tại Mục 5.1.2 QCVN 06:2022/BXD và\nSửa đổi 1:2023 QCVN 06:2022/BXD; khoảng cách giữa các họng nước chữa cháy\ntheo quy định tại Mục 2.10.5 QCVN 01:2021/BXD; mạng đường ống cấp nước theo\nquy định tại Mục 5.1.4 QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN\n06:2022/BXD.",
+      "line_ids": [
+        "p2_l32",
+        "p2_l33",
+        "p2_l34",
+        "p2_l35",
+        "p2_l36",
+        "p2_l37",
+        "p2_l38"
+      ],
+      "reading_order": 14
+    },
+    "p3_b1": {
+      "id": "p3_b1",
+      "text": "3. Khu vực đô thị không có khả năng cải tạo, chỉnh trang là khu vực đô thị\nhiện hữu có mật độ xây dựng cao, không gian hạn chế, các công trình xây dựng đã\nổn định, không có khả năng mở rộng, nâng cấp hạ tầng giao thông hoặc cải tạo, nâng\ncấp, bổ sung nguồn nước phục vụ chữa cháy; việc cải tạo, chỉnh trang có thể làm\nảnh hưởng đến kết cấu và an toàn của các công trình hiện hữu.",
+      "line_ids": [
+        "p3_l2",
+        "p3_l3",
+        "p3_l4",
+        "p3_l5",
+        "p3_l6"
+      ],
+      "reading_order": 15
+    },
+    "p3_b2": {
+      "id": "p3_b2",
+      "text": "Điều 3. Quy định về cải tạo, chỉnh trang đối với các khu vực đô thị không\nbảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định\ncủa pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy",
+      "line_ids": [
+        "p3_l7",
+        "p3_l8",
+        "p3_l9"
+      ],
+      "reading_order": 16
+    },
+    "p3_b3": {
+      "id": "p3_b3",
+      "text": "1. Đối với khu vực đô thị không bảo đảm hạ tầng giao thông phục vụ chữa cháy:\na) Đối với khu vực đô thị có khả năng cải tạo, chỉnh trang thì nâng cấp, bố trí\nđường giao thông, bảo đảm cho phương tiện của lực lượng chữa cháy tiếp cận, đáp\nứng theo quy định tại mục 6.2 QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN\n06:2022/BXD.\nb) Trường hợp công trình tiếp giáp với đường giao thông là đường cụt, có\nchiều rộng thông thủy của mặt đường không bảo đảm cho xe chữa cháy quay đầu và\nkhoảng cách từ công trình đến điểm đấu nối của đường cụt với tuyến đường khác\nlớn hơn 100 m thì phải thực hiện nâng cấp, cải tạo, bố trí bãi quay xe chữa cháy, đáp\nứng quy định tại mục 6.4 QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN\n06:2022/BXD.\nc) Trường hợp đường giao thông tiếp giáp công trình có kích thước chiều rộng\nnhỏ hẹp thì nâng cấp, cải tạo, bố trí các đoạn đường mở rộng chịu được tải trọng tối\nthiểu để xe chữa cháy và các loại xe khác có thể tránh nhau, đáp ứng quy định tại\nmục 6.5 QCVN 06:2022/BXD.",
+      "line_ids": [
+        "p3_l10",
+        "p3_l11",
+        "p3_l12",
+        "p3_l13",
+        "p3_l14",
+        "p3_l15",
+        "p3_l16",
+        "p3_l17",
+        "p3_l18",
+        "p3_l19",
+        "p3_l20",
+        "p3_l21",
+        "p3_l22",
+        "p3_l23",
+        "p3_l24"
+      ],
+      "reading_order": 17
+    },
+    "p3_b4": {
+      "id": "p3_b4",
+      "text": "d) Đường giao thông phải bảo đảm thông thoáng, phù hợp với các yêu cầu kỹ\nthuật để xe chữa cháy thực hiện nhiệm vụ chữa cháy theo quy định tại QCVN\n06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD và các quy định pháp luật\nhiện hành có liên quan về phòng cháy, chữa cháy; mặt đường phải bảo đảm chịu\nđược tải trọng của xe chữa cháy theo yêu cầu thiết kế và phù hợp với chủng loại\nphương tiện của cơ quan Cảnh sát Phòng cháy, chữa cháy và cứu nạn, cứu hộ.\nđ) Đối với các khu vực đô thị không có khả năng cải tạo, chỉnh trang đường\ngiao thông phục vụ phòng cháy, chữa cháy thì phải tính toán, bố trí lối thoát nạn và\nphương án chống cháy lan bảo đảm các yêu cầu về phòng cháy, chữa cháy theo quy\nđịnh hiện hành.",
+      "line_ids": [
+        "p3_l25",
+        "p3_l26",
+        "p3_l27",
+        "p3_l28",
+        "p3_l29",
+        "p3_l30",
+        "p3_l31",
+        "p3_l32",
+        "p3_l33",
+        "p3_l34"
+      ],
+      "reading_order": 18
+    },
+    "p3_b5": {
+      "id": "p3_b5",
+      "text": "2. Đối với khu vực đô thị không bảo đảm nguồn nước phục vụ chữa cháy:\na) Đối với khu vực đô thị chưa có nguồn nước phục vụ chữa cháy thì bố trí\ncác bồn, bể trữ nước phục vụ cho công tác chữa cháy theo quy định tại mục 5.1.5\nQCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD.",
+      "line_ids": [
+        "p3_l35",
+        "p3_l36",
+        "p3_l37",
+        "p3_l38"
+      ],
+      "reading_order": 19
+    },
+    "p4_b1": {
+      "id": "p4_b1",
+      "text": "b) Đối với khu vực đô thị có mạng đường ống cấp nước, bố trí các họng lấy\nnước chữa cháy bảo đảm các quy định về khoảng cách tại mục 2.10.5 QCVN\n01:2021/BXD; về lưu lượng nước chữa cháy tại Mục 5.1.2 QCVN 06:2022/BXD và\nSửa đổi 1:2023 QCVN 06:2022/BXD; về mạng đường ống cấp nước tại mục 5.1.4\nQCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD.\nc) Đối với khu vực đô thị không có khả năng cải tạo, chỉnh trang nguồn nước\nphục vụ chữa cháy thì căn cứ điều kiện thực tế của khu vực để bố trí các giải pháp\nbổ sung nguồn nước phục vụ chữa cháy phù hợp, bảo đảm đáp ứng yêu cầu về phòng\ncháy, chữa cháy theo quy định của pháp luật và quy chuẩn kỹ thuật có liên quan.",
+      "line_ids": [
+        "p4_l2",
+        "p4_l3",
+        "p4_l4",
+        "p4_l5",
+        "p4_l6",
+        "p4_l7",
+        "p4_l8",
+        "p4_l9",
+        "p4_l10"
+      ],
+      "reading_order": 20
+    },
+    "p4_b2": {
+      "id": "p4_b2",
+      "text": "Điều 4. Trách nhiệm của các cơ quan, tổ chức, cá nhân",
+      "line_ids": [
+        "p4_l11"
+      ],
+      "reading_order": 21
+    },
+    "p4_b3": {
+      "id": "p4_b3",
+      "text": "1. Sở Xây dựng:\na) Chủ trì tổ chức hướng dẫn việc triển khai thực hiện Quyết định này theo\nđúng quy định hiện hành của Nhà nước.\nb) Thường xuyên đôn đốc, tổ chức kiểm tra việc thực hiện nhiệm vụ của Ủy ban\nnhân dân các xã, phường, các đơn vị cấp nước được quy định tại Quyết định này.\nc) Xem xét, giải quyết các vấn đề phát sinh, vướng mắc (nếu có); trường hợp\nvượt thẩm quyền thì báo cáo tham mưu đề xuất Ủy ban nhân dân tỉnh xem xét, giải\nquyết theo quy định.",
+      "line_ids": [
+        "p4_l12",
+        "p4_l13",
+        "p4_l14",
+        "p4_l15",
+        "p4_l16",
+        "p4_l17",
+        "p4_l18",
+        "p4_l19"
+      ],
+      "reading_order": 22
+    },
+    "p4_b4": {
+      "id": "p4_b4",
+      "text": "2. Công an tỉnh:\na) Phối hợp với Sở Xây dựng hướng dẫn triển khai thực hiện Quyết định này\ntheo đúng quy định của pháp luật hiện hành.\nb) Thường xuyên kiểm tra, rà soát, thống kê hạ tầng giao thông và nguồn nước\nphục vụ chữa cháy, đảm bảo thực thi Quyết định này và quy định pháp luật có liên quan.\nc) Tham gia ý kiến về hồ sơ thiết kế có liên quan đến hệ thống điện phục vụ\nphòng cháy và chữa cháy, phương tiện, hệ thống phòng cháy và chữa cháy của các\ndự án cải tạo, chỉnh trang khu vực đô thị theo quy định.",
+      "line_ids": [
+        "p4_l20",
+        "p4_l21",
+        "p4_l22",
+        "p4_l23",
+        "p4_l24",
+        "p4_l25",
+        "p4_l26",
+        "p4_l27"
+      ],
+      "reading_order": 23
+    },
+    "p4_b5": {
+      "id": "p4_b5",
+      "text": "3. Sở Tài chính:\nTrên cơ sở đề nghị của Ủy ban nhân dân các xã, phường và các cơ quan, đơn\nvị có liên quan, tổng hợp, tham mưu Ủy ban nhân dân tỉnh xem xét, bố trí kinh phí\nthực hiện đầu tư cải tạo, chỉnh trang đối với các khu vực đô thị chưa bảo đảm hạ\ntầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật và\nquy chuẩn kỹ thuật về phòng cháy và chữa cháy, phù hợp với khả năng cân đối ngân\nsách, kế hoạch đầu tư công và theo quy định của pháp luật về ngân sách nhà nước,\nđầu tư công.",
+      "line_ids": [
+        "p4_l28",
+        "p4_l29",
+        "p4_l30",
+        "p4_l31",
+        "p4_l32",
+        "p4_l33",
+        "p4_l34",
+        "p4_l35"
+      ],
+      "reading_order": 24
+    },
+    "p4_b6": {
+      "id": "p4_b6",
+      "text": "4. Ủy ban nhân dân các xã, phường:\na) Tuyên truyền, phổ biến rộng rãi Quyết định này cho các cơ quan, đơn vị, tổ\nchức, cá nhân có liên quan trên phạm vi địa bàn quản lý.",
+      "line_ids": [
+        "p4_l36",
+        "p4_l37",
+        "p4_l38"
+      ],
+      "reading_order": 25
+    },
+    "p5_b1": {
+      "id": "p5_b1",
+      "text": "b) Rà soát các khu vực đô thị thuộc địa bàn quản lý không đảm bảo hạ tầng\ngiao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy\nchuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy; báo cáo cấp có thẩm quyền\nlàm cơ sở cải tạo, chỉnh trang phù hợp theo Quyết định này.\nc) Lập kế hoạch, lộ trình thực hiện cải tạo, chỉnh trang các khu vực đô thị\nkhông bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy trên địa bàn\nquản lý.\nd) Bố trí nguồn lực, huy động các nguồn vốn hợp pháp để thực hiện cải tạo,\nchỉnh trang các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước\nphục vụ chữa cháy theo quy định.",
+      "line_ids": [
+        "p5_l2",
+        "p5_l3",
+        "p5_l4",
+        "p5_l5",
+        "p5_l6",
+        "p5_l7",
+        "p5_l8",
+        "p5_l9",
+        "p5_l10",
+        "p5_l11"
+      ],
+      "reading_order": 26
+    },
+    "p5_b2": {
+      "id": "p5_b2",
+      "text": "5. Các đơn vị cấp nước:\na) Tăng cường kiểm tra hệ thống cấp nước đô thị bảo đảm lưu lượng nước\nphục vụ chữa cháy theo quy định tại điểm b khoản 2 Điều 3 Quyết định này và quy\nđịnh pháp luật có liên quan.\nb) Phối hợp với các đơn vị liên quan trong việc cải tạo, nâng cấp, bố trí hệ\nthống cấp nước chữa cháy tại các khu vực đô thị.",
+      "line_ids": [
+        "p5_l12",
+        "p5_l13",
+        "p5_l14",
+        "p5_l15",
+        "p5_l16",
+        "p5_l17"
+      ],
+      "reading_order": 27
+    },
+    "p5_b3": {
+      "id": "p5_b3",
+      "text": "6. Các tổ chức, cá nhân có liên quan:\na) Thực hiện việc đầu tư xây dựng, cải tạo, chỉnh trang khu vực đô thị không\nbảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy phù hợp với Quyết\nđịnh này và quy định pháp luật có liên quan.\nb) Chấp hành các quy định về phòng cháy, chữa cháy trong quá trình triển\nkhai thực hiện các công trình, dự án.",
+      "line_ids": [
+        "p5_l18",
+        "p5_l19",
+        "p5_l20",
+        "p5_l21",
+        "p5_l22",
+        "p5_l23"
+      ],
+      "reading_order": 28
+    },
+    "p5_b4": {
+      "id": "p5_b4",
+      "text": "Điều 5. Điều khoản thi hành",
+      "line_ids": [
+        "p5_l24"
+      ],
+      "reading_order": 29
+    },
+    "p5_b5": {
+      "id": "p5_b5",
+      "text": "1. Quyết định này có hiệu lực thi hành kể từ ngày 02 … tháng … 11 năm 2026.",
+      "line_ids": [
+        "p5_l25"
+      ],
+      "reading_order": 30
+    },
+    "p5_b6": {
+      "id": "p5_b6",
+      "text": "2. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Xây dựng; Thủ\ntrưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức,\ncá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "line_ids": [
+        "p5_l26",
+        "p5_l27",
+        "p5_l28"
+      ],
+      "reading_order": 31
+    },
+    "p5_b7": {
+      "id": "p5_b7",
+      "text": "Nơi nhận:\n- Văn phòng Chính phủ;\n- Cổng Thông tin điện tử Chính phủ;\n- Vụ Pháp chế - Bộ Xây dựng;\n- Cục Kiểm tra VB và Tổ chức thi hành PL-Bộ Tư pháp;\n- TT. Tỉnh ủy, TT. HĐND tỉnh;\n- Đoàn ĐBQH tỉnh;\n- Ủy ban MTTQ và các đoàn thể tỉnh;\n- CT, các PCT UBND tỉnh;\n- Báo và Phát thanh, Truyền hình Đắk Lắk;\n- Trung tâm Công nghệ và Cổng TTĐT tỉnh;\n- Công báo tỉnh;\n- UBND các xã, phường;\n- Các PCVP UBND tỉnh;\n- Lưu: VT, CNXD (NQVD78)",
+      "line_ids": [
+        "p5_l29",
+        "p5_l31",
+        "p5_l33",
+        "p5_l34",
+        "p5_l36",
+        "p5_l37",
+        "p5_l38",
+        "p5_l39",
+        "p5_l40",
+        "p5_l41",
+        "p5_l42",
+        "p5_l43",
+        "p5_l45",
+        "p5_l46",
+        "p5_l47"
+      ],
+      "reading_order": 32
+    },
+    "p5_b8": {
+      "id": "p5_b8",
+      "text": "TM. ỦY BAN NHÂN DÂN\nKT. CHỦ TỊCH\nPHÓ CHỦ TỊCH\nY Nhuân Byă",
+      "line_ids": [
+        "p5_l30",
+        "p5_l32",
+        "p5_l35",
+        "p5_l44"
+      ],
+      "reading_order": 33
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.085065,
+          "unit_text": "ỦY BAN NHÂN DÂN\nTỈNH ĐẮK LẮK\nSố: 127 /2026/QĐ-UBND"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 2,
+          "score": 0.073077,
+          "unit_text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;\nCăn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15;\nCăn cứ Nghị định số 105/2025/NĐ-CP của Chính phủ quy định chi tiết một\nsố điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;\nCăn cứ Nghị định số 140/2025/NĐ-CP của Chính phủ quy định về phân định\nthẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước\ncủa Bộ Xây dựng;\nCăn cứ Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 01:2021/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng;\nCăn cứ Thông tư số 06/2022/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình;\nCăn cứ Thông tư số 09/2023/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nSửa đổi 1:2023 QCVN 06:2022/BXD- Quy chuẩn kỹ thuật quốc gia về an toàn cháy\ncho nhà và công trình;"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.070833,
+          "unit_text": "QUYẾT ĐỊNH\nQuy định về cải tạo, chỉnh trang đối với các khu vực đô thị\nkhông bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy\ntheo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động\nphòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 4,
+          "score": 0.064314,
+          "unit_text": "Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 2026 của Sở Xây dựng về việc tiếp thu, giải trình ý kiến\ngóp ý của thành viên UBND tỉnh về Dự thảo Quyết định quy định về cải tạo, chỉnh trang đối với các khu\nvực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp\nluật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk."
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 5,
+          "score": 0.06375,
+          "unit_text": "1 Tờ trình số 708/TTr-SXD ngày 25 tháng 9 năm 2026 của Sở Xây dựng về dự thảo Quyết định quy định\nvề cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước\nphục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa\ncháy trên địa bàn tỉnh Đắk Lắk;"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p2_b5",
+          "rank": 1,
+          "score": 0.083333,
+          "unit_text": "1. Khu vực đô thị không bảo đảm hạ tầng giao thông phục vụ chữa cháy là\nkhu vực đô thị có hệ thống hạ tầng giao thông không đáp ứng các yêu cầu tại Mục\n6.2 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và\ncông trình được ban hành kèm theo Thông tư số 06/2022/TT-BXD ngày 30 tháng\n11 năm 2022 của Bộ trưởng Bộ Xây dựng và Sửa đổi 1:2023 QCVN 06:2022/BXD\nQuy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình được ban hành\nkèm theo Thông tư số 09/2023/TT-BXD ngày 16 tháng 10 năm 2023 của Bộ trưởng\nBộ Xây dựng (viết tắt là QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN\n06:2022/BXD)."
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 2,
+          "score": 0.078636,
+          "unit_text": "ỦY BAN NHÂN DÂN\nTỈNH ĐẮK LẮK\nSố: 127 /2026/QĐ-UBND"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 3,
+          "score": 0.070513,
+          "unit_text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;\nCăn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15;\nCăn cứ Nghị định số 105/2025/NĐ-CP của Chính phủ quy định chi tiết một\nsố điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;\nCăn cứ Nghị định số 140/2025/NĐ-CP của Chính phủ quy định về phân định\nthẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước\ncủa Bộ Xây dựng;\nCăn cứ Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 01:2021/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng;\nCăn cứ Thông tư số 06/2022/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình;\nCăn cứ Thông tư số 09/2023/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nSửa đổi 1:2023 QCVN 06:2022/BXD- Quy chuẩn kỹ thuật quốc gia về an toàn cháy\ncho nhà và công trình;"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 4,
+          "score": 0.069744,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nĐắk Lắk, ngày 22 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 5,
+          "score": 0.065179,
+          "unit_text": "Theo đề nghị của Giám đốc Sở Xây dựng tại Tờ trình số 708/TTr-SXD ngày\n25 tháng 9 năm 2026 và Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 20261;"
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.07668,
+          "unit_text": "ỦY BAN NHÂN DÂN\nTỈNH ĐẮK LẮK\nSố: 127 /2026/QĐ-UBND"
+        },
+        {
+          "unit_id": "p5_b6",
+          "rank": 2,
+          "score": 0.072619,
+          "unit_text": "2. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Xây dựng; Thủ\ntrưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức,\ncá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        },
+        {
+          "unit_id": "p5_b8",
+          "rank": 3,
+          "score": 0.066667,
+          "unit_text": "TM. ỦY BAN NHÂN DÂN\nKT. CHỦ TỊCH\nPHÓ CHỦ TỊCH\nY Nhuân Byă"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 4,
+          "score": 0.066346,
+          "unit_text": "Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 2026 của Sở Xây dựng về việc tiếp thu, giải trình ý kiến\ngóp ý của thành viên UBND tỉnh về Dự thảo Quyết định quy định về cải tạo, chỉnh trang đối với các khu\nvực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp\nluật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk."
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 5,
+          "score": 0.06375,
+          "unit_text": "1 Tờ trình số 708/TTr-SXD ngày 25 tháng 9 năm 2026 của Sở Xây dựng về dự thảo Quyết định quy định\nvề cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước\nphục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa\ncháy trên địa bàn tỉnh Đắk Lắk;"
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.085065,
+          "unit_text": "ỦY BAN NHÂN DÂN\nTỈNH ĐẮK LẮK\nSố: 127 /2026/QĐ-UBND"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 2,
+          "score": 0.076923,
+          "unit_text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;\nCăn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15;\nCăn cứ Nghị định số 105/2025/NĐ-CP của Chính phủ quy định chi tiết một\nsố điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;\nCăn cứ Nghị định số 140/2025/NĐ-CP của Chính phủ quy định về phân định\nthẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước\ncủa Bộ Xây dựng;\nCăn cứ Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 01:2021/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng;\nCăn cứ Thông tư số 06/2022/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nQCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình;\nCăn cứ Thông tư số 09/2023/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành\nSửa đổi 1:2023 QCVN 06:2022/BXD- Quy chuẩn kỹ thuật quốc gia về an toàn cháy\ncho nhà và công trình;"
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 3,
+          "score": 0.07,
+          "unit_text": "1 Tờ trình số 708/TTr-SXD ngày 25 tháng 9 năm 2026 của Sở Xây dựng về dự thảo Quyết định quy định\nvề cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước\nphục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa\ncháy trên địa bàn tỉnh Đắk Lắk;"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 4,
+          "score": 0.066441,
+          "unit_text": "QUYẾT ĐỊNH\nQuy định về cải tạo, chỉnh trang đối với các khu vực đô thị\nkhông bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy\ntheo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động\nphòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 5,
+          "score": 0.0625,
+          "unit_text": "Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 2026 của Sở Xây dựng về việc tiếp thu, giải trình ý kiến\ngóp ý của thành viên UBND tỉnh về Dự thảo Quyết định quy định về cải tạo, chỉnh trang đối với các khu\nvực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp\nluật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk."
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [
+        {
+          "unit_id": "p2_b1",
+          "rank": 1,
+          "score": 1.0,
+          "unit_text": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 2,
+          "score": 1.0,
+          "unit_text": "Điều 2. Giải thích từ ngữ"
+        },
+        {
+          "unit_id": "p2_b5",
+          "rank": 3,
+          "score": 1.0,
+          "unit_text": "1. Khu vực đô thị không bảo đảm hạ tầng giao thông phục vụ chữa cháy là\nkhu vực đô thị có hệ thống hạ tầng giao thông không đáp ứng các yêu cầu tại Mục\n6.2 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và\ncông trình được ban hành kèm theo Thông tư số 06/2022/TT-BXD ngày 30 tháng\n11 năm 2022 của Bộ trưởng Bộ Xây dựng và Sửa đổi 1:2023 QCVN 06:2022/BXD\nQuy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình được ban hành\nkèm theo Thông tư số 09/2023/TT-BXD ngày 16 tháng 10 năm 2023 của Bộ trưởng\nBộ Xây dựng (viết tắt là QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN\n06:2022/BXD)."
+        },
+        {
+          "unit_id": "p3_b2",
+          "rank": 4,
+          "score": 1.0,
+          "unit_text": "Điều 3. Quy định về cải tạo, chỉnh trang đối với các khu vực đô thị không\nbảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định\ncủa pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy"
+        },
+        {
+          "unit_id": "p4_b2",
+          "rank": 5,
+          "score": 1.0,
+          "unit_text": "Điều 4. Trách nhiệm của các cơ quan, tổ chức, cá nhân"
+        },
+        {
+          "unit_id": "p5_b4",
+          "rank": 6,
+          "score": 1.0,
+          "unit_text": "Điều 5. Điều khoản thi hành"
+        },
+        {
+          "unit_id": "p5_b7",
+          "rank": 7,
+          "score": 1.0,
+          "unit_text": "Nơi nhận:\n- Văn phòng Chính phủ;\n- Cổng Thông tin điện tử Chính phủ;\n- Vụ Pháp chế - Bộ Xây dựng;\n- Cục Kiểm tra VB và Tổ chức thi hành PL-Bộ Tư pháp;\n- TT. Tỉnh ủy, TT. HĐND tỉnh;\n- Đoàn ĐBQH tỉnh;\n- Ủy ban MTTQ và các đoàn thể tỉnh;\n- CT, các PCT UBND tỉnh;\n- Báo và Phát thanh, Truyền hình Đắk Lắk;\n- Trung tâm Công nghệ và Cổng TTĐT tỉnh;\n- Công báo tỉnh;\n- UBND các xã, phường;\n- Các PCVP UBND tỉnh;\n- Lưu: VT, CNXD (NQVD78)"
+        }
+      ],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

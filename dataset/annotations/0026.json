@@ -1,0 +1,37 @@
+{
+  "document_id": "0026",
+  "fields": {
+    "document_number": {
+      "value": "2029/QĐ-TTg",
+      "evidence": [
+        "Số: 2029/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 22 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 22 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Phạm Thị Thanh Trà",
+      "evidence": [
+        "Phạm Thị Thanh Trà"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "612/TTr-BVHTTDL",
+      "evidence": [
+        "Theo đề nghị của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch tại Tờ trình số 612/TTr-BVHTTDL ngày 09 tháng 10 năm 2026."
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

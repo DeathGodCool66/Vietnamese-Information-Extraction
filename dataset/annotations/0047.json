@@ -1,0 +1,33 @@
+{
+  "document_id": "0047",
+  "fields": {
+    "document_number": {
+      "value": "37/CT-TTg",
+      "evidence": [
+        "Số: 37/CT-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 20 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 20 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Tiến Châu",
+      "evidence": [
+        "Lê Tiến Châu"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "71-NQ/TW",
+      "evidence": [
+        "Thực hiện Nghị quyết số 71-NQ/TW ngày 22 tháng 8 năm 2025 của Bộ Chính trị"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

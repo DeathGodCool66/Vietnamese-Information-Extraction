@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "document_id": "0013",
+    "schema_id": "S5",
+    "status": "ok",
+    "fields": [
+      {
+        "field_id": "document_number",
+        "value": "10832/VPCP-QHĐP",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "issue_date",
+        "value": "ngày 24 tháng 10 năm 2026",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "signer_name",
+        "value": "Trần Anh Tiến",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "first_referenced_document_number",
+        "value": "103/BC-MTTW-ĐCT",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "article_count",
+        "value": 0,
+        "status": "ok",
+        "messages": []
+      }
+    ]
+  },
+  "final": {
+    "document_number": "10832/VPCP-QHĐP",
+    "issue_date": "ngày 24 tháng 10 năm 2026",
+    "signer_name": "Trần Anh Tiến",
+    "first_referenced_document_number": "103/BC-MTTW-ĐCT",
+    "article_count": 0
+  }
+}

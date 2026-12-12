@@ -1,0 +1,433 @@
+{
+  "document_id": "0036",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "CHÍNH PHỦ\nSố: 325/NQ-CP",
+      "line_ids": [
+        "p1_l6",
+        "p1_l9"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 12 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l7",
+        "p1_l8",
+        "p1_l10"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "NGHỊ QUYẾT\nVề việc miễn thị thực cho công dân nước Cộng hòa nhân dân Trung Hoa\nmang hộ chiếu phổ thông có giá trị của nước Cộng hòa nhân dân Trung Hoa Tháng\nđi du lịch theo đoàn đến Việt Nam trong Năm hợp tác du lịch thuy\nViệt Nam - Trung Quốc 2026 - 2027",
+      "line_ids": [
+        "p1_l11",
+        "p1_l12",
+        "p1_l13",
+        "p1_l14",
+        "p1_l15"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "CHÍNH PHỦ",
+      "line_ids": [
+        "p1_l16"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài nhiệu\ntại Việt Nam ngày 16 tháng 6 năm 2014; Luật sửa đổi, bổ sung một số điều của the thanh\nLuật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của ngoài tại Việt Nam Nam\nngày 25 tháng 11 năm 2019;\nCăn cứ Luật sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh\ncủa công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, cư trú của người nhiệu\nnước ngoài tại Việt Nam ngày 24 tháng 6 năm 2023;\nCăn cứ Luật Tương trợ tư pháp về hình sự ngày 26 tháng 11 năm 2025;\nCăn cứ Luật sửa đổi, bổ sung một số điều của 10 Luật có liên quan đến an tháng\nninh, trật tự ngày 10 tháng 12 năm 2025;\nCăn cứ Nghị định số 191/2026/NĐ-CP ngày 29 tháng 5 năm 2026 của\nChính phủ ban hành Quy chế làm việc của Chính phủ;",
+      "line_ids": [
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25",
+        "p1_l26",
+        "p1_l27",
+        "p1_l28",
+        "p1_l29"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Theo đề nghị của Bộ trưởng Bộ Ngoại giao tại các Tờ trình số 3457/TTr-\nBNG-LS ngày 19 tháng 8 năm 2026 và số 4131/TTr-BNG-LS ngày 25 tháng 9\nnăm 2026;",
+      "line_ids": [
+        "p1_l30",
+        "p1_l31",
+        "p1_l32"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "Trên cơ sở biểu quyết của Thành viên Chính phủ.",
+      "line_ids": [
+        "p1_l33"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "QUYẾT NGHỊ;",
+      "line_ids": [
+        "p1_l34"
+      ],
+      "reading_order": 8
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "Điều 1. Thí điểm áp dụng miễn thị thực cho công dân nước Cộng hòa nhang\nnhân dân Trung Hoa mang hộ chiếu phổ thông có giá trị của nước Cộng hòa nhang",
+      "line_ids": [
+        "p1_l35",
+        "p1_l36"
+      ],
+      "reading_order": 9
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "nhân dân Trung Hoa (không bao gồm người mang hộ chiếu Đặc khu hành chính thuy thuy\nHồng Kông, Ma Cao) (sau đây gọi là ?công dân Trung hộ chiếu\nphổ thông\") theo quy định của Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của nha\nngười nước ngoài tại Việt Nam, với mục đích du lịch theo đoàn (từ 02 người trở tháng)\nlên) đến Việt Nam theo chương trình du lịch trọn gói do doanh nghiệp lữ hành\nquốc tế của Việt Nam tổ chức trong Năm hợp tác du lịch Việt Nam - Trung Quốc Tri\n2026 - 2027 và:\n- Địa điểm và phạm vi du lịch: Tỉnh Kòá;\n- Cửa khẩu nhập cảnh, xuất cảnh: Cảng quốc tế Cam Ranh\nNhập cảnh và xuất cảnh qua cùng một cửa khẩu;\n- Bay thắng từ Trung Quốc đại lục đến cảng hàng không quốc tế Cam Ranh",
+      "line_ids": [
+        "p2_l2",
+        "p2_l3",
+        "p2_l4",
+        "p2_l5",
+        "p2_l6",
+        "p2_l7",
+        "p2_l8",
+        "p2_l9",
+        "p2_l10",
+        "p2_l11",
+        "p2_l12"
+      ],
+      "reading_order": 10
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "Điều 2. Chính sách miễn thị thực khi nhập cảnh Việt Nam cho công dân\nTrung Quốc mang hộ chiếu phố thông nêu tại Điều 1 được thực hiện kể từ ngày\nNghị quyết này được ký ban hành đến hết ngày 31 tháng 12 năm 2027.",
+      "line_ids": [
+        "p2_l13",
+        "p2_l14",
+        "p2_l15"
+      ],
+      "reading_order": 11
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "Điều 3. Tổ chức thực hiện",
+      "line_ids": [
+        "p2_l16"
+      ],
+      "reading_order": 12
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "1. Bộ Văn hóa, Thể thao và Du lịch: Chủ trì xây dựng văn bản hướng dẫn\nquy trình, cách thức triển khai và thực hiện chương trình miễn thị thực cho công\ndân Trung Quốc mang hộ chiếu phố thông đi du lịch theo đoàn đến Việt Nam\ntheo chương trình du lịch trọn gói với thời gian không quá 30 ngày do doanh\nnghiệp lữ hành quốc tế của Việt Nam tổ chức trong Năm hợp tác du lịch Việt Nam Thuy\n- Trung Quốc 2026 - 2027, bao gồm việc lựa chọn, quản lý doanh nghiệp lữ\nhành quốc tế của Việt Nam (tiêu chí, nguyên tắc lựa chọn và quản lý doanh\nnghiệp lữ hành), phối hợp với địa phương thực hiện và quản lý khách du lịch thuy\nhiệu quả, chủ trì phối hợp với Bộ Ngoại giao đấy mạnh công tác tuyên truyền\nđể chính sách đạt hiệu quả cao nhất.",
+      "line_ids": [
+        "p2_l17",
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21",
+        "p2_l22",
+        "p2_l23",
+        "p2_l24",
+        "p2_l25",
+        "p2_l26"
+      ],
+      "reading_order": 13
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "2.Bộ Công an: Chủ trì hướng dẫn thủ tục nhập cảnh, xuất cảnh và cư trú như\nđiển để thực hiện miễn thị thực cho công dân Trung Quốc mang hộ chiếu phổ thông tháng\nđi du lịch theo đoàn đến Việt Nam theo chương trình du lịch trọn gói do doanh\nnghiệp lữ hành quốc tế của Việt Nam tổ chức trong Năm hợp tác du lịch Việt Nam\n- Trung Quốc 2026 - 2027",
+      "line_ids": [
+        "p2_l27",
+        "p2_l28",
+        "p2_l29",
+        "p2_l30",
+        "p2_l31"
+      ],
+      "reading_order": 14
+    },
+    "p2_b6": {
+      "id": "p2_b6",
+      "text": "Điều 4. Nghị quyết này có hiệu lực kể từ ngày ký ban hành",
+      "line_ids": [
+        "p2_l32"
+      ],
+      "reading_order": 15
+    },
+    "p3_b1": {
+      "id": "p3_b1",
+      "text": "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân thu nha\ncác tỉnh, thành phố và các cơ quan có liên quan chịu trách nhiệm thi hành thuy\nNghị quyết này./",
+      "line_ids": [
+        "p3_l2",
+        "p3_l3",
+        "p3_l4"
+      ],
+      "reading_order": 16
+    },
+    "p3_b2": {
+      "id": "p3_b2",
+      "text": "TM. CHÍNH PHỦ\nKT. THỦ TƯỚNG\nTHỦ TƯỚNG\nUb\nPhan Văn Giang",
+      "line_ids": [
+        "p3_l5",
+        "p3_l8",
+        "p3_l10",
+        "p3_l14",
+        "p3_l21"
+      ],
+      "reading_order": 17
+    },
+    "p3_b3": {
+      "id": "p3_b3",
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- Tỉnh ủy, Thành ủy, HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- VPCP: BTCN, các PCN, Trợ lý, Thư ká TTg Nghi thu ká Táng thu ký TTg\ncác Vụ, Cục, đơn vị trực thuộc, Công báo;\nLưu: VT, QHQT (2). HH",
+      "line_ids": [
+        "p3_l6",
+        "p3_l7",
+        "p3_l9",
+        "p3_l11",
+        "p3_l12",
+        "p3_l13",
+        "p3_l15",
+        "p3_l16",
+        "p3_l17",
+        "p3_l18",
+        "p3_l19",
+        "p3_l20",
+        "p3_l22",
+        "p3_l23",
+        "p3_l24",
+        "p3_l25",
+        "p3_l26",
+        "p3_l27"
+      ],
+      "reading_order": 18
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "CHÍNH PHỦ\nSố: 325/NQ-CP"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 2,
+          "score": 0.07598,
+          "unit_text": "QUYẾT NGHỊ;"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.067483,
+          "unit_text": "NGHỊ QUYẾT\nVề việc miễn thị thực cho công dân nước Cộng hòa nhân dân Trung Hoa\nmang hộ chiếu phổ thông có giá trị của nước Cộng hòa nhân dân Trung Hoa Tháng\nđi du lịch theo đoàn đến Việt Nam trong Năm hợp tác du lịch thuy\nViệt Nam - Trung Quốc 2026 - 2027"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 4,
+          "score": 0.066827,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài nhiệu\ntại Việt Nam ngày 16 tháng 6 năm 2014; Luật sửa đổi, bổ sung một số điều của the thanh\nLuật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của ngoài tại Việt Nam Nam\nngày 25 tháng 11 năm 2019;\nCăn cứ Luật sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh\ncủa công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, cư trú của người nhiệu\nnước ngoài tại Việt Nam ngày 24 tháng 6 năm 2023;\nCăn cứ Luật Tương trợ tư pháp về hình sự ngày 26 tháng 11 năm 2025;\nCăn cứ Luật sửa đổi, bổ sung một số điều của 10 Luật có liên quan đến an tháng\nninh, trật tự ngày 10 tháng 12 năm 2025;\nCăn cứ Nghị định số 191/2026/NĐ-CP ngày 29 tháng 5 năm 2026 của\nChính phủ ban hành Quy chế làm việc của Chính phủ;"
+        },
+        {
+          "unit_id": "p3_b3",
+          "rank": 5,
+          "score": 0.066667,
+          "unit_text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- Tỉnh ủy, Thành ủy, HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- VPCP: BTCN, các PCN, Trợ lý, Thư ká TTg Nghi thu ká Táng thu ký TTg\ncác Vụ, Cục, đơn vị trực thuộc, Công báo;\nLưu: VT, QHQT (2). HH"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p2_b6",
+          "rank": 1,
+          "score": 0.085606,
+          "unit_text": "Điều 4. Nghị quyết này có hiệu lực kể từ ngày ký ban hành"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 2,
+          "score": 0.080303,
+          "unit_text": "CHÍNH PHỦ\nSố: 325/NQ-CP"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 3,
+          "score": 0.076923,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài nhiệu\ntại Việt Nam ngày 16 tháng 6 năm 2014; Luật sửa đổi, bổ sung một số điều của the thanh\nLuật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của ngoài tại Việt Nam Nam\nngày 25 tháng 11 năm 2019;\nCăn cứ Luật sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh\ncủa công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, cư trú của người nhiệu\nnước ngoài tại Việt Nam ngày 24 tháng 6 năm 2023;\nCăn cứ Luật Tương trợ tư pháp về hình sự ngày 26 tháng 11 năm 2025;\nCăn cứ Luật sửa đổi, bổ sung một số điều của 10 Luật có liên quan đến an tháng\nninh, trật tự ngày 10 tháng 12 năm 2025;\nCăn cứ Nghị định số 191/2026/NĐ-CP ngày 29 tháng 5 năm 2026 của\nChính phủ ban hành Quy chế làm việc của Chính phủ;"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 4,
+          "score": 0.063636,
+          "unit_text": "CHÍNH PHỦ"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 5,
+          "score": 0.061397,
+          "unit_text": "QUYẾT NGHỊ;"
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p3_b2",
+          "rank": 1,
+          "score": 0.081283,
+          "unit_text": "TM. CHÍNH PHỦ\nKT. THỦ TƯỚNG\nTHỦ TƯỚNG\nUb\nPhan Văn Giang"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 2,
+          "score": 0.070833,
+          "unit_text": "CHÍNH PHỦ\nSố: 325/NQ-CP"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.065846,
+          "unit_text": "NGHỊ QUYẾT\nVề việc miễn thị thực cho công dân nước Cộng hòa nhân dân Trung Hoa\nmang hộ chiếu phổ thông có giá trị của nước Cộng hòa nhân dân Trung Hoa Tháng\nđi du lịch theo đoàn đến Việt Nam trong Năm hợp tác du lịch thuy\nViệt Nam - Trung Quốc 2026 - 2027"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 4,
+          "score": 0.065417,
+          "unit_text": "1. Bộ Văn hóa, Thể thao và Du lịch: Chủ trì xây dựng văn bản hướng dẫn\nquy trình, cách thức triển khai và thực hiện chương trình miễn thị thực cho công\ndân Trung Quốc mang hộ chiếu phố thông đi du lịch theo đoàn đến Việt Nam\ntheo chương trình du lịch trọn gói với thời gian không quá 30 ngày do doanh\nnghiệp lữ hành quốc tế của Việt Nam tổ chức trong Năm hợp tác du lịch Việt Nam Thuy\n- Trung Quốc 2026 - 2027, bao gồm việc lựa chọn, quản lý doanh nghiệp lữ\nhành quốc tế của Việt Nam (tiêu chí, nguyên tắc lựa chọn và quản lý doanh\nnghiệp lữ hành), phối hợp với địa phương thực hiện và quản lý khách du lịch thuy\nhiệu quả, chủ trì phối hợp với Bộ Ngoại giao đấy mạnh công tác tuyên truyền\nđể chính sách đạt hiệu quả cao nhất."
+        },
+        {
+          "unit_id": "p3_b3",
+          "rank": 5,
+          "score": 0.062605,
+          "unit_text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- Tỉnh ủy, Thành ủy, HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- VPCP: BTCN, các PCN, Trợ lý, Thư ká TTg Nghi thu ká Táng thu ký TTg\ncác Vụ, Cục, đơn vị trực thuộc, Công báo;\nLưu: VT, QHQT (2). HH"
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.088636,
+          "unit_text": "CHÍNH PHỦ\nSố: 325/NQ-CP"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 2,
+          "score": 0.074123,
+          "unit_text": "QUYẾT NGHỊ;"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 3,
+          "score": 0.073077,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài nhiệu\ntại Việt Nam ngày 16 tháng 6 năm 2014; Luật sửa đổi, bổ sung một số điều của the thanh\nLuật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của ngoài tại Việt Nam Nam\nngày 25 tháng 11 năm 2019;\nCăn cứ Luật sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh\ncủa công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, cư trú của người nhiệu\nnước ngoài tại Việt Nam ngày 24 tháng 6 năm 2023;\nCăn cứ Luật Tương trợ tư pháp về hình sự ngày 26 tháng 11 năm 2025;\nCăn cứ Luật sửa đổi, bổ sung một số điều của 10 Luật có liên quan đến an tháng\nninh, trật tự ngày 10 tháng 12 năm 2025;\nCăn cứ Nghị định số 191/2026/NĐ-CP ngày 29 tháng 5 năm 2026 của\nChính phủ ban hành Quy chế làm việc của Chính phủ;"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 4,
+          "score": 0.068449,
+          "unit_text": "Theo đề nghị của Bộ trưởng Bộ Ngoại giao tại các Tờ trình số 3457/TTr-\nBNG-LS ngày 19 tháng 8 năm 2026 và số 4131/TTr-BNG-LS ngày 25 tháng 9\nnăm 2026;"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 5,
+          "score": 0.068132,
+          "unit_text": "NGHỊ QUYẾT\nVề việc miễn thị thực cho công dân nước Cộng hòa nhân dân Trung Hoa\nmang hộ chiếu phổ thông có giá trị của nước Cộng hòa nhân dân Trung Hoa Tháng\nđi du lịch theo đoàn đến Việt Nam trong Năm hợp tác du lịch thuy\nViệt Nam - Trung Quốc 2026 - 2027"
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [
+        {
+          "unit_id": "p1_b9",
+          "rank": 1,
+          "score": 1.0,
+          "unit_text": "Điều 1. Thí điểm áp dụng miễn thị thực cho công dân nước Cộng hòa nhang\nnhân dân Trung Hoa mang hộ chiếu phổ thông có giá trị của nước Cộng hòa nhang"
+        },
+        {
+          "unit_id": "p2_b2",
+          "rank": 2,
+          "score": 1.0,
+          "unit_text": "Điều 2. Chính sách miễn thị thực khi nhập cảnh Việt Nam cho công dân\nTrung Quốc mang hộ chiếu phố thông nêu tại Điều 1 được thực hiện kể từ ngày\nNghị quyết này được ký ban hành đến hết ngày 31 tháng 12 năm 2027."
+        },
+        {
+          "unit_id": "p2_b3",
+          "rank": 3,
+          "score": 1.0,
+          "unit_text": "Điều 3. Tổ chức thực hiện"
+        },
+        {
+          "unit_id": "p2_b6",
+          "rank": 4,
+          "score": 1.0,
+          "unit_text": "Điều 4. Nghị quyết này có hiệu lực kể từ ngày ký ban hành"
+        },
+        {
+          "unit_id": "p3_b2",
+          "rank": 5,
+          "score": 1.0,
+          "unit_text": "TM. CHÍNH PHỦ\nKT. THỦ TƯỚNG\nTHỦ TƯỚNG\nUb\nPhan Văn Giang"
+        },
+        {
+          "unit_id": "p3_b3",
+          "rank": 6,
+          "score": 1.0,
+          "unit_text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- Tỉnh ủy, Thành ủy, HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Văn phòng Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- VPCP: BTCN, các PCN, Trợ lý, Thư ká TTg Nghi thu ká Táng thu ký TTg\ncác Vụ, Cục, đơn vị trực thuộc, Công báo;\nLưu: VT, QHQT (2). HH"
+        }
+      ],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

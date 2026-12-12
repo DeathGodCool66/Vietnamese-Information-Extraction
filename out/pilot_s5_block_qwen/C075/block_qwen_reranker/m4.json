@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "document_id": "0025",
+    "schema_id": "S5",
+    "status": "ok",
+    "fields": [
+      {
+        "field_id": "document_number",
+        "value": "2030/QĐ-TTg",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "issue_date",
+        "value": null,
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "signer_name",
+        "value": "Phạm Thị Thanh Trà",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "first_referenced_document_number",
+        "value": "23/2023/QĐ-TTg",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "article_count",
+        "value": 3,
+        "status": "ok",
+        "messages": []
+      }
+    ]
+  },
+  "final": {
+    "document_number": "2030/QĐ-TTg",
+    "issue_date": null,
+    "signer_name": "Phạm Thị Thanh Trà",
+    "first_referenced_document_number": "23/2023/QĐ-TTg",
+    "article_count": 3
+  }
+}

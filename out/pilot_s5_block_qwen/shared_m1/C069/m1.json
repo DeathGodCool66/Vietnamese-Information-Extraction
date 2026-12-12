@@ -1,0 +1,2021 @@
+{
+  "document_id": "0023",
+  "total_pages": 4,
+  "lines": {
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "VĂN PHÒNG CHÍNH PHỦ",
+      "bbox": [
+        0.15696650442567694,
+        0.06799762209350876,
+        0.4208096367375167,
+        0.08508906964734728
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4586378256618114,
+        0.06799762209350876,
+        0.9141782208182022,
+        0.08508906964734728
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5441892088896143,
+        0.08580285296587366,
+        0.8320669405038684,
+        0.10420903004263472
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Số: 10790/VPCP-CN",
+      "bbox": [
+        0.20247587350451815,
+        0.12223990796014418,
+        0.3899370313179514,
+        0.1393313555139827
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "Hà Nội, ngày 22 tháng 10 năm 2026",
+      "bbox": [
+        0.5286033810617647,
+        0.1208741104234709,
+        0.8476476936019652,
+        0.13796555797730942
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "V/v tập trung triển khai ngay các",
+      "bbox": [
+        0.16633410954485928,
+        0.13994299374396899,
+        0.4262686363042681,
+        0.15571971177488494
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "giải pháp bảo đảm cung ứng điện",
+      "bbox": [
+        0.16461243058641117,
+        0.15633135000487122,
+        0.4279734892016927,
+        0.17210806803578718
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "giai đoạn 2027 – 2030",
+      "bbox": [
+        0.20784414305447882,
+        0.17271970626577346,
+        0.38475519401153185,
+        0.18849642429668942
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "Kính gửi:",
+      "bbox": [
+        0.25477957526869927,
+        0.2311995227659683,
+        0.34526749156825964,
+        0.24960569984272937
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "- Đồng chí Bộ trưởng Bộ Công Thương;",
+      "bbox": [
+        0.3662551385483238,
+        0.2503194741002171,
+        0.7464785476307984,
+        0.26872565117697816
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "- Đồng chí Bí thư Thành ủy, Tỉnh ủy các tỉnh, thành phố;",
+      "bbox": [
+        0.3662551385483238,
+        0.27300237080263695,
+        0.8605289980310049,
+        0.291408547879398
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "- Đồng chí Chủ tịch Ủy ban nhân dân các tỉnh, thành phố.",
+      "bbox": [
+        0.3662551385483238,
+        0.2956852493829795,
+        0.8606700652661506,
+        0.3140914083376633
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "Bảo đảm vững chắc an ninh năng lượng quốc gia, cung ứng đủ điện là yếu",
+      "bbox": [
+        0.2024019567337768,
+        0.35031707836160186,
+        0.9047417864730054,
+        0.36872323731628565
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "tố nền tảng và quyết định thực hiện thành công nhiệm vụ phát triển kinh tế xã hội,",
+      "bbox": [
+        0.1428571538414064,
+        0.37050710211457094,
+        0.9047853573850235,
+        0.3889132610692547
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "là nhiệm vụ chính trị đặc biệt quan trọng của cả hệ thống chính trị. Ngày 12 tháng",
+      "bbox": [
+        0.1428571538414064,
+        0.3906971258675401,
+        0.9047853573850235,
+        0.40910328482222386
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "10 năm 2026, Thủ tướng Chính phủ đã họp và có chỉ đạo về các giải pháp bảo",
+      "bbox": [
+        0.1428571538414064,
+        0.4108871496205092,
+        0.9047385058396299,
+        0.429293308575193
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "đảm cung ứng điện giai đoạn 2026-2030 và điều chỉnh Quy hoạch điện VIII",
+      "bbox": [
+        0.1428571538414064,
+        0.43107717337347834,
+        0.9042448730364128,
+        0.4494833323281621
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "điều chỉnh (văn bản số 531/TB-VPCP ngày 17 tháng 10 năm 2026). Thực hiện",
+      "bbox": [
+        0.1428571538414064,
+        0.4512671971264475,
+        0.9047855624246095,
+        0.46967335608113125
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "các kết luận của Trung ương, Nghị quyết của Bộ Chính trị và chỉ đạo của lãnh đạo",
+      "bbox": [
+        0.1428571538414064,
+        0.47145722087941655,
+        0.9047853573850235,
+        0.48986337983410033
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "Chủ chốt, Thủ tướng Chính phủ yêu cầu:",
+      "bbox": [
+        0.1428571538414064,
+        0.4916472446323857,
+        0.5285832359224434,
+        0.5100534035870695
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "1. Bộ Công Thương tập trung triển khai ngay, có kết quả cụ thể các chỉ đạo",
+      "bbox": [
+        0.2024019567337768,
+        0.5189632316100059,
+        0.9047654685451847,
+        0.5373693905646897
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "của Thủ tướng Chính phủ về bảo đảm cung ứng điện cho năm 2027 và các năm",
+      "bbox": [
+        0.1428571538414064,
+        0.5391532553629751,
+        0.9047385058396299,
+        0.5575594143176589
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "tiếp theo; chỉ đạo, giao nhiệm vụ hoặc đề xuất cấp có thẩm quyền giao nhiệm vụ",
+      "bbox": [
+        0.1428571538414064,
+        0.5593432791159442,
+        0.9047385058396299,
+        0.577749438070628
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "cho các cơ quan, đơn vị và địa phương triển khai đồng bộ, quyết liệt các giải pháp",
+      "bbox": [
+        0.1428571538414064,
+        0.5795333028689132,
+        0.9047619828722232,
+        0.5979394618235971
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "hiệu quả, khả thi để bảo đảm cung ứng đủ điện cho phát triển kinh tế xã hội và",
+      "bbox": [
+        0.1428571538414064,
+        0.5997233266218824,
+        0.9047618803524302,
+        0.6181294855765662
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "phục vụ cuộc sống của nhân dân, không để xảy ra thiếu điện trong bất cứ tình",
+      "bbox": [
+        0.1428571538414064,
+        0.6199133503748515,
+        0.9047383008000439,
+        0.6383195093295353
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "huống nào, trong đó cần xác định rõ nhiệm vụ, trách nhiệm cụ thể của từng bộ, cơ",
+      "bbox": [
+        0.1428571538414064,
+        0.6401033741278207,
+        0.9047854599048165,
+        0.6585095330825045
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "quan và địa phương liên quan, thời hạn hoàn thành để theo dõi, đôn đốc và giám",
+      "bbox": [
+        0.1428571538414064,
+        0.6602933978807898,
+        0.9047619828722232,
+        0.6786995568354736
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "sát thực hiện. Cụ thể:",
+      "bbox": [
+        0.1428571538414064,
+        0.6804834216337589,
+        0.34304529816549034,
+        0.6988895805884427
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "a) Tập trung thực hiện các giải pháp cấp bách trước mắt để bảo đảm cung",
+      "bbox": [
+        0.2024019567337768,
+        0.707799263634761,
+        0.9047418889927984,
+        0.7262054225894448
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "ứng đủ điện năm 2027:",
+      "bbox": [
+        0.1428571538414064,
+        0.72798928738773,
+        0.3606819575621367,
+        0.746395446342414
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "- Chỉ đạo, đôn đốc các bộ, cơ quan và địa phương tập trung phát triển điện",
+      "bbox": [
+        0.2024019567337768,
+        0.7553052018770413,
+        0.9047418889927984,
+        0.7737113608317251
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "mặt trời mái nhà tự sản tự tiêu tại các hộ gia đình, cơ quan, công sở, cơ sở sản",
+      "bbox": [
+        0.1428571538414064,
+        0.7754952256300104,
+        0.9047386083594229,
+        0.7939013845846942
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "xuất kinh doanh, bảo đảm thực hiện đúng chỉ đạo của Thủ tướng Chính phủ tại",
+      "bbox": [
+        0.1428571538414064,
+        0.7956852493829795,
+        0.9047385058396299,
+        0.8140914083376632
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "Chỉ thị 10/CT-TTg ngày 30 tháng 3 năm 2026, khuyến khích lắp đặt hệ thống lưu",
+      "bbox": [
+        0.1428571538414064,
+        0.8158752731359487,
+        0.9047618803524302,
+        0.8342814320906324
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "trữ năng lượng (BESS) nhằm giảm phụ tải giờ cao điểm và tăng khả năng tự chủ",
+      "bbox": [
+        0.1428571538414064,
+        0.8360652968889177,
+        0.9047621879118092,
+        0.8544714558436015
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "nguồn điện tại chỗ, trong đó, đề xuất Chính phủ, Thủ tướng Chính phủ giao chỉ",
+      "bbox": [
+        0.1428571538414064,
+        0.8562553206418869,
+        0.9047620853920162,
+        0.8746614795965707
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p1_l44": {
+      "id": "p1_l44",
+      "page": 1,
+      "text": "tiêu cho từng địa phương, đặc biệt là các tỉnh miền Bắc (trong đó nêu rõ số lượng,",
+      "bbox": [
+        0.1428571538414064,
+        0.876445344394856,
+        0.9047618803524302,
+        0.8948515033495398
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p1_l45": {
+      "id": "p1_l45",
+      "page": 1,
+      "text": "mốc thời gian vận hành), kết quả triển khai nhiệm vụ được giao này sẽ là chỉ tiêu",
+      "bbox": [
+        0.1428571538414064,
+        0.8966353681478251,
+        0.9047853573850235,
+        0.9150415271025089
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "quan trọng để đánh giá mức độ hoàn thành nhiệm vụ của lãnh đạo các bộ, ngành",
+      "bbox": [
+        0.1428571538414064,
+        0.06911876252597982,
+        0.9047386083594229,
+        0.08752493960274087
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "và địa phương, hoàn thành trước ngày 30 tháng 10 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.08930878627894893,
+        0.7228690082050692,
+        0.10771496335570999
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "- Hướng dẫn và đôn đốc các địa phương khẩn trương ban hành chính sách",
+      "bbox": [
+        0.2024019567337768,
+        0.11662470076826009,
+        0.9047417864730054,
+        0.13503087784502116
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "hỗ trợ cho hộ gia đình lắp đặt điện mặt trời tự sản xuất, tự tiêu thụ theo khoản 2",
+      "bbox": [
+        0.1428571538414064,
+        0.13681472452122923,
+        0.9047619828722232,
+        0.15522090159799026
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "Điều 22 Luật Điện lực, hoàn thành trong tháng 12 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.15700474827419833,
+        0.7179071527444446,
+        0.1754109253509594
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "- Chỉ đạo các chủ đầu tư tập trung triển khai bảo đảm tiến độ, hoàn thành",
+      "bbox": [
+        0.2024019567337768,
+        0.1843206627635095,
+        0.9044131080166993,
+        0.20272683984027057
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "và đưa vào vận hành thương mại các nhà máy nhiệt điện Na Dương 2, nhà máy",
+      "bbox": [
+        0.1428571538414064,
+        0.20451068651647863,
+        0.9044330993763311,
+        0.22291686359323967
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "nhiệt điện Quảng Trạch I trong năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.22470071026944774,
+        0.55299237847355,
+        0.2431068873462088
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "- Khẩn trương rà soát, đôn đốc và đề xuất Thủ tướng Chính phủ giao",
+      "bbox": [
+        0.2024019567337768,
+        0.2520166247587589,
+        0.9044129029771133,
+        0.27042280183552
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "nhiệm vụ cụ thể cho các địa phương, tập đoàn triển khai ngay các dự án điện",
+      "bbox": [
+        0.1428571538414064,
+        0.27220664851172804,
+        0.9044095198239448,
+        0.2906128255884891
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "mặt trời tập trung, điện mặt trời trên hồ thủy điện và các lưới điện đồng bộ giải",
+      "bbox": [
+        0.1428571538414064,
+        0.2923966722646972,
+        0.9044565764089244,
+        0.31080283121938096
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "tỏa công suất, đã có trong Quy hoạch điện VIII điều chỉnh, đủ điều kiện, nhất",
+      "bbox": [
+        0.1428571538414064,
+        0.31258669601766625,
+        0.9044096223437378,
+        0.33099285497235004
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "là các dự án tại khu vực miền Bắc như tại Hồ thủy điện Lai Châu, Sơn La,…và",
+      "bbox": [
+        0.1428571538414064,
+        0.3327767197706354,
+        0.9044565764089244,
+        0.35118287872531917
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "các khu vực có điều kiện thuận lợi về đấu nối, giải tỏa công suất; Tập đoàn",
+      "bbox": [
+        0.1428571538414064,
+        0.3529667435236045,
+        0.9044330993763311,
+        0.3713729024782883
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "Điện lực tiếp tục nghiên cứu, triển khai đầu tư BESS tại các trạm biến áp và vị",
+      "bbox": [
+        0.1428571538414064,
+        0.37315676727657365,
+        0.9044565764089244,
+        0.39156292623125744
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "trí phù hợp trong hệ thống bảo đảm đưa vào vận hành trong năm 2027.",
+      "bbox": [
+        0.1428571538414064,
+        0.39334679102954273,
+        0.8308762756281541,
+        0.41175294998422657
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "- Chủ trì, phối hợp với Bộ Tài chính, Bộ Tư pháp và các bộ, cơ quan liên",
+      "bbox": [
+        0.2024019567337768,
+        0.42066270551885393,
+        0.9044362774899136,
+        0.4390688644735377
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "quan nghiên cứu, ban hành cơ chế, chính sách, hướng dẫn phát triển nhanh hệ",
+      "bbox": [
+        0.1428571538414064,
+        0.44085272927182306,
+        0.9044096223437378,
+        0.45925888822650685
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "thống lưu trữ năng lượng (BESS); khuyến khích lắp đặt điện mặt trời mái nhà",
+      "bbox": [
+        0.1428571538414064,
+        0.46104275302479214,
+        0.9044096223437378,
+        0.4794489119794759
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "tự sản xuất, tự tiêu thụ tại các khu công nghiệp, cụm công nghiệp kết hợp BESS",
+      "bbox": [
+        0.1428571538414064,
+        0.4812327767777613,
+        0.9044329968565381,
+        0.49963893573244506
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "đặc biệt là các tỉnh miền Bắc, hoàn thành trong tháng 12 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.5014228005307304,
+        0.7782480987191792,
+        0.5198289594854142
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "- Chỉ đạo các bộ, cơ quan và địa phương đẩy mạnh việc sử dụng điện tiết",
+      "bbox": [
+        0.2024019567337768,
+        0.5287387150200415,
+        0.9047653660253917,
+        0.5471448739747253
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "kiệm, hằng năm tiết kiệm điện tối thiểu đạt 3% tổng điện năng tiêu thụ toàn quốc;",
+      "bbox": [
+        0.1428571538414064,
+        0.5489287387730107,
+        0.9047853573850235,
+        0.5673348977276945
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "trong các tháng cao điểm nắng nóng (tháng 4, 5, 6, 7), tiết kiệm điện tối thiểu đạt",
+      "bbox": [
+        0.1428571538414064,
+        0.5691187625259798,
+        0.9047854599048165,
+        0.5875249214806636
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "10% điện năng tiêu thụ.",
+      "bbox": [
+        0.1428571538414064,
+        0.5893087862789489,
+        0.3668665665936794,
+        0.6077149452336327
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "- Triển khai đồng bộ các chương trình quản lý nhu cầu điện, dịch chuyển",
+      "bbox": [
+        0.2024019567337768,
+        0.6166247007682601,
+        0.9047652635055987,
+        0.6350308597229439
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "phụ tải và điều chỉnh phụ tải; tiết giảm tối thiểu 3.000 MW công suất phụ tải vào",
+      "bbox": [
+        0.1428571538414064,
+        0.6368147245212292,
+        0.9047384033198369,
+        0.655220883475913
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "các khung giờ cao điểm của hệ thống điện; giảm tổn thất điện năng trên toàn hệ",
+      "bbox": [
+        0.1428571538414064,
+        0.6570047482741983,
+        0.9047385058396299,
+        0.6754109072288821
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "thống dưới 6%.",
+      "bbox": [
+        0.1428571538414064,
+        0.6771947720271675,
+        0.2888889099624019,
+        0.6956009309818513
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p2_l31": {
+      "id": "p2_l31",
+      "page": 2,
+      "text": "- Chủ động phối hợp với Bộ Nông nghiệp và Môi trường khẩn trương thực",
+      "bbox": [
+        0.2024019567337768,
+        0.7045106865164786,
+        0.904788945577778,
+        0.7229168454711624
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p2_l32": {
+      "id": "p2_l32",
+      "page": 2,
+      "text": "hiện ý kiến chỉ đạo của Phó Thủ tướng Thường trực Chính phủ tại văn bản số",
+      "bbox": [
+        0.1428571538414064,
+        0.7247007102694477,
+        0.9047384033198369,
+        0.7431068692241315
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p2_l33": {
+      "id": "p2_l33",
+      "page": 2,
+      "text": "9678/VPCP-CN ngày 23 tháng 9 năm 2026 của Văn phòng Chính phủ về việc áp",
+      "bbox": [
+        0.1428571538414064,
+        0.7448907340224169,
+        0.9047855624246095,
+        0.7632968929771007
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p2_l34": {
+      "id": "p2_l34",
+      "page": 2,
+      "text": "dụng cơ chế đặc thù miễn trừ tạm thời việc áp dụng quy định về nhiệt độ nước",
+      "bbox": [
+        0.1428571538414064,
+        0.765080757775386,
+        0.9047620853920162,
+        0.7834869167300698
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p2_l35": {
+      "id": "p2_l35",
+      "page": 2,
+      "text": "làm mát thải, báo cáo Thủ tướng Chính phủ xem xét, quyết định để chủ động huy",
+      "bbox": [
+        0.1428571538414064,
+        0.785270781528355,
+        0.9047853573850235,
+        0.803676940483039
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p2_l36": {
+      "id": "p2_l36",
+      "page": 2,
+      "text": "động các nhà máy điện nhằm bảo đảm an ninh cung cấp điện trong tình huống",
+      "bbox": [
+        0.1428571538414064,
+        0.8054608052813242,
+        0.9047385058396299,
+        0.823866964236008
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p2_l37": {
+      "id": "p2_l37",
+      "page": 2,
+      "text": "khẩn cấp theo quy định tại khoản 3 Điều 53 Luật Điện lực.",
+      "bbox": [
+        0.1428571538414064,
+        0.8256508290342933,
+        0.6956614341247793,
+        0.8440569879889771
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p2_l38": {
+      "id": "p2_l38",
+      "page": 2,
+      "text": "b) Về các giải pháp bảo đảm cung ứng điện thời gian 2028-2030 và các năm",
+      "bbox": [
+        0.2024019567337768,
+        0.8529667435236045,
+        0.9047653660253917,
+        0.8713729024782882
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p2_l39": {
+      "id": "p2_l39",
+      "page": 2,
+      "text": "tiếp theo:",
+      "bbox": [
+        0.1428571538414064,
+        0.8731567672765737,
+        0.2310170506818899,
+        0.8915629262312574
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p3_l2": {
+      "id": "p3_l2",
+      "page": 3,
+      "text": "- Trực tiếp làm việc với lãnh đạo Bộ Tài chính, Chủ tịch, Tổng Giám đốc",
+      "bbox": [
+        0.2024019567337768,
+        0.06911876252597982,
+        0.9047653660253917,
+        0.08752493960274087
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p3_l3": {
+      "id": "p3_l3",
+      "page": 3,
+      "text": "các Tập đoàn: Điện lực Việt Nam (EVN), Công nghiệp – Năng lượng Quốc gia",
+      "bbox": [
+        0.1428571538414064,
+        0.08930878627894893,
+        0.9047385058396299,
+        0.10771496335570999
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p3_l4": {
+      "id": "p3_l4",
+      "page": 3,
+      "text": "Việt Nam (PVN), Công nghiệp Than – Khoáng sản Việt Nam (TKV) rà soát các",
+      "bbox": [
+        0.1428571538414064,
+        0.10949881003191805,
+        0.9047618803524302,
+        0.12790498710867912
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p3_l5": {
+      "id": "p3_l5",
+      "page": 3,
+      "text": "dự án nguồn điện, lưới truyền tải điện đã, đang và cần phải triển khai đầu tư trong",
+      "bbox": [
+        0.1428571538414064,
+        0.1296888337848872,
+        0.9047854599048165,
+        0.14809501086164822
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p3_l6": {
+      "id": "p3_l6",
+      "page": 3,
+      "text": "thời gian tới để thống nhất danh mục các dự án giao cho các tập đoàn nhà nước",
+      "bbox": [
+        0.1428571538414064,
+        0.1498788575378563,
+        0.9047620853920162,
+        0.16828503461461736
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p3_l7": {
+      "id": "p3_l7",
+      "page": 3,
+      "text": "phải đảm nhận để bảo đảm mục tiêu cung ứng đủ điện. Mỗi dự án cần đánh giá",
+      "bbox": [
+        0.1428571538414064,
+        0.17006888129082542,
+        0.9047386083594229,
+        0.18847505836758646
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p3_l8": {
+      "id": "p3_l8",
+      "page": 3,
+      "text": "tiến độ triển khai, thời gian đưa vào vận hành thương mại, khả năng thu xếp vốn",
+      "bbox": [
+        0.1428571538414064,
+        0.19025890504379453,
+        0.9047384033198369,
+        0.2086650821205556
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p3_l9": {
+      "id": "p3_l9",
+      "page": 3,
+      "text": "và các vướng mắc cần tháo gỡ và thẩm quyền xử lý. Trường hợp cần thiết, có thể",
+      "bbox": [
+        0.1428571538414064,
+        0.21044892879676366,
+        0.9047853573850235,
+        0.22885510587352473
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p3_l10": {
+      "id": "p3_l10",
+      "page": 3,
+      "text": "nghiên cứu phương án đề xuất sử dụng ngân sách nhà nước đầu tư một số dự án,",
+      "bbox": [
+        0.1428571538414064,
+        0.23063895254973277,
+        0.9047386083594229,
+        0.24904512962649383
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p3_l11": {
+      "id": "p3_l11",
+      "page": 3,
+      "text": "công trình điện lực khẩn cấp; báo cáo Thủ tướng Chính phủ xem xét, chỉ đạo trước",
+      "bbox": [
+        0.1428571538414064,
+        0.2508289763027019,
+        0.9047618803524302,
+        0.26923515337946297
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p3_l12": {
+      "id": "p3_l12",
+      "page": 3,
+      "text": "ngày 30 tháng 10 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.27101900005567103,
+        0.41062906247494674,
+        0.2894251771324321
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p3_l13": {
+      "id": "p3_l13",
+      "page": 3,
+      "text": "- Trực tiếp làm việc với các địa phương xây dựng kế hoạch chi tiết, đường",
+      "bbox": [
+        0.2024019567337768,
+        0.2983349145449822,
+        0.9047418889927984,
+        0.31674107349966596
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p3_l14": {
+      "id": "p3_l14",
+      "page": 3,
+      "text": "găng tiến độ triển khai các công trình, dự án thuộc phạm vi quản lý, bảo đảm hoàn",
+      "bbox": [
+        0.1428571538414064,
+        0.3185249382979513,
+        0.9047855624246095,
+        0.3369310972526351
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p3_l15": {
+      "id": "p3_l15",
+      "page": 3,
+      "text": "thành theo đúng Quy hoạch điện VIII điều chỉnh, trong đó xác định rõ các mốc",
+      "bbox": [
+        0.1428571538414064,
+        0.33871496205092044,
+        0.9050909688879083,
+        0.3571211210056042
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p3_l16": {
+      "id": "p3_l16",
+      "page": 3,
+      "text": "tiến độ, thời điểm đưa vào vận hành và cam kết bằng văn bản, đồng gửi Bộ Công",
+      "bbox": [
+        0.1428571538414064,
+        0.3589049858038896,
+        0.9047619828722232,
+        0.37731114475857336
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p3_l17": {
+      "id": "p3_l17",
+      "page": 3,
+      "text": "Thương để tổng hợp, theo dõi, giám sát; rà soát cụ thể tính khả thi từng dự án,",
+      "bbox": [
+        0.1428571538414064,
+        0.37909500955685865,
+        0.9047619828722232,
+        0.39750116851154244
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p3_l18": {
+      "id": "p3_l18",
+      "page": 3,
+      "text": "trường hợp không thể hoàn thành theo đúng tiến độ yêu cầu, Bộ Công Thương",
+      "bbox": [
+        0.1428571538414064,
+        0.3992850333098278,
+        0.9047386083594229,
+        0.41769119226451157
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p3_l19": {
+      "id": "p3_l19",
+      "page": 3,
+      "text": "chủ trì phối hợp với Ủy ban nhân dân tỉnh, thành phố có dự án xem xét, quyết",
+      "bbox": [
+        0.1428571538414064,
+        0.4194750570627969,
+        0.9047384033198369,
+        0.4378812160174807
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p3_l20": {
+      "id": "p3_l20",
+      "page": 3,
+      "text": "định phương án thay thế. Trường hợp vượt thẩm quyền, báo cáo Thủ tướng Chính",
+      "bbox": [
+        0.1428571538414064,
+        0.43966508081576605,
+        0.9047619828722232,
+        0.45807123977044983
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p3_l21": {
+      "id": "p3_l21",
+      "page": 3,
+      "text": "phủ xem xét theo quy định.",
+      "bbox": [
+        0.1428571538414064,
+        0.45985510456873513,
+        0.40018813919809426,
+        0.47826126352341897
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p3_l22": {
+      "id": "p3_l22",
+      "page": 3,
+      "text": "- Chủ trì, phối hợp với các bộ, cơ quan liên quan, rà soát, tổng hợp, trao đổi",
+      "bbox": [
+        0.2024019567337768,
+        0.48717101905804633,
+        0.9047652635055987,
+        0.50557717801273
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p3_l23": {
+      "id": "p3_l23",
+      "page": 3,
+      "text": "thống nhất với các địa phương để hoàn thiện việc điều chỉnh Quy hoạch điện VIII",
+      "bbox": [
+        0.1428571538414064,
+        0.5073610428110155,
+        0.9047617778326372,
+        0.5257672017656992
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p3_l24": {
+      "id": "p3_l24",
+      "page": 3,
+      "text": "điều chỉnh, báo cáo cấp thẩm quyền xem xét, quyết định.",
+      "bbox": [
+        0.1428571538414064,
+        0.5275510665639845,
+        0.6789888452314046,
+        0.5459572255186683
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p3_l25": {
+      "id": "p3_l25",
+      "page": 3,
+      "text": "- Chủ trì, phối hợp với các bộ, cơ quan và địa phương khẩn trương đề xuất",
+      "bbox": [
+        0.19047620085021716,
+        0.5548669810532957,
+        0.9047386083594229,
+        0.5732731400079795
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p3_l26": {
+      "id": "p3_l26",
+      "page": 3,
+      "text": "các dự án, công trình điện lực khẩn cấp theo phân cấp quy mô công suất theo quy",
+      "bbox": [
+        0.1428571538414064,
+        0.5750570048062649,
+        0.9047854599048165,
+        0.5934631637609487
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p3_l27": {
+      "id": "p3_l27",
+      "page": 3,
+      "text": "định pháp luật về điện lực, trình Thủ tướng Chính phủ phê duyệt theo quy định.",
+      "bbox": [
+        0.1428571538414064,
+        0.595247028559234,
+        0.8920399942014805,
+        0.6136531875139177
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p3_l28": {
+      "id": "p3_l28",
+      "page": 3,
+      "text": "- Theo dõi, đôn đốc các địa phương triển khai nhanh các thủ tục đầu tư dự",
+      "bbox": [
+        0.19047620085021716,
+        0.6225629430485451,
+        0.9047618803524302,
+        0.6409691020032289
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p3_l29": {
+      "id": "p3_l29",
+      "page": 3,
+      "text": "án, lựa chọn nhà đầu tư; kiểm tra, đôn đốc các nhà đầu tư đã được cấp giấy chứng",
+      "bbox": [
+        0.1428571538414064,
+        0.6427529668015143,
+        0.9047854599048165,
+        0.6611591257561981
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p3_l30": {
+      "id": "p3_l30",
+      "page": 3,
+      "text": "nhận đầu tư thực hiện các dự án đúng tiến độ cam kết; không được buông lỏng",
+      "bbox": [
+        0.1428571538414064,
+        0.6629429905544834,
+        0.9047619828722232,
+        0.6813491495091671
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p3_l31": {
+      "id": "p3_l31",
+      "page": 3,
+      "text": "quản lý sau khi cấp phép, phối hợp xử lý nghiêm đối với các nhà đầu tư chây ỳ,",
+      "bbox": [
+        0.1428571538414064,
+        0.6831330143074525,
+        0.9047386083594229,
+        0.7015391732621363
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p3_l32": {
+      "id": "p3_l32",
+      "page": 3,
+      "text": "vi phạm; chịu trách nhiệm trước Chính phủ, Thủ tướng Chính phủ nếu dự án có",
+      "bbox": [
+        0.1428571538414064,
+        0.7033230380604216,
+        0.9047386083594229,
+        0.7217291970151054
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p3_l33": {
+      "id": "p3_l33",
+      "page": 3,
+      "text": "trong quy hoạch không được triển khai hoặc triển khai mà không đưa vào vận",
+      "bbox": [
+        0.1428571538414064,
+        0.7235130618133907,
+        0.9047619828722232,
+        0.7419192207680745
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p3_l34": {
+      "id": "p3_l34",
+      "page": 3,
+      "text": "hành khai thác đúng tiến độ.",
+      "bbox": [
+        0.1428571538414064,
+        0.7437030855663599,
+        0.40931217010412113,
+        0.7621092445210437
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p3_l35": {
+      "id": "p3_l35",
+      "page": 3,
+      "text": "Việc đảm bảo cung ứng điện giai đoạn 2027-2030 phục vụ phát triển kinh tế là",
+      "bbox": [
+        0.19047620085021716,
+        0.771019000055671,
+        0.9051142408809156,
+        0.7894251590103548
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p3_l36": {
+      "id": "p3_l36",
+      "page": 3,
+      "text": "nhiệm vụ chính trị hàng đầu, yêu cầu Bộ Công Thương chủ động thực hiện nhiệm",
+      "bbox": [
+        0.1428571538414064,
+        0.7912090238086401,
+        0.9050910714077013,
+        0.8096151827633239
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p3_l37": {
+      "id": "p3_l37",
+      "page": 3,
+      "text": "vụ được giao, không trông chờ, ỷ lại, không đùn đẩy trách nhiệm lên cấp trên; kịp",
+      "bbox": [
+        0.1428571538414064,
+        0.8113990475616093,
+        0.905067594375108,
+        0.8298052065162931
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p3_l38": {
+      "id": "p3_l38",
+      "page": 3,
+      "text": "thời báo cáo cấp thẩm quyền những vấn đề vượt thẩm quyền. Bộ Công Thương là",
+      "bbox": [
+        0.1428571538414064,
+        0.8315890713145784,
+        0.9050909688879083,
+        0.8499952302692622
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p3_l39": {
+      "id": "p3_l39",
+      "page": 3,
+      "text": "cơ quan thực hiện chức năng quản lý nhà nước về năng lượng, điện, chịu trách nhiệm",
+      "bbox": [
+        0.1428571538414064,
+        0.8517790950675475,
+        0.9051144459205016,
+        0.8701852540222313
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p3_l40": {
+      "id": "p3_l40",
+      "page": 3,
+      "text": "cuối cùng trước Chính phủ, Thủ tướng Chính phủ nếu để xảy ra thiếu điện trong bất",
+      "bbox": [
+        0.1428571538414064,
+        0.8719691188205166,
+        0.9050907638483223,
+        0.8903752777752004
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p3_l41": {
+      "id": "p3_l41",
+      "page": 3,
+      "text": "cứ tình huống nào.",
+      "bbox": [
+        0.1428571538414064,
+        0.8921591425734857,
+        0.313157010908311,
+        0.9105653015281695
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    },
+    "p4_l2": {
+      "id": "p4_l2",
+      "page": 4,
+      "text": "2. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm chỉ đạo:",
+      "bbox": [
+        0.19047620085021716,
+        0.06911876252597982,
+        0.865702249304762,
+        0.08752493960274087
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p4_l3": {
+      "id": "p4_l3",
+      "page": 4,
+      "text": "- Khẩn trương ban hành chính sách hỗ trợ cho hộ gia đình lắp đặt điện mặt",
+      "bbox": [
+        0.19047620085021716,
+        0.09643467701529097,
+        0.9047620853920162,
+        0.11484085409205204
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p4_l4": {
+      "id": "p4_l4",
+      "page": 4,
+      "text": "trời tự sản xuất, tự tiêu thụ theo khoản 2 Điều 22 Luật Điện lực, hoàn thành trong",
+      "bbox": [
+        0.1428571538414064,
+        0.11662470076826009,
+        0.9047618803524302,
+        0.13503087784502116
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p4_l5": {
+      "id": "p4_l5",
+      "page": 4,
+      "text": "tháng 12 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.13681472452122923,
+        0.3296414247216639,
+        0.15522090159799026
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p4_l6": {
+      "id": "p4_l6",
+      "page": 4,
+      "text": "- Chỉ đạo triển khai nhanh thủ tục đầu tư, lựa chọn nhà đầu tư; kiểm tra, đôn",
+      "bbox": [
+        0.19047620085021716,
+        0.16413063901054037,
+        0.9047618803524302,
+        0.18253681608730143
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p4_l7": {
+      "id": "p4_l7",
+      "page": 4,
+      "text": "đốc các nhà đầu tư đã được cấp giấy chứng nhận đầu tư thực hiện các dự án đúng",
+      "bbox": [
+        0.1428571538414064,
+        0.1843206627635095,
+        0.9047855624246095,
+        0.20272683984027057
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p4_l8": {
+      "id": "p4_l8",
+      "page": 4,
+      "text": "tiến độ cam kết; không được buông lỏng quản lý sau khi cấp phép, xử lý nghiêm",
+      "bbox": [
+        0.1428571538414064,
+        0.20451068651647863,
+        0.9047621879118092,
+        0.22291686359323967
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p4_l9": {
+      "id": "p4_l9",
+      "page": 4,
+      "text": "đối với các nhà đầu tư chây ỳ, vi phạm; chịu trách nhiệm trước Chính phủ,",
+      "bbox": [
+        0.1428571538414064,
+        0.22470071026944774,
+        0.9042450780759987,
+        0.2431068873462088
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p4_l10": {
+      "id": "p4_l10",
+      "page": 4,
+      "text": "Thủ tướng Chính phủ nếu dự án có trong quy hoạch không được triển khai hoặc",
+      "bbox": [
+        0.1428571538414064,
+        0.24489073402241687,
+        0.9047619828722232,
+        0.2632969110991779
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p4_l11": {
+      "id": "p4_l11",
+      "page": 4,
+      "text": "triển khai mà không đưa vào vận hành khai thác đúng tiến độ.",
+      "bbox": [
+        0.1428571538414064,
+        0.265080757775386,
+        0.7243974757986651,
+        0.28348693485214704
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p4_l12": {
+      "id": "p4_l12",
+      "page": 4,
+      "text": "- Chỉ đạo chủ đầu tư xây dựng kế hoạch chi tiết, đường găng tiến độ triển",
+      "bbox": [
+        0.19047620085021716,
+        0.2923966722646972,
+        0.9047385058396299,
+        0.31080283121938096
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p4_l13": {
+      "id": "p4_l13",
+      "page": 4,
+      "text": "khai các công trình, dự án thuộc phạm vi quản lý, bảo đảm hoàn thành theo đúng",
+      "bbox": [
+        0.1428571538414064,
+        0.31258669601766625,
+        0.9047385058396299,
+        0.33099285497235004
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p4_l14": {
+      "id": "p4_l14",
+      "page": 4,
+      "text": "Quy hoạch điện VIII điều chỉnh, trong đó xác định rõ các mốc tiến độ, thời điểm",
+      "bbox": [
+        0.1428571538414064,
+        0.3327767197706354,
+        0.905067594375108,
+        0.35118287872531917
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p4_l15": {
+      "id": "p4_l15",
+      "page": 4,
+      "text": "đưa vào vận hành và cam kết bằng văn bản, đồng gửi Bộ Công Thương để tổng",
+      "bbox": [
+        0.1428571538414064,
+        0.3529667435236045,
+        0.9047619828722232,
+        0.3713729024782883
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p4_l16": {
+      "id": "p4_l16",
+      "page": 4,
+      "text": "hợp, theo dõi, giám sát. Thực hiện nghiêm chế độ báo cáo Bộ Công Thương định",
+      "bbox": [
+        0.1428571538414064,
+        0.37315676727657365,
+        0.9047854599048165,
+        0.39156292623125744
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p4_l17": {
+      "id": "p4_l17",
+      "page": 4,
+      "text": "kỳ hàng quý về tiến độ thực hiện theo cam kết và kết quả thực hiện là một chỉ tiêu",
+      "bbox": [
+        0.1428571538414064,
+        0.39334679102954273,
+        0.9047618803524302,
+        0.41175294998422657
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p4_l18": {
+      "id": "p4_l18",
+      "page": 4,
+      "text": "quan trọng để đánh giá mức độ hoàn thành nhiệm vụ của lãnh đạo các địa phương.",
+      "bbox": [
+        0.1428571538414064,
+        0.41353681478251186,
+        0.9047856649444025,
+        0.43194297373719565
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p4_l19": {
+      "id": "p4_l19",
+      "page": 4,
+      "text": "3. Đề nghị các đồng chí Bí thư Thành ủy, Tỉnh ủy lãnh đạo, chỉ đạo Ủy ban",
+      "bbox": [
+        0.19047620085021716,
+        0.44085272927182306,
+        0.9047620853920162,
+        0.45925888822650685
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p4_l20": {
+      "id": "p4_l20",
+      "page": 4,
+      "text": "nhân dân các tỉnh, thành phố thực hiện nghiêm chỉ đạo của Thủ tướng Chính phủ,",
+      "bbox": [
+        0.1428571538414064,
+        0.46104275302479214,
+        0.9047855624246095,
+        0.4794489119794759
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p4_l21": {
+      "id": "p4_l21",
+      "page": 4,
+      "text": "triển khai ngay các giải pháp bảo đảm cung ứng điện giai đoạn 2027-2030.",
+      "bbox": [
+        0.1428571538414064,
+        0.4812327767777613,
+        0.8465138246915641,
+        0.49963893573244506
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p4_l22": {
+      "id": "p4_l22",
+      "page": 4,
+      "text": "Văn phòng Chính phủ thông báo để các đồng chí Bộ trưởng Bộ Công Thương",
+      "bbox": [
+        0.19047620085021716,
+        0.5085486912670725,
+        0.9050909688879083,
+        0.5269548502217563
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p4_l23": {
+      "id": "p4_l23",
+      "page": 4,
+      "text": "và Bí thư, Chủ tịch UBND các tỉnh, thành phố biết, chỉ đạo thực hiện./.",
+      "bbox": [
+        0.1428571538414064,
+        0.5287387150200415,
+        0.789441312236947,
+        0.5471448739747253
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p4_l24": {
+      "id": "p4_l24",
+      "page": 4,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.16099774928046484,
+        0.5786354264284256,
+        0.24742759898439792,
+        0.5944121444593417
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p4_l25": {
+      "id": "p4_l25",
+      "page": 4,
+      "text": "BỘ TRƯỞNG, CHỦ NHIỆM",
+      "bbox": [
+        0.5914672366220385,
+        0.5751235128298507,
+        0.8672546040101232,
+        0.5922149875668052
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p4_l26": {
+      "id": "p4_l26",
+      "page": 4,
+      "text": "- Như trên;",
+      "bbox": [
+        0.16099774928046484,
+        0.5949738926105997,
+        0.24284875747036103,
+        0.6094358901796318
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p4_l27": {
+      "id": "p4_l27",
+      "page": 4,
+      "text": "- Thường trực Ban Bí thư (để b/c);",
+      "bbox": [
+        0.16099774928046484,
+        0.6099964422737901,
+        0.4168237184462018,
+        0.6244584398428221
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p4_l28": {
+      "id": "p4_l28",
+      "page": 4,
+      "text": "- Thủ tướng, PTTgTT Phạm Gia Túc (để b/c);",
+      "bbox": [
+        0.16099774928046484,
+        0.6250189919369804,
+        0.5014832051049936,
+        0.6394809895060125
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p4_l29": {
+      "id": "p4_l29",
+      "page": 4,
+      "text": "- Văn phòng Trung ương Đảng;",
+      "bbox": [
+        0.16099774928046484,
+        0.6400415416001707,
+        0.3957974727640792,
+        0.6545035391692028
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p4_l30": {
+      "id": "p4_l30",
+      "page": 4,
+      "text": "- Ban Tổ chức Trung ương;",
+      "bbox": [
+        0.16099774928046484,
+        0.6550641637516701,
+        0.36473840947102454,
+        0.6695261613207022
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p4_l31": {
+      "id": "p4_l31",
+      "page": 4,
+      "text": "- Ủy ban Kiểm tra Trung ương;",
+      "bbox": [
+        0.16099774928046484,
+        0.6700867134148605,
+        0.3932107446074076,
+        0.6845487109838925
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p4_l32": {
+      "id": "p4_l32",
+      "page": 4,
+      "text": "- Ban Chính sách, chiến lược Trung ương;",
+      "bbox": [
+        0.16099774928046484,
+        0.6851092630780508,
+        0.47354666403669227,
+        0.6995712606470829
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p4_l33": {
+      "id": "p4_l33",
+      "page": 4,
+      "text": "- Các Bộ, cơ quan: CT, TC, CA, XD, TP, TTCP;",
+      "bbox": [
+        0.16099774928046484,
+        0.7001318127412411,
+        0.4929100899365136,
+        0.7145938103102731
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p4_l34": {
+      "id": "p4_l34",
+      "page": 4,
+      "text": "- Thành ủy, Tỉnh ủy, UBND các tỉnh, thành phố;",
+      "bbox": [
+        0.16099774928046484,
+        0.7151544348927406,
+        0.48343177625588285,
+        0.7296164324617725
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p4_l35": {
+      "id": "p4_l35",
+      "page": 4,
+      "text": "Đặng Xuân Phong",
+      "bbox": [
+        0.6372268949604756,
+        0.7149595863179187,
+        0.8214949969315826,
+        0.7333657452726025
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p4_l36": {
+      "id": "p4_l36",
+      "page": 4,
+      "text": "- EVN, PVN, TKV;",
+      "bbox": [
+        0.16099774928046484,
+        0.7301769845559308,
+        0.3082926261408659,
+        0.7446389821249629
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p4_l37": {
+      "id": "p4_l37",
+      "page": 4,
+      "text": "- VPCP: BTCN, PCN Nguyễn Danh Huy;",
+      "bbox": [
+        0.16099774928046484,
+        0.7451995342191211,
+        0.47153276522331783,
+        0.7596615317881532
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p4_l38": {
+      "id": "p4_l38",
+      "page": 4,
+      "text": "Trợ lý TTg; các Vụ, Cục: QHĐP, PL, CTTCP;",
+      "bbox": [
+        0.16921979823284583,
+        0.7602220838823115,
+        0.4954968693530816,
+        0.7746840814513435
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p4_l39": {
+      "id": "p4_l39",
+      "page": 4,
+      "text": "- Lưu: VT, CN (2) Tm",
+      "bbox": [
+        0.16099774928046484,
+        0.7752446335455018,
+        0.32804403819723454,
+        0.7897066311145339
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    }
+  }
+}

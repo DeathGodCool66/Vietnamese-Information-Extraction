@@ -1,0 +1,51 @@
+﻿case,pdf_type,variant,field,expected,m3_value,m3_present,m3_correct,m4_status,final_value,final_correct,gold_evidence,evidence_in_m1,evidence_in_m2,candidate_count,candidate_chars
+C027,scanned,block_qwen_reranker,document_number,15/2026/TT-VKSTC,15/2026/TT-VKSTC,True,True,ok,15/2026/TT-VKSTC,True,1,0,0,5,1151
+C027,scanned,block_qwen_reranker,issue_date,ngày 26 tháng 10 năm 2026,ngày 26 tháng 10năm 2026,True,False,ok,ngày 26 tháng 10năm 2026,False,1,0,0,5,774
+C027,scanned,block_qwen_reranker,signer_name,Nguyễn Huy Tiến,Nguyễn Huy Tiến,True,True,ok,Nguyễn Huy Tiến,True,1,1,1,5,1248
+C027,scanned,block_qwen_reranker,first_referenced_document_number,63/2014/QH13,63/2014/QH13,True,True,ok,63/2014/QH13,True,1,0,0,5,1151
+C027,scanned,block_qwen_reranker,article_count,17,16,True,False,ok,16,False,17,16,16,18,1115
+C039,digital,block_qwen_reranker,document_number,10832/VPCP-QHĐP,10832/VPCP-QHĐP,True,True,ok,10832/VPCP-QHĐP,True,1,1,1,5,1110
+C039,digital,block_qwen_reranker,issue_date,ngày 24 tháng 10 năm 2026,ngày 24 tháng 10 năm 2026,True,True,ok,ngày 24 tháng 10 năm 2026,True,1,1,1,5,729
+C039,digital,block_qwen_reranker,signer_name,Trần Anh Tiến,Trần Anh Tiến,True,True,ok,Trần Anh Tiến,True,1,1,1,5,544
+C039,digital,block_qwen_reranker,first_referenced_document_number,103/BC-MTTW-ĐCT,103/BC-MTTW-ĐCT,True,True,ok,103/BC-MTTW-ĐCT,True,1,1,1,5,589
+C039,digital,block_qwen_reranker,article_count,0,0,True,True,ok,0,True,0,0,0,0,0
+C048,digital,block_qwen_reranker,document_number,1922/QĐ-TTg,1922/QĐ-TTg,True,True,ok,1922/QĐ-TTg,True,1,1,1,5,572
+C048,digital,block_qwen_reranker,issue_date,ngày 04 tháng 10 năm 2026,ngày 04 tháng 10 năm 2026,True,True,ok,ngày 04 tháng 10 năm 2026,True,1,1,0,5,1126
+C048,digital,block_qwen_reranker,signer_name,Phạm Gia Túc,Phạm Gia Túc,True,True,ok,Phạm Gia Túc,True,1,1,1,5,569
+C048,digital,block_qwen_reranker,first_referenced_document_number,2326/QĐ-TTg,2326/QĐ-TTg,True,True,ok,2326/QĐ-TTg,True,1,1,1,5,1404
+C048,digital,block_qwen_reranker,article_count,3,3,True,True,ok,3,True,3,3,3,5,1076
+C069,digital,block_qwen_reranker,document_number,10790/VPCP-CN,10790/VPCP-CN,True,True,ok,10790/VPCP-CN,True,1,1,1,5,1306
+C069,digital,block_qwen_reranker,issue_date,ngày 22 tháng 10 năm 2026,ngày 22 tháng 10 năm 2026,True,True,ok,ngày 22 tháng 10 năm 2026,True,1,1,1,5,2377
+C069,digital,block_qwen_reranker,signer_name,Đặng Xuân Phong,Đặng Xuân Phong,True,True,ok,Đặng Xuân Phong,True,1,1,1,5,2681
+C069,digital,block_qwen_reranker,first_referenced_document_number,531/TB-VPCP,531/TB-VPCP,True,True,ok,531/TB-VPCP,True,1,1,1,5,1306
+C069,digital,block_qwen_reranker,article_count,0,0,True,True,ok,0,True,0,0,0,1,58
+C075,scanned,block_qwen_reranker,document_number,2030/QĐ-TTg,2030/QĐ-TTg,True,True,ok,2030/QĐ-TTg,True,1,1,1,5,968
+C075,scanned,block_qwen_reranker,issue_date,ngày 22 tháng 10 năm 2026,,True,False,ok,,False,1,1,0,5,978
+C075,scanned,block_qwen_reranker,signer_name,Phạm Thị Thanh Trà,Phạm Thị Thanh Trà,True,True,ok,Phạm Thị Thanh Trà,True,1,1,1,5,1136
+C075,scanned,block_qwen_reranker,first_referenced_document_number,23/2023/QĐ-TTg,23/2023/QĐ-TTg,True,True,ok,23/2023/QĐ-TTg,True,1,0,0,5,1011
+C075,scanned,block_qwen_reranker,article_count,3,3,True,True,ok,3,True,3,3,3,5,981
+C084,digital,block_qwen_reranker,document_number,543/TB-VPCP,543/TB-VPCP,True,True,ok,543/TB-VPCP,True,1,1,1,5,3140
+C084,digital,block_qwen_reranker,issue_date,ngày 22 tháng 10 năm 2026,ngày 22 tháng 10 năm 2026,True,True,ok,ngày 22 tháng 10 năm 2026,True,1,1,1,5,2593
+C084,digital,block_qwen_reranker,signer_name,Mai Thị Thu Vân,Mai Thị Thu Vân,True,True,ok,Mai Thị Thu Vân,True,1,1,1,5,1107
+C084,digital,block_qwen_reranker,first_referenced_document_number,18-KL/TW,18-KL/TW,True,True,ok,18-KL/TW,True,1,1,1,5,2072
+C084,digital,block_qwen_reranker,article_count,0,0,True,True,ok,0,True,0,0,0,0,0
+C087,digital,block_qwen_reranker,document_number,127/2026/QĐ-UBND,127/2026/QĐ-UBND,True,True,ok,127/2026/QĐ-UBND,True,1,1,1,5,1926
+C087,digital,block_qwen_reranker,issue_date,ngày 22 tháng 10 năm 2026,ngày 22 tháng 10 năm 2026,True,True,ok,ngày 22 tháng 10 năm 2026,True,1,1,1,5,1801
+C087,digital,block_qwen_reranker,signer_name,Y Nhuân Byă,Y Nhuân Byă,True,True,ok,Y Nhuân Byă,True,1,1,1,5,1045
+C087,digital,block_qwen_reranker,first_referenced_document_number,72/2025/QH15,72/2025/QH15,True,True,ok,72/2025/QH15,True,1,1,1,5,1926
+C087,digital,block_qwen_reranker,article_count,5,5,True,True,ok,5,True,5,5,5,7,1413
+C108,scanned,block_qwen_reranker,document_number,325/NQ-CP,325/NQ-CP,True,True,ok,325/NQ-CP,True,1,1,1,5,1755
+C108,scanned,block_qwen_reranker,issue_date,ngày 12 tháng 10 năm 2026,,True,False,ok,,False,1,1,0,5,918
+C108,scanned,block_qwen_reranker,signer_name,Phan Văn Giang,Phan Văn Giang,True,True,ok,Phan Văn Giang,True,1,1,1,5,1706
+C108,scanned,block_qwen_reranker,first_referenced_document_number,191/2026/NĐ-CP,191/2026/NĐ-CP,True,True,ok,191/2026/NĐ-CP,True,1,1,1,5,1257
+C108,scanned,block_qwen_reranker,article_count,4,4,True,True,ok,4,True,4,4,4,6,1145
+C111,scanned,block_qwen_reranker,document_number,1901/QĐ-TTg,1901/QĐ-TTg,True,True,ok,1901/QĐ-TTg,True,1,0,0,5,272
+C111,scanned,block_qwen_reranker,issue_date,ngày 01 tháng 10 năm 2026,ngày 01 tháng 10 năm 2026,True,True,ok,ngày 01 tháng 10 năm 2026,True,1,1,1,5,599
+C111,scanned,block_qwen_reranker,signer_name,Lê Minh Hưng,Lê Minh Hưng,True,True,ok,Lê Minh Hưng,True,1,1,1,5,314
+C111,scanned,block_qwen_reranker,first_referenced_document_number,662/TTr-BNV,662/TTr-BNV,True,True,ok,662/TTr-BNV,True,1,1,0,5,272
+C111,scanned,block_qwen_reranker,article_count,3,3,True,True,ok,3,True,3,3,3,5,620
+C150,scanned,block_qwen_reranker,document_number,416/2026/NĐ-CP,416/2026/NĐ-CP,True,True,ok,416/2026/NĐ-CP,True,1,1,1,5,1203
+C150,scanned,block_qwen_reranker,issue_date,ngày 19 tháng 11 năm 2026,ngày 19 tháng 11 năm 2026,True,True,ok,ngày 19 tháng 11 năm 2026,True,1,1,1,5,957
+C150,scanned,block_qwen_reranker,signer_name,Nguyễn Văn Thắng,Nguyễn Văn Thắng,True,True,ok,Nguyễn Văn Thắng,True,1,1,1,5,839
+C150,scanned,block_qwen_reranker,first_referenced_document_number,63/2025/QH15,63/2025/QH15,True,True,ok,63/2025/QH15,True,1,1,1,5,1200
+C150,scanned,block_qwen_reranker,article_count,33,33,True,True,ok,33,True,33,33,33,35,1622

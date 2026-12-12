@@ -1,0 +1,2554 @@
+{
+  "document_id": "0029",
+  "total_pages": 5,
+  "lines": {
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "ỦY BAN NHÂN DÂN",
+      "bbox": [
+        0.17661089514229592,
+        0.06794521727810189,
+        0.38196543002092637,
+        0.08498327013015311
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4451555575240347,
+        0.06794521727810189,
+        0.9002967379737973,
+        0.08498327013015311
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l7": {
+      "id": "p1_l7",
+      "page": 1,
+      "text": "TỈNH ĐẮK LẮK",
+      "bbox": [
+        0.1979775568775123,
+        0.08575909378838753,
+        0.36040209979307386,
+        0.10279715117074296
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5290432176513522,
+        0.08532889609968351,
+        0.8171629950942835,
+        0.10378678706693101
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l9": {
+      "id": "p1_l9",
+      "page": 1,
+      "text": "Số: 127 /2026/QĐ-UBND",
+      "bbox": [
+        0.1564603844091123,
+        0.11157740626383782,
+        0.4019844012383784,
+        0.12896409773772555
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Đắk Lắk, ngày 22 tháng 10 năm 2026",
+      "bbox": [
+        0.4943727641229918,
+        0.11157740626383782,
+        0.8514076624894925,
+        0.13161484216093916
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH",
+      "bbox": [
+        0.46027347711227806,
+        0.15105020062724056,
+        0.6112343973680614,
+        0.16950809159448804
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "Quy định về cải tạo, chỉnh trang đối với các khu vực đô thị",
+      "bbox": [
+        0.24171872627508492,
+        0.1701467013985158,
+        0.8293837132754334,
+        0.18860459236576327
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy",
+      "bbox": [
+        0.17560303639953687,
+        0.19209337964536488,
+        0.8957331472300372,
+        0.2105512706126124
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động",
+      "bbox": [
+        0.20805616993634124,
+        0.21418263562661682,
+        0.8631948026410018,
+        0.2326405265938643
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "phòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk",
+      "bbox": [
+        0.2745750263771075,
+        0.23612931387346592,
+        0.7969360007455615,
+        0.2545872048407134
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+      "bbox": [
+        0.20342000434090654,
+        0.2888584307475589,
+        0.8193498010964634,
+        0.3073163398360233
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "Căn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15;",
+      "bbox": [
+        0.20342000434090654,
+        0.3169687147338468,
+        0.9153317148744126,
+        0.3354266238223112
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "Căn cứ Nghị định số 105/2025/NĐ-CP của Chính phủ quy định chi tiết một",
+      "bbox": [
+        0.20342000434090654,
+        0.3451859138997199,
+        0.9285054537636551,
+        0.3636438229881843
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;",
+      "bbox": [
+        0.14295504137240722,
+        0.36613505539982183,
+        0.8903302872144309,
+        0.38459296448828617
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "Căn cứ Nghị định số 140/2025/NĐ-CP của Chính phủ quy định về phân định",
+      "bbox": [
+        0.20342000434090654,
+        0.39435221832326117,
+        0.9286998410760691,
+        0.41281012741172557
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước",
+      "bbox": [
+        0.14295504137240722,
+        0.4153013598233631,
+        0.9277580468504181,
+        0.4337592689118274
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "của Bộ Xây dựng;",
+      "bbox": [
+        0.14295504137240722,
+        0.4363929703305665,
+        0.31313681452712977,
+        0.4548508794190309
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "Căn cứ Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành",
+      "bbox": [
+        0.20342000434090654,
+        0.46461016949643963,
+        0.9281262139595311,
+        0.483068078584904
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "QCVN 01:2021/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng;",
+      "bbox": [
+        0.14295504137240722,
+        0.48555927475410776,
+        0.8549798881924369,
+        0.5040171838425721
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "Căn cứ Thông tư số 06/2022/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành",
+      "bbox": [
+        0.20342000434090654,
+        0.5137764739199809,
+        0.9281262139595311,
+        0.5322343830084453
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình;",
+      "bbox": [
+        0.14295504137240722,
+        0.5347256154200828,
+        0.929617029312807,
+        0.5531835245085471
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "Căn cứ Thông tư số 09/2023/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành",
+      "bbox": [
+        0.20342000434090654,
+        0.5629665533800672,
+        0.9281262139595311,
+        0.5814244624685316
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "Sửa đổi 1:2023 QCVN 06:2022/BXD- Quy chuẩn kỹ thuật quốc gia về an toàn cháy",
+      "bbox": [
+        0.14295504137240722,
+        0.5839156586377353,
+        0.928932060096437,
+        0.6023735677261998
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "cho nhà và công trình;",
+      "bbox": [
+        0.14295504137240722,
+        0.6050072691449387,
+        0.3571916333896298,
+        0.6234651782334032
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "Theo đề nghị của Giám đốc Sở Xây dựng tại Tờ trình số 708/TTr-SXD ngày",
+      "bbox": [
+        0.20342000434090654,
+        0.6332244683108119,
+        0.9289356484698202,
+        0.6516823773992763
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "25 tháng 9 năm 2026 và Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 20261;",
+      "bbox": [
+        0.14295504137240722,
+        0.6535211735184075,
+        0.8949729246975745,
+        0.6726315188993782
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "Ủy ban nhân dân ban hành Quyết định quy định về cải tạo, chỉnh trang đối",
+      "bbox": [
+        0.20342000434090654,
+        0.6823908089767869,
+        0.928616385763672,
+        0.7008487180652513
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ",
+      "bbox": [
+        0.14295504137240722,
+        0.7033399504768888,
+        0.9282296616379202,
+        0.7217978595653531
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng",
+      "bbox": [
+        0.14295504137240722,
+        0.7244315972265261,
+        0.9278053108541221,
+        0.7428895063149904
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk.",
+      "bbox": [
+        0.14295504137240722,
+        0.7453806662417604,
+        0.5740442393125169,
+        0.7638385753302247
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "1 Tờ trình số 708/TTr-SXD ngày 25 tháng 9 năm 2026 của Sở Xây dựng về dự thảo Quyết định quy định",
+      "bbox": [
+        0.16674057434274073,
+        0.7942361917958293,
+        0.9289348282701898,
+        0.8091356737682266
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "về cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước",
+      "bbox": [
+        0.14295504137240722,
+        0.8120081040981277,
+        0.9282282262885669,
+        0.8265220390602105
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "phục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa",
+      "bbox": [
+        0.14295504137240722,
+        0.8292519641405763,
+        0.928394726813546,
+        0.8437658991026591
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "cháy trên địa bàn tỉnh Đắk Lắk;",
+      "bbox": [
+        0.14295504137240722,
+        0.8464958241830248,
+        0.3801758825835017,
+        0.8610097591451077
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "Báo cáo số 587/BC-SXD ngày 14 tháng 10 năm 2026 của Sở Xây dựng về việc tiếp thu, giải trình ý kiến",
+      "bbox": [
+        0.16674057434274073,
+        0.8637396842254734,
+        0.9288256391943877,
+        0.8782535467026887
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "góp ý của thành viên UBND tỉnh về Dự thảo Quyết định quy định về cải tạo, chỉnh trang đối với các khu",
+      "bbox": [
+        0.14295504137240722,
+        0.8811212655162014,
+        0.9283392608135376,
+        0.8956352004782842
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp",
+      "bbox": [
+        0.14295504137240722,
+        0.8983651255586499,
+        0.9289062238080782,
+        0.9128789880358652
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy trên địa bàn tỉnh Đắk Lắk.",
+      "bbox": [
+        0.14295504137240722,
+        0.9156089856010985,
+        0.8391117422547267,
+        0.9301228480783138
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng",
+      "bbox": [
+        0.20342000434090654,
+        0.06780003008846851,
+        0.6938537212918595,
+        0.08625791652541179
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "1. Phạm vi điều chỉnh",
+      "bbox": [
+        0.20342000434090654,
+        0.09575591677664433,
+        0.40918998314797334,
+        0.11421380774389182
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "a) Quyết định này quy định về cải tạo, chỉnh trang đối với các khu vực đô thị",
+      "bbox": [
+        0.20342000434090654,
+        0.12397311594251748,
+        0.9281783991610179,
+        0.14243100690976496
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy",
+      "bbox": [
+        0.14295504137240722,
+        0.14492225744261936,
+        0.9281121680408598,
+        0.16338014840986684
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy",
+      "bbox": [
+        0.14295504137240722,
+        0.16601390419225653,
+        0.9287301884623953,
+        0.18447179515950404
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "trên địa bàn tỉnh Đắk Lắk theo quy định tại điểm a khoản 6 Điều 55 Luật Phòng",
+      "bbox": [
+        0.14295504137240722,
+        0.18696304569235841,
+        0.9279988779669056,
+        0.20542093665960592
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15.",
+      "bbox": [
+        0.14295504137240722,
+        0.2080546199571281,
+        0.6595108349909056,
+        0.2265125109243756
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "b) Quyết định này chỉ áp dụng khi thực hiện cải tạo, chỉnh trang đối với các",
+      "bbox": [
+        0.20342000434090654,
+        0.23612931387346592,
+        0.9278480637598586,
+        0.2545872048407134
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "khu vực đô thị hiện hữu, không áp dụng đối với các khu vực đô thị được quy hoạch,",
+      "bbox": [
+        0.14295504137240722,
+        0.2572209606231031,
+        0.9283625339780512,
+        0.2756788515903506
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "đầu tư xây dựng mới.",
+      "bbox": [
+        0.14295504137240722,
+        0.27831260737274033,
+        0.3446450140115728,
+        0.2967704983399878
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "c) Những nội dung không quy định trong Quyết định này thì thực hiện theo",
+      "bbox": [
+        0.20342000434090654,
+        0.30638730128907815,
+        0.9278243804955297,
+        0.3248452103775425
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "quy định của pháp luật hiện hành có liên quan. Trường hợp các văn bản quy phạm",
+      "bbox": [
+        0.14295504137240722,
+        0.3275145381086654,
+        0.9280173324585904,
+        0.3459724471971298
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "pháp luật được viện dẫn trong Quyết định này được sửa đổi, bổ sung hoặc thay thế",
+      "bbox": [
+        0.14295504137240722,
+        0.3484636796087673,
+        0.9281716325140666,
+        0.3669215886972316
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "thì thực hiện theo các văn bản đó.",
+      "bbox": [
+        0.14295504137240722,
+        0.3695553263584045,
+        0.4599705671362617,
+        0.38801323544686883
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "2. Đối tượng áp dụng",
+      "bbox": [
+        0.20342000434090654,
+        0.39762998403230854,
+        0.4043080524226493,
+        0.41608789312077293
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "Quyết định này áp dụng đối với các cơ quan, đơn vị, địa phương, tổ chức, cá",
+      "bbox": [
+        0.20342000434090654,
+        0.42584714695574793,
+        0.9275649923624035,
+        0.4443050560442123
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "nhân có liên quan đến hoạt động cải tạo, chỉnh trang đối với các khu vực đô thị",
+      "bbox": [
+        0.14295504137240722,
+        0.4469387937053851,
+        0.9286425296268922,
+        0.4653967027938495
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy",
+      "bbox": [
+        0.14295504137240722,
+        0.467887935205487,
+        0.9281121680408598,
+        0.48634584429395133
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy",
+      "bbox": [
+        0.14295504137240722,
+        0.4889795457126904,
+        0.9279231120260438,
+        0.5074374548011548
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "trên địa bàn tỉnh Đắk Lắk.",
+      "bbox": [
+        0.14295504137240722,
+        0.5099286872127923,
+        0.3899751151432125,
+        0.5283865963012567
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "Điều 2. Giải thích từ ngữ",
+      "bbox": [
+        0.20342000434090654,
+        0.5384546356718474,
+        0.4524665607173794,
+        0.5569125447603117
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "1. Khu vực đô thị không bảo đảm hạ tầng giao thông phục vụ chữa cháy là",
+      "bbox": [
+        0.20342000434090654,
+        0.5662442828466808,
+        0.9284196403773205,
+        0.5847021919351452
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "khu vực đô thị có hệ thống hạ tầng giao thông không đáp ứng các yêu cầu tại Mục",
+      "bbox": [
+        0.14295504137240722,
+        0.587335929596318,
+        0.9284851538228018,
+        0.6057938386847824
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "6.2 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và",
+      "bbox": [
+        0.14295504137240722,
+        0.6084275401035214,
+        0.9286943047285636,
+        0.6268854491919859
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "công trình được ban hành kèm theo Thông tư số 06/2022/TT-BXD ngày 30 tháng",
+      "bbox": [
+        0.14295504137240722,
+        0.6293766816036234,
+        0.9285513849429597,
+        0.6478345906920877
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "11 năm 2022 của Bộ trưởng Bộ Xây dựng và Sửa đổi 1:2023 QCVN 06:2022/BXD",
+      "bbox": [
+        0.14295504137240722,
+        0.6504683283532605,
+        0.9283950343884074,
+        0.6689262374417249
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình được ban hành",
+      "bbox": [
+        0.14295504137240722,
+        0.6714174698533624,
+        0.9282535499521567,
+        0.6898753789418267
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "kèm theo Thông tư số 09/2023/TT-BXD ngày 16 tháng 10 năm 2023 của Bộ trưởng",
+      "bbox": [
+        0.14295504137240722,
+        0.6925091166029996,
+        0.9285589717895413,
+        0.710967025691464
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "Bộ Xây dựng (viết tắt là QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN",
+      "bbox": [
+        0.14295504137240722,
+        0.7134581856182339,
+        0.9281996218264554,
+        0.7319160947066983
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p2_l31": {
+      "id": "p2_l31",
+      "page": 2,
+      "text": "06:2022/BXD).",
+      "bbox": [
+        0.14295504137240722,
+        0.7345498323678712,
+        0.29007172440718276,
+        0.7530077414563355
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p2_l32": {
+      "id": "p2_l32",
+      "page": 2,
+      "text": "2. Khu vực đô thị không bảo đảm nguồn nước phục vụ chữa cháy là khu vực",
+      "bbox": [
+        0.20342000434090654,
+        0.7628026216036944,
+        0.9277772190167796,
+        0.7812605306921587
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p2_l33": {
+      "id": "p2_l33",
+      "page": 2,
+      "text": "đô thị không có nguồn nước hoặc có nguồn nước nhưng không đáp ứng các yêu cầu",
+      "bbox": [
+        0.14295504137240722,
+        0.7837517631037962,
+        0.9284126686804618,
+        0.8022096721922606
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p2_l34": {
+      "id": "p2_l34",
+      "page": 2,
+      "text": "về lưu lượng nước chữa cháy theo quy định tại Mục 5.1.2 QCVN 06:2022/BXD và",
+      "bbox": [
+        0.14295504137240722,
+        0.8048434098534334,
+        0.9285349809503509,
+        0.8233013189418978
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p2_l35": {
+      "id": "p2_l35",
+      "page": 2,
+      "text": "Sửa đổi 1:2023 QCVN 06:2022/BXD; khoảng cách giữa các họng nước chữa cháy",
+      "bbox": [
+        0.14295504137240722,
+        0.8257925513535354,
+        0.9287842191130504,
+        0.8442504604419997
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p2_l36": {
+      "id": "p2_l36",
+      "page": 2,
+      "text": "theo quy định tại Mục 2.10.5 QCVN 01:2021/BXD; mạng đường ống cấp nước theo",
+      "bbox": [
+        0.14295504137240722,
+        0.8468841981031725,
+        0.9286207943366855,
+        0.8653421071916368
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p2_l37": {
+      "id": "p2_l37",
+      "page": 2,
+      "text": "quy định tại Mục 5.1.4 QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN",
+      "bbox": [
+        0.14295504137240722,
+        0.8678285556020183,
+        0.9283006089059531,
+        0.8862864646904828
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p2_l38": {
+      "id": "p2_l38",
+      "page": 2,
+      "text": "06:2022/BXD.",
+      "bbox": [
+        0.14295504137240722,
+        0.8889202023516556,
+        0.2822483014947216,
+        0.9073781114401199
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p3_l2": {
+      "id": "p3_l2",
+      "page": 3,
+      "text": "3. Khu vực đô thị không có khả năng cải tạo, chỉnh trang là khu vực đô thị",
+      "bbox": [
+        0.20342000434090654,
+        0.06751501958939787,
+        0.9277499473790675,
+        0.08597290602634114
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p3_l3": {
+      "id": "p3_l3",
+      "page": 3,
+      "text": "hiện hữu có mật độ xây dựng cao, không gian hạn chế, các công trình xây dựng đã",
+      "bbox": [
+        0.14295504137240722,
+        0.08860666180873085,
+        0.9278052083291682,
+        0.10706455277597834
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p3_l4": {
+      "id": "p3_l4",
+      "page": 3,
+      "text": "ổn định, không có khả năng mở rộng, nâng cấp hạ tầng giao thông hoặc cải tạo, nâng",
+      "bbox": [
+        0.14295504137240722,
+        0.10972201111004558,
+        0.9282298666878278,
+        0.12817990207729307
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p3_l5": {
+      "id": "p3_l5",
+      "page": 3,
+      "text": "cấp, bổ sung nguồn nước phục vụ chữa cháy; việc cải tạo, chỉnh trang có thể làm",
+      "bbox": [
+        0.14295504137240722,
+        0.13067115261014747,
+        0.9283151674493935,
+        0.14912904357739495
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p3_l6": {
+      "id": "p3_l6",
+      "page": 3,
+      "text": "ảnh hưởng đến kết cấu và an toàn của các công trình hiện hữu.",
+      "bbox": [
+        0.14295504137240722,
+        0.15176279935978465,
+        0.7304546684378878,
+        0.17022069032703216
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p3_l7": {
+      "id": "p3_l7",
+      "page": 3,
+      "text": "Điều 3. Quy định về cải tạo, chỉnh trang đối với các khu vực đô thị không",
+      "bbox": [
+        0.20342000434090654,
+        0.18012250377519312,
+        0.9285322127765983,
+        0.1985803947424406
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p3_l8": {
+      "id": "p3_l8",
+      "page": 3,
+      "text": "bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định",
+      "bbox": [
+        0.14295504137240722,
+        0.2012141505248303,
+        0.9289535903367361,
+        0.2196720414920778
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p3_l9": {
+      "id": "p3_l9",
+      "page": 3,
+      "text": "của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy",
+      "bbox": [
+        0.14295504137240722,
+        0.22216321954006468,
+        0.9127824318980557,
+        0.24062111050731216
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p3_l10": {
+      "id": "p3_l10",
+      "page": 3,
+      "text": "1. Đối với khu vực đô thị không bảo đảm hạ tầng giao thông phục vụ chữa cháy:",
+      "bbox": [
+        0.20342000434090654,
+        0.25009540820686715,
+        0.9289510272128909,
+        0.2685532991741147
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p3_l11": {
+      "id": "p3_l11",
+      "page": 3,
+      "text": "a) Đối với khu vực đô thị có khả năng cải tạo, chỉnh trang thì nâng cấp, bố trí",
+      "bbox": [
+        0.20342000434090654,
+        0.27831260737274033,
+        0.9282018773754391,
+        0.2967704983399878
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p3_l12": {
+      "id": "p3_l12",
+      "page": 3,
+      "text": "đường giao thông, bảo đảm cho phương tiện của lực lượng chữa cháy tiếp cận, đáp",
+      "bbox": [
+        0.14295504137240722,
+        0.2992617488728422,
+        0.9276400406285887,
+        0.3177196579613066
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p3_l13": {
+      "id": "p3_l13",
+      "page": 3,
+      "text": "ứng theo quy định tại mục 6.2 QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN",
+      "bbox": [
+        0.14295504137240722,
+        0.32038898569242946,
+        0.9285017628653182,
+        0.3388468947808938
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p3_l14": {
+      "id": "p3_l14",
+      "page": 3,
+      "text": "06:2022/BXD.",
+      "bbox": [
+        0.14295504137240722,
+        0.3413381271925313,
+        0.28221826168325675,
+        0.3597960362809957
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p3_l15": {
+      "id": "p3_l15",
+      "page": 3,
+      "text": "b) Trường hợp công trình tiếp giáp với đường giao thông là đường cụt, có",
+      "bbox": [
+        0.20342000434090654,
+        0.3695553263584045,
+        0.9280331213014764,
+        0.38801323544686883
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p3_l16": {
+      "id": "p3_l16",
+      "page": 3,
+      "text": "chiều rộng thông thủy của mặt đường không bảo đảm cho xe chữa cháy quay đầu và",
+      "bbox": [
+        0.14295504137240722,
+        0.39050443161607257,
+        0.9283477703847034,
+        0.40896234070453696
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p3_l17": {
+      "id": "p3_l17",
+      "page": 3,
+      "text": "khoảng cách từ công trình đến điểm đấu nối của đường cụt với tuyến đường khác",
+      "bbox": [
+        0.14295504137240722,
+        0.41159604212327605,
+        0.9276639289428252,
+        0.4300539512117404
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p3_l18": {
+      "id": "p3_l18",
+      "page": 3,
+      "text": "lớn hơn 100 m thì phải thực hiện nâng cấp, cải tạo, bố trí bãi quay xe chữa cháy, đáp",
+      "bbox": [
+        0.14295504137240722,
+        0.4326876888729132,
+        0.928323266920744,
+        0.4511455979613776
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p3_l19": {
+      "id": "p3_l19",
+      "page": 3,
+      "text": "ứng quy định tại mục 6.4 QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN",
+      "bbox": [
+        0.14295504137240722,
+        0.4536368303730151,
+        0.9283541269318393,
+        0.47209473946147945
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p3_l20": {
+      "id": "p3_l20",
+      "page": 3,
+      "text": "06:2022/BXD.",
+      "bbox": [
+        0.14295504137240722,
+        0.47472844088021854,
+        0.28228513358437596,
+        0.49318634996868294
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p3_l21": {
+      "id": "p3_l21",
+      "page": 3,
+      "text": "c) Trường hợp đường giao thông tiếp giáp công trình có kích thước chiều rộng",
+      "bbox": [
+        0.20342000434090654,
+        0.5028031347965564,
+        0.9280835635787483,
+        0.5212610438850207
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p3_l22": {
+      "id": "p3_l22",
+      "page": 3,
+      "text": "nhỏ hẹp thì nâng cấp, cải tạo, bố trí các đoạn đường mở rộng chịu được tải trọng tối",
+      "bbox": [
+        0.14295504137240722,
+        0.5238947453037598,
+        0.9285392869984107,
+        0.5423526543922241
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p3_l23": {
+      "id": "p3_l23",
+      "page": 3,
+      "text": "thiểu để xe chữa cháy và các loại xe khác có thể tránh nhau, đáp ứng quy định tại",
+      "bbox": [
+        0.14295504137240722,
+        0.544867625597973,
+        0.927781730114747,
+        0.5633255346864373
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p3_l24": {
+      "id": "p3_l24",
+      "page": 3,
+      "text": "mục 6.5 QCVN 06:2022/BXD.",
+      "bbox": [
+        0.14295504137240722,
+        0.5659592723476101,
+        0.4362140999903319,
+        0.5844171814360746
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p3_l25": {
+      "id": "p3_l25",
+      "page": 3,
+      "text": "d) Đường giao thông phải bảo đảm thông thoáng, phù hợp với các yêu cầu kỹ",
+      "bbox": [
+        0.20342000434090654,
+        0.5941764352710496,
+        0.9288686996749856,
+        0.6126343443595139
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p3_l26": {
+      "id": "p3_l26",
+      "page": 3,
+      "text": "thuật để xe chữa cháy thực hiện nhiệm vụ chữa cháy theo quy định tại QCVN",
+      "bbox": [
+        0.14295504137240722,
+        0.6151255767711514,
+        0.9284902800704921,
+        0.6335834858596158
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p3_l27": {
+      "id": "p3_l27",
+      "page": 3,
+      "text": "06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD và các quy định pháp luật",
+      "bbox": [
+        0.14295504137240722,
+        0.6362172235207886,
+        0.9279470003402803,
+        0.654675132609253
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p3_l28": {
+      "id": "p3_l28",
+      "page": 3,
+      "text": "hiện hành có liên quan về phòng cháy, chữa cháy; mặt đường phải bảo đảm chịu",
+      "bbox": [
+        0.14295504137240722,
+        0.6571663650208905,
+        0.9283639693274045,
+        0.6756242741093549
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p3_l29": {
+      "id": "p3_l29",
+      "page": 3,
+      "text": "được tải trọng của xe chữa cháy theo yêu cầu thiết kế và phù hợp với chủng loại",
+      "bbox": [
+        0.14295504137240722,
+        0.6782580117705277,
+        0.928935238370005,
+        0.696715920858992
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p3_l30": {
+      "id": "p3_l30",
+      "page": 3,
+      "text": "phương tiện của cơ quan Cảnh sát Phòng cháy, chữa cháy và cứu nạn, cứu hộ.",
+      "bbox": [
+        0.14295504137240722,
+        0.6992070807857621,
+        0.8775670582402227,
+        0.7176649898742264
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p3_l31": {
+      "id": "p3_l31",
+      "page": 3,
+      "text": "đ) Đối với các khu vực đô thị không có khả năng cải tạo, chỉnh trang đường",
+      "bbox": [
+        0.20342000434090654,
+        0.7274242799516352,
+        0.9278243804955297,
+        0.7458821890400996
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p3_l32": {
+      "id": "p3_l32",
+      "page": 3,
+      "text": "giao thông phục vụ phòng cháy, chữa cháy thì phải tính toán, bố trí lối thoát nạn và",
+      "bbox": [
+        0.14295504137240722,
+        0.7485159267012724,
+        0.9289416974420946,
+        0.7669738357897368
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p3_l33": {
+      "id": "p3_l33",
+      "page": 3,
+      "text": "phương án chống cháy lan bảo đảm các yêu cầu về phòng cháy, chữa cháy theo quy",
+      "bbox": [
+        0.14295504137240722,
+        0.7695006582713243,
+        0.9289862957969998,
+        0.7879585673597888
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p3_l34": {
+      "id": "p3_l34",
+      "page": 3,
+      "text": "định hiện hành.",
+      "bbox": [
+        0.14295504137240722,
+        0.7905923050209616,
+        0.2886330942553936,
+        0.8090502141094259
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p3_l35": {
+      "id": "p3_l35",
+      "page": 3,
+      "text": "2. Đối với khu vực đô thị không bảo đảm nguồn nước phục vụ chữa cháy:",
+      "bbox": [
+        0.20342000434090654,
+        0.8186669989372993,
+        0.8980378056666157,
+        0.8371249080257638
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p3_l36": {
+      "id": "p3_l36",
+      "page": 3,
+      "text": "a) Đối với khu vực đô thị chưa có nguồn nước phục vụ chữa cháy thì bố trí",
+      "bbox": [
+        0.20342000434090654,
+        0.8468841981031725,
+        0.9277301600629831,
+        0.8653421071916368
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p3_l37": {
+      "id": "p3_l37",
+      "page": 3,
+      "text": "các bồn, bể trữ nước phục vụ cho công tác chữa cháy theo quy định tại mục 5.1.5",
+      "bbox": [
+        0.14295504137240722,
+        0.8678285556020183,
+        0.9288383522886594,
+        0.8862864646904828
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p3_l38": {
+      "id": "p3_l38",
+      "page": 3,
+      "text": "QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD.",
+      "bbox": [
+        0.14295504137240722,
+        0.8889202023516556,
+        0.7434729794971623,
+        0.9073781114401199
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p4_l2": {
+      "id": "p4_l2",
+      "page": 4,
+      "text": "b) Đối với khu vực đô thị có mạng đường ống cấp nước, bố trí các họng lấy",
+      "bbox": [
+        0.20342000434090654,
+        0.06737251433986255,
+        0.9284306105473776,
+        0.08583040077680583
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p4_l3": {
+      "id": "p4_l3",
+      "page": 4,
+      "text": "nước chữa cháy bảo đảm các quy định về khoảng cách tại mục 2.10.5 QCVN",
+      "bbox": [
+        0.14295504137240722,
+        0.08746654732758079,
+        0.9290570380151251,
+        0.10592443829482828
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p4_l4": {
+      "id": "p4_l4",
+      "page": 4,
+      "text": "01:2021/BXD; về lưu lượng nước chữa cháy tại Mục 5.1.2 QCVN 06:2022/BXD và",
+      "bbox": [
+        0.14295504137240722,
+        0.1075843598821483,
+        0.9284699801296387,
+        0.1260422508493958
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p4_l5": {
+      "id": "p4_l5",
+      "page": 4,
+      "text": "Sửa đổi 1:2023 QCVN 06:2022/BXD; về mạng đường ống cấp nước tại mục 5.1.4",
+      "bbox": [
+        0.14295504137240722,
+        0.12767839740017076,
+        0.9288299452424474,
+        0.14613628836741827
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p4_l6": {
+      "id": "p4_l6",
+      "page": 4,
+      "text": "QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD.",
+      "bbox": [
+        0.14295504137240722,
+        0.14777250740306072,
+        0.7434729794971623,
+        0.16623039837030823
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p4_l7": {
+      "id": "p4_l7",
+      "page": 4,
+      "text": "c) Đối với khu vực đô thị không có khả năng cải tạo, chỉnh trang nguồn nước",
+      "bbox": [
+        0.20342000434090654,
+        0.17499209733731913,
+        0.9286978931019468,
+        0.19344998830456664
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p4_l8": {
+      "id": "p4_l8",
+      "page": 4,
+      "text": "phục vụ chữa cháy thì căn cứ điều kiện thực tế của khu vực để bố trí các giải pháp",
+      "bbox": [
+        0.14295504137240722,
+        0.1950861348553416,
+        0.9277579443254642,
+        0.21354402582258908
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p4_l9": {
+      "id": "p4_l9",
+      "page": 4,
+      "text": "bổ sung nguồn nước phục vụ chữa cháy phù hợp, bảo đảm đáp ứng yêu cầu về phòng",
+      "bbox": [
+        0.14295504137240722,
+        0.21518017237336404,
+        0.9281117579410446,
+        0.23363806334061155
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p4_l10": {
+      "id": "p4_l10",
+      "page": 4,
+      "text": "cháy, chữa cháy theo quy định của pháp luật và quy chuẩn kỹ thuật có liên quan.",
+      "bbox": [
+        0.14295504137240722,
+        0.2351317771267187,
+        0.9016542708871269,
+        0.2535896680939662
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p4_l11": {
+      "id": "p4_l11",
+      "page": 4,
+      "text": "Điều 4. Trách nhiệm của các cơ quan, tổ chức, cá nhân",
+      "bbox": [
+        0.20342000434090654,
+        0.2626363775600477,
+        0.7518885352803232,
+        0.28109426852729524
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p4_l12": {
+      "id": "p4_l12",
+      "page": 4,
+      "text": "1. Sở Xây dựng:",
+      "bbox": [
+        0.20342000434090654,
+        0.2895709569952355,
+        0.3581823576494842,
+        0.3080288660836999
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p4_l13": {
+      "id": "p4_l13",
+      "page": 4,
+      "text": "a) Chủ trì tổ chức hướng dẫn việc triển khai thực hiện Quyết định này theo",
+      "bbox": [
+        0.20342000434090654,
+        0.3168262094843115,
+        0.9280154870094219,
+        0.33528411857277585
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p4_l14": {
+      "id": "p4_l14",
+      "page": 4,
+      "text": "đúng quy định hiện hành của Nhà nước.",
+      "bbox": [
+        0.14295504137240722,
+        0.3369202470023339,
+        0.5194727695260569,
+        0.3553781560907983
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p4_l15": {
+      "id": "p4_l15",
+      "page": 4,
+      "text": "b) Thường xuyên đôn đốc, tổ chức kiểm tra việc thực hiện nhiệm vụ của Ủy ban",
+      "bbox": [
+        0.20342000434090654,
+        0.36413990942145985,
+        0.9288704425992004,
+        0.38259781850992425
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p4_l16": {
+      "id": "p4_l16",
+      "page": 4,
+      "text": "nhân dân các xã, phường, các đơn vị cấp nước được quy định tại Quyết định này.",
+      "bbox": [
+        0.14295504137240722,
+        0.3842339469394823,
+        0.9071256175718748,
+        0.40269185602794666
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p4_l17": {
+      "id": "p4_l17",
+      "page": 4,
+      "text": "c) Xem xét, giải quyết các vấn đề phát sinh, vướng mắc (nếu có); trường hợp",
+      "bbox": [
+        0.20342000434090654,
+        0.4113110316242054,
+        0.9282258682146294,
+        0.42976894071266974
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p4_l18": {
+      "id": "p4_l18",
+      "page": 4,
+      "text": "vượt thẩm quyền thì báo cáo tham mưu đề xuất Ủy ban nhân dân tỉnh xem xét, giải",
+      "bbox": [
+        0.14295504137240722,
+        0.4314051053846616,
+        0.9281473341000149,
+        0.449863014473126
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p4_l19": {
+      "id": "p4_l19",
+      "page": 4,
+      "text": "quyết theo quy định.",
+      "bbox": [
+        0.14295504137240722,
+        0.45149914290268406,
+        0.336272698127679,
+        0.46995705199114846
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p4_l20": {
+      "id": "p4_l20",
+      "page": 4,
+      "text": "2. Công an tỉnh:",
+      "bbox": [
+        0.20342000434090654,
+        0.4787187690793762,
+        0.3549468751573117,
+        0.4971766781678406
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p4_l21": {
+      "id": "p4_l21",
+      "page": 4,
+      "text": "a) Phối hợp với Sở Xây dựng hướng dẫn triển khai thực hiện Quyết định này",
+      "bbox": [
+        0.20342000434090654,
+        0.5059383590136346,
+        0.9277536382774044,
+        0.524396268102099
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p4_l22": {
+      "id": "p4_l22",
+      "page": 4,
+      "text": "theo đúng quy định của pháp luật hiện hành.",
+      "bbox": [
+        0.14295504137240722,
+        0.5260324327740908,
+        0.5603257340812323,
+        0.5444903418625552
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p4_l23": {
+      "id": "p4_l23",
+      "page": 4,
+      "text": "b) Thường xuyên kiểm tra, rà soát, thống kê hạ tầng giao thông và nguồn nước",
+      "bbox": [
+        0.20342000434090654,
+        0.5532757977448943,
+        0.9282254581148142,
+        0.5717337068333587
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p4_l24": {
+      "id": "p4_l24",
+      "page": 4,
+      "text": "phục vụ chữa cháy, đảm bảo thực thi Quyết định này và quy định pháp luật có liên quan.",
+      "bbox": [
+        0.14295504137240722,
+        0.5732273300133814,
+        0.9295241417046598,
+        0.5916852391018458
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p4_l25": {
+      "id": "p4_l25",
+      "page": 4,
+      "text": "c) Tham gia ý kiến về hồ sơ thiết kế có liên quan đến hệ thống điện phục vụ",
+      "bbox": [
+        0.20342000434090654,
+        0.6004469561900736,
+        0.9277536382774044,
+        0.6189048652785379
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p4_l26": {
+      "id": "p4_l26",
+      "page": 4,
+      "text": "phòng cháy và chữa cháy, phương tiện, hệ thống phòng cháy và chữa cháy của các",
+      "bbox": [
+        0.14295504137240722,
+        0.620540993708096,
+        0.9279701709798402,
+        0.6389989027965605
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p4_l27": {
+      "id": "p4_l27",
+      "page": 4,
+      "text": "dự án cải tạo, chỉnh trang khu vực đô thị theo quy định.",
+      "bbox": [
+        0.14295504137240722,
+        0.6406350312261185,
+        0.6650527188438712,
+        0.6590929403145829
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p4_l28": {
+      "id": "p4_l28",
+      "page": 4,
+      "text": "3. Sở Tài chính:",
+      "bbox": [
+        0.20342000434090654,
+        0.6678546936452444,
+        0.3545540507968086,
+        0.6863126027337088
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p4_l29": {
+      "id": "p4_l29",
+      "page": 4,
+      "text": "Trên cơ sở đề nghị của Ủy ban nhân dân các xã, phường và các cơ quan, đơn",
+      "bbox": [
+        0.20342000434090654,
+        0.6950742835795028,
+        0.9279190110278916,
+        0.7135321926679672
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p4_l30": {
+      "id": "p4_l30",
+      "page": 4,
+      "text": "vị có liên quan, tổng hợp, tham mưu Ủy ban nhân dân tỉnh xem xét, bố trí kinh phí",
+      "bbox": [
+        0.14295504137240722,
+        0.7151683210975253,
+        0.9275223419816208,
+        0.7336262301859896
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p4_l31": {
+      "id": "p4_l31",
+      "page": 4,
+      "text": "thực hiện đầu tư cải tạo, chỉnh trang đối với các khu vực đô thị chưa bảo đảm hạ",
+      "bbox": [
+        0.14295504137240722,
+        0.7352624311004152,
+        0.9285494369688374,
+        0.7537203401888796
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p4_l32": {
+      "id": "p4_l32",
+      "page": 4,
+      "text": "tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật và",
+      "bbox": [
+        0.14295504137240722,
+        0.7552139633689023,
+        0.9282297641628741,
+        0.7736718724573668
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p4_l33": {
+      "id": "p4_l33",
+      "page": 4,
+      "text": "quy chuẩn kỹ thuật về phòng cháy và chữa cháy, phù hợp với khả năng cân đối ngân",
+      "bbox": [
+        0.14295504137240722,
+        0.7753436634417424,
+        0.9279937517192153,
+        0.7938015725302068
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p4_l34": {
+      "id": "p4_l34",
+      "page": 4,
+      "text": "sách, kế hoạch đầu tư công và theo quy định của pháp luật về ngân sách nhà nước,",
+      "bbox": [
+        0.14295504137240722,
+        0.7954377009597648,
+        0.9290540647914648,
+        0.8138956100482293
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p4_l35": {
+      "id": "p4_l35",
+      "page": 4,
+      "text": "đầu tư công.",
+      "bbox": [
+        0.14295504137240722,
+        0.8155317384777874,
+        0.25970906186283943,
+        0.8339896475662517
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p4_l36": {
+      "id": "p4_l36",
+      "page": 4,
+      "text": "4. Ủy ban nhân dân các xã, phường:",
+      "bbox": [
+        0.20342000434090654,
+        0.8427513284120457,
+        0.5428560971026141,
+        0.8612092375005101
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p4_l37": {
+      "id": "p4_l37",
+      "page": 4,
+      "text": "a) Tuyên truyền, phổ biến rộng rãi Quyết định này cho các cơ quan, đơn vị, tổ",
+      "bbox": [
+        0.20342000434090654,
+        0.8699662068299157,
+        0.9278953277635626,
+        0.88842411591838
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p4_l38": {
+      "id": "p4_l38",
+      "page": 4,
+      "text": "chức, cá nhân có liên quan trên phạm vi địa bàn quản lý.",
+      "bbox": [
+        0.14295504137240722,
+        0.8900602443479381,
+        0.6741362247010706,
+        0.9085181534364025
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p5_l2": {
+      "id": "p5_l2",
+      "page": 5,
+      "text": "b) Rà soát các khu vực đô thị thuộc địa bàn quản lý không đảm bảo hạ tầng",
+      "bbox": [
+        0.20342000434090654,
+        0.06751501958939787,
+        0.9289300095973609,
+        0.08597290602634114
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p5_l3": {
+      "id": "p5_l3",
+      "page": 5,
+      "text": "giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy",
+      "bbox": [
+        0.14295504137240722,
+        0.0867540210799042,
+        0.9281826026841238,
+        0.10521191204715169
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p5_l4": {
+      "id": "p5_l4",
+      "page": 5,
+      "text": "chuẩn kỹ thuật trong hoạt động phòng cháy và chữa cháy; báo cáo cấp có thẩm quyền",
+      "bbox": [
+        0.14295504137240722,
+        0.10587422440285697,
+        0.9284519357377691,
+        0.12433211537010447
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p5_l5": {
+      "id": "p5_l5",
+      "page": 5,
+      "text": "làm cơ sở cải tạo, chỉnh trang phù hợp theo Quyết định này.",
+      "bbox": [
+        0.14295504137240722,
+        0.12497072517413221,
+        0.7062574977780279,
+        0.1434286161413797
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p5_l6": {
+      "id": "p5_l6",
+      "page": 5,
+      "text": "c) Lập kế hoạch, lộ trình thực hiện cải tạo, chỉnh trang các khu vực đô thị",
+      "bbox": [
+        0.20342000434090654,
+        0.15119277836164338,
+        0.9283427466619669,
+        0.1696506693288909
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p5_l7": {
+      "id": "p5_l7",
+      "page": 5,
+      "text": "không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy trên địa bàn",
+      "bbox": [
+        0.14295504137240722,
+        0.1702892066480511,
+        0.9281354412053736,
+        0.1887470976152986
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p5_l8": {
+      "id": "p5_l8",
+      "page": 5,
+      "text": "quản lý.",
+      "bbox": [
+        0.14295504137240722,
+        0.18938570741932634,
+        0.2188953643649712,
+        0.20784359838657382
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p5_l9": {
+      "id": "p5_l9",
+      "page": 5,
+      "text": "d) Bố trí nguồn lực, huy động các nguồn vốn hợp pháp để thực hiện cải tạo,",
+      "bbox": [
+        0.20342000434090654,
+        0.21575026585637283,
+        0.9278009022811085,
+        0.2342081568236203
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p5_l10": {
+      "id": "p5_l10",
+      "page": 5,
+      "text": "chỉnh trang các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước",
+      "bbox": [
+        0.14295504137240722,
+        0.23484669414278056,
+        0.928578554055718,
+        0.25330458511002807
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p5_l11": {
+      "id": "p5_l11",
+      "page": 5,
+      "text": "phục vụ chữa cháy theo quy định.",
+      "bbox": [
+        0.14295504137240722,
+        0.25394319491405576,
+        0.4608170644173512,
+        0.2724010858813033
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p5_l12": {
+      "id": "p5_l12",
+      "page": 5,
+      "text": "5. Các đơn vị cấp nước:",
+      "bbox": [
+        0.20342000434090654,
+        0.28016524810156695,
+        0.4279263671933271,
+        0.29862313906881444
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p5_l13": {
+      "id": "p5_l13",
+      "page": 5,
+      "text": "a) Tăng cường kiểm tra hệ thống cấp nước đô thị bảo đảm lưu lượng nước",
+      "bbox": [
+        0.20342000434090654,
+        0.30638730128907815,
+        0.9279898557709707,
+        0.3248452103775425
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p5_l14": {
+      "id": "p5_l14",
+      "page": 5,
+      "text": "phục vụ chữa cháy theo quy định tại điểm b khoản 2 Điều 3 Quyết định này và quy",
+      "bbox": [
+        0.14295504137240722,
+        0.32551939213030345,
+        0.9280642888874331,
+        0.3439773012187678
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p5_l15": {
+      "id": "p5_l15",
+      "page": 5,
+      "text": "định pháp luật có liên quan.",
+      "bbox": [
+        0.14295504137240722,
+        0.344758398151114,
+        0.4043119996333708,
+        0.3632163072395784
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p5_l16": {
+      "id": "p5_l16",
+      "page": 5,
+      "text": "b) Phối hợp với các đơn vị liên quan trong việc cải tạo, nâng cấp, bố trí hệ",
+      "bbox": [
+        0.20342000434090654,
+        0.3709803788537577,
+        0.9278717470241876,
+        0.389438287942222
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p5_l17": {
+      "id": "p5_l17",
+      "page": 5,
+      "text": "thống cấp nước chữa cháy tại các khu vực đô thị.",
+      "bbox": [
+        0.14295504137240722,
+        0.3900768796250329,
+        0.6041626874168972,
+        0.40853478871349724
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p5_l18": {
+      "id": "p5_l18",
+      "page": 5,
+      "text": "6. Các tổ chức, cá nhân có liên quan:",
+      "bbox": [
+        0.20342000434090654,
+        0.41629893281254404,
+        0.550717454247983,
+        0.43475684190100844
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p5_l19": {
+      "id": "p5_l19",
+      "page": 5,
+      "text": "a) Thực hiện việc đầu tư xây dựng, cải tạo, chỉnh trang khu vực đô thị không",
+      "bbox": [
+        0.20342000434090654,
+        0.44252094975762146,
+        0.9289017127101108,
+        0.46097885884608586
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p5_l20": {
+      "id": "p5_l20",
+      "page": 5,
+      "text": "bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy phù hợp với Quyết",
+      "bbox": [
+        0.14295504137240722,
+        0.4616174505288967,
+        0.9284471170649402,
+        0.4800753596173611
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p5_l21": {
+      "id": "p5_l21",
+      "page": 5,
+      "text": "định này và quy định pháp luật có liên quan.",
+      "bbox": [
+        0.14295504137240722,
+        0.4807139150577382,
+        0.5606739088243535,
+        0.49917182414620254
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p5_l22": {
+      "id": "p5_l22",
+      "page": 5,
+      "text": "b) Chấp hành các quy định về phòng cháy, chữa cháy trong quá trình triển",
+      "bbox": [
+        0.20342000434090654,
+        0.5070784734947846,
+        0.9285371339743809,
+        0.5255363825832491
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p5_l23": {
+      "id": "p5_l23",
+      "page": 5,
+      "text": "khai thực hiện các công trình, dự án.",
+      "bbox": [
+        0.14295504137240722,
+        0.5261749380236261,
+        0.4866644767336534,
+        0.5446328471120905
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p5_l24": {
+      "id": "p5_l24",
+      "page": 5,
+      "text": "Điều 5. Điều khoản thi hành",
+      "bbox": [
+        0.20342000434090654,
+        0.5527057405043193,
+        0.48586590986846767,
+        0.5711636495927837
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p5_l25": {
+      "id": "p5_l25",
+      "page": 5,
+      "text": "1. Quyết định này có hiệu lực thi hành kể từ ngày 02 … tháng … 11 năm 2026.",
+      "bbox": [
+        0.20342000434090654,
+        0.578642746950326,
+        0.8917725057396032,
+        0.5971006560387904
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p5_l26": {
+      "id": "p5_l26",
+      "page": 5,
+      "text": "2. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Xây dựng; Thủ",
+      "bbox": [
+        0.20342000434090654,
+        0.6048647638954034,
+        0.9279190110278916,
+        0.6233226729838678
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p5_l27": {
+      "id": "p5_l27",
+      "page": 5,
+      "text": "trưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức,",
+      "bbox": [
+        0.14295504137240722,
+        0.6239612646666787,
+        0.929005057863546,
+        0.6424191737551431
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p5_l28": {
+      "id": "p5_l28",
+      "page": 5,
+      "text": "cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "bbox": [
+        0.14295504137240722,
+        0.6432002706874892,
+        0.7518373753283746,
+        0.6616581797759536
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p5_l29": {
+      "id": "p5_l29",
+      "page": 5,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.16391856217364384,
+        0.6767113296674836,
+        0.2505946191008295,
+        0.6924872986578774
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p5_l30": {
+      "id": "p5_l30",
+      "page": 5,
+      "text": "TM. ỦY BAN NHÂN DÂN",
+      "bbox": [
+        0.6205569914175336,
+        0.676832886790307,
+        0.8915132201314309,
+        0.6952907958787714
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p5_l31": {
+      "id": "p5_l31",
+      "page": 5,
+      "text": "- Văn phòng Chính phủ;",
+      "bbox": [
+        0.16391856217364384,
+        0.6928332689305285,
+        0.34359500469718074,
+        0.7073472038926113
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p5_l32": {
+      "id": "p5_l32",
+      "page": 5,
+      "text": "KT. CHỦ TỊCH",
+      "bbox": [
+        0.673973671386813,
+        0.6959293875615823,
+        0.8381180704024505,
+        0.7143872966500466
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p5_l33": {
+      "id": "p5_l33",
+      "page": 5,
+      "text": "- Cổng Thông tin điện tử Chính phủ;",
+      "bbox": [
+        0.16391856217364384,
+        0.707796900010677,
+        0.4352772782249404,
+        0.7223108349727598
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p5_l34": {
+      "id": "p5_l34",
+      "page": 5,
+      "text": "- Vụ Pháp chế - Bộ Xây dựng;",
+      "bbox": [
+        0.16391856217364384,
+        0.7227606760605605,
+        0.38876573078813087,
+        0.7372745385377758
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p5_l35": {
+      "id": "p5_l35",
+      "page": 5,
+      "text": "PHÓ CHỦ TỊCH",
+      "bbox": [
+        0.6685311854765611,
+        0.71502581584799,
+        0.8437600186103296,
+        0.7334837249364543
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p5_l36": {
+      "id": "p5_l36",
+      "page": 5,
+      "text": "- Cục Kiểm tra VB và Tổ chức thi hành PL-Bộ Tư pháp;",
+      "bbox": [
+        0.16391856217364384,
+        0.7378668123902443,
+        0.5821727764875012,
+        0.7523806748674596
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p5_l37": {
+      "id": "p5_l37",
+      "page": 5,
+      "text": "- TT. Tỉnh ủy, TT. HĐND tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.7528304434703927,
+        0.39769416765270044,
+        0.7673443784324756
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p5_l38": {
+      "id": "p5_l38",
+      "page": 5,
+      "text": "- Đoàn ĐBQH tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.7679722423548941,
+        0.3103234529010102,
+        0.782486177316977
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p5_l39": {
+      "id": "p5_l39",
+      "page": 5,
+      "text": "- Ủy ban MTTQ và các đoàn thể tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.7829358734350427,
+        0.4430846047196542,
+        0.7974498083971254
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p5_l40": {
+      "id": "p5_l40",
+      "page": 5,
+      "text": "- CT, các PCT UBND tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.7980420097647264,
+        0.3661573637061458,
+        0.8125559447268093
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p5_l41": {
+      "id": "p5_l41",
+      "page": 5,
+      "text": "- Báo và Phát thanh, Truyền hình Đắk Lắk;",
+      "bbox": [
+        0.16391856217364384,
+        0.8130057858146099,
+        0.483771940211958,
+        0.8275196482918252
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    },
+    "p5_l42": {
+      "id": "p5_l42",
+      "page": 5,
+      "text": "- Trung tâm Công nghệ và Cổng TTĐT tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.8279694168947584,
+        0.49469043769235604,
+        0.8424832793719738
+      ],
+      "reading_order": 41,
+      "ocr_confidence": null
+    },
+    "p5_l43": {
+      "id": "p5_l43",
+      "page": 5,
+      "text": "- Công báo tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.8430755532244422,
+        0.28456815925570167,
+        0.857589488186525
+      ],
+      "reading_order": 42,
+      "ocr_confidence": null
+    },
+    "p5_l44": {
+      "id": "p5_l44",
+      "page": 5,
+      "text": "Y Nhuân Byă",
+      "bbox": [
+        0.6881341104314732,
+        0.8488793440815344,
+        0.8240720492062364,
+        0.8673372531699989
+      ],
+      "reading_order": 43,
+      "ocr_confidence": null
+    },
+    "p5_l45": {
+      "id": "p5_l45",
+      "page": 5,
+      "text": "- UBND các xã, phường;",
+      "bbox": [
+        0.16391856217364384,
+        0.8580391843045907,
+        0.34939707125166464,
+        0.8725531192666734
+      ],
+      "reading_order": 44,
+      "ocr_confidence": null
+    },
+    "p5_l46": {
+      "id": "p5_l46",
+      "page": 5,
+      "text": "- Các PCVP UBND tỉnh;",
+      "bbox": [
+        0.16391856217364384,
+        0.8731406816027535,
+        0.34978651228869223,
+        0.8876545440799688
+      ],
+      "reading_order": 45,
+      "ocr_confidence": null
+    },
+    "p5_l47": {
+      "id": "p5_l47",
+      "page": 5,
+      "text": "- Lưu: VT, CNXD (NQVD78)",
+      "bbox": [
+        0.16391856217364384,
+        0.888104312682902,
+        0.3785633188475826,
+        0.9027116806392121
+      ],
+      "reading_order": 46,
+      "ocr_confidence": null
+    }
+  }
+}

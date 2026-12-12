@@ -1,0 +1,890 @@
+{
+  "document_id": "0016",
+  "total_pages": 2,
+  "lines": {
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.1614176703525266,
+        0.05962470591493004,
+        0.4178147772849765,
+        0.07671615346876856
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.47820275421474245,
+        0.05962470591493004,
+        0.9171043407495468,
+        0.07671615346876856
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5534694030703038,
+        0.07742992772625631,
+        0.8413471346845579,
+        0.09583610480301737
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Số: 1922/QĐ-TTg",
+      "bbox": [
+        0.20900143773757682,
+        0.1169833729216152,
+        0.36973545485059073,
+        0.13407482047545372
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "Hà Nội, ngày 04 tháng 10 năm 2026",
+      "bbox": [
+        0.5256134938191842,
+        0.11566983039475394,
+        0.8691997120424054,
+        0.134076007471515
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH",
+      "bbox": [
+        0.44243221442547803,
+        0.16210334034826862,
+        0.5933551898697322,
+        0.1805095174250297
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "Sửa đổi, bổ sung Quyết định số 2326/QĐ-TTg ngày 21 tháng 10 năm 2025",
+      "bbox": [
+        0.15015034783940562,
+        0.18122329168251744,
+        0.8856337373775068,
+        0.1996294687592785
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "của Thủ tướng Chính phủ phê duyệt Chiến lược phát triển thị trường",
+      "bbox": [
+        0.16880155592239415,
+        0.20034324301676626,
+        0.8669790308065827,
+        0.21874942009352732
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "bán lẻ Việt Nam đến năm 2030, tầm nhìn đến năm 2050",
+      "bbox": [
+        0.23959521495017436,
+        0.21946319435101508,
+        0.796185423038699,
+        0.23786937142777612
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "bbox": [
+        0.37494082044950006,
+        0.2768230483537615,
+        0.6608431494326452,
+        0.29522922543052255
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;",
+      "bbox": [
+        0.19047620085021716,
+        0.30306890854642965,
+        0.771334522699625,
+        0.32147506750111343
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;",
+      "bbox": [
+        0.19047620085021716,
+        0.3293147506170205,
+        0.855660999440857,
+        0.34772090957170426
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "Căn cứ Luật Thương mại ngày 14 tháng 6 năm 2005;",
+      "bbox": [
+        0.19047620085021716,
+        0.35556059268761137,
+        0.6937565651112432,
+        0.37396675164229515
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "Căn cứ Luật Quản lý ngoại thương ngày 12 tháng 6 năm 2017;",
+      "bbox": [
+        0.19047620085021716,
+        0.3818064347582022,
+        0.7673601378850208,
+        0.400212593712886
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "Căn cứ Quyết định số 1163/QĐ-TTg ngày 13 tháng 7 năm 2021 của Thủ",
+      "bbox": [
+        0.19047620085021716,
+        0.408052276828793,
+        0.8929168459908712,
+        0.42645843578347686
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "tướng Chính phủ phê duyệt Chiến lược “Phát triển thương mại trong nước giai",
+      "bbox": [
+        0.1428571538414064,
+        0.42717222816304184,
+        0.8929102847241203,
+        0.4455783871177256
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "đoạn đến năm 2030, tầm nhìn đến năm 2045”;",
+      "bbox": [
+        0.1428571538414064,
+        0.44629217949729066,
+        0.5837507255838349,
+        0.46469833845197445
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "Căn cứ Quyết định số 2326/QĐ-TTg ngày 21 tháng 10 năm 2025 của Thủ",
+      "bbox": [
+        0.19047620085021716,
+        0.47253802156788155,
+        0.8928967521114464,
+        0.49094418052256533
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "tướng Chính phủ phê duyệt Chiến lược phát triển thị trường bán lẻ Việt Nam đến",
+      "bbox": [
+        0.1428571538414064,
+        0.49165797290213037,
+        0.8934034049283724,
+        0.5100641318568141
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "năm 2030, tầm nhìn đến năm 2050;",
+      "bbox": [
+        0.1428571538414064,
+        0.5107779242363791,
+        0.46231628709396777,
+        0.5291840831910629
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "Theo đề nghị của Bộ Công Thương tại Tờ trình số 7744/TTr-BCT ngày 25",
+      "bbox": [
+        0.19047620085021716,
+        0.53702376630697,
+        0.8929101822043273,
+        0.5554299252616538
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "tháng 9 năm 2026,",
+      "bbox": [
+        0.1428571538414064,
+        0.5561437176412188,
+        0.31922400410735297,
+        0.5745498765959026
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "QUYẾT ĐỊNH:",
+      "bbox": [
+        0.438516829751736,
+        0.5895154504481517,
+        0.5972469949910879,
+        0.6079216094028355
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "Điều 1. Sửa đổi, bổ sung một số nội dung của Quyết định số 2326/QĐ-TTg",
+      "bbox": [
+        0.1876207426861867,
+        0.6228871832550846,
+        0.8929234072576222,
+        0.6412933422097684
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "ngày 21 tháng 10 năm 2025 của Thủ tướng Chính phủ phê duyệt Chiến lược phát",
+      "bbox": [
+        0.1428571538414064,
+        0.6420071345893335,
+        0.8929337617567136,
+        0.6604132935440172
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "triển thị trường bán lẻ Việt Nam đến năm 2030, tầm nhìn đến năm 2050, cụ thể",
+      "bbox": [
+        0.1428571538414064,
+        0.6611270859235823,
+        0.8929102847241203,
+        0.679533244878266
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "như sau:",
+      "bbox": [
+        0.1428571538414064,
+        0.6802470372578311,
+        0.22288066983152102,
+        0.6986531962125149
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "1. Bổ sung nhiệm vụ của Bộ Tài chính tại gạch đầu dòng thứ nhất khoản 2",
+      "bbox": [
+        0.1876207426861867,
+        0.7064928793284219,
+        0.8929236122972082,
+        0.7248990382831056
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "Mục VI Điều 1 như sau:",
+      "bbox": [
+        0.1428571538414064,
+        0.7256128306626707,
+        0.37178131420942784,
+        0.7440189896173545
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "“Chủ trì, phối hợp với các Bộ, ngành, cơ quan liên quan triển khai thực hiện",
+      "bbox": [
+        0.1876207426861867,
+        0.7518586727332616,
+        0.8930881565649472,
+        0.7702648316879454
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "chính sách hỗ trợ tín dụng đầu tư qua Ngân hàng Phát triển Việt Nam đối với các",
+      "bbox": [
+        0.1428571538414064,
+        0.7709786240675104,
+        0.8930983060244526,
+        0.7893847830221942
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "doanh nghiệp vừa và nhỏ, tạo điều kiện thuận lợi cho doanh nghiệp tham gia đầu",
+      "bbox": [
+        0.1428571538414064,
+        0.7900985754017592,
+        0.8930748289918593,
+        0.808504734356443
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "tư phát triển hạ tầng thương mại bán lẻ, tăng cường xúc tiến thương mại, tham gia",
+      "bbox": [
+        0.1428571538414064,
+        0.809218526736008,
+        0.8930984085442456,
+        0.8276246856906918
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "các chương trình bình ổn giá, kết nối cung cầu, phát triển chuỗi liên kết từ sản",
+      "bbox": [
+        0.1428571538414064,
+        0.8283384780702568,
+        0.8930748289918593,
+        0.8467446370249406
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "xuất đến lưu thông và phân phối sản phẩm ra thị trường, đảm bảo tuân thủ thống",
+      "bbox": [
+        0.1428571538414064,
+        0.8474584294045057,
+        0.8930985110640386,
+        0.8658645883591894
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "nhất theo quy định tại Nghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017",
+      "bbox": [
+        0.1428571538414064,
+        0.8665783807387545,
+        0.8930747264720663,
+        0.8849845396934383
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p1_l44": {
+      "id": "p1_l44",
+      "page": 1,
+      "text": "của Chính phủ về tín dụng đầu tư của Nhà nước và Nghị định số 78/2023/NĐ-CP",
+      "bbox": [
+        0.1428571538414064,
+        0.8856983320730033,
+        0.8930747264720663,
+        0.9041044910276871
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p1_l45": {
+      "id": "p1_l45",
+      "page": 1,
+      "text": "ngày 07 tháng 11 năm 2023 của Chính phủ về sửa đổi, bổ sung một số điều của",
+      "bbox": [
+        0.1428571538414064,
+        0.9048183558955611,
+        0.8930749315116523,
+        0.9232245148502449
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p1_l46": {
+      "id": "p1_l46",
+      "page": 1,
+      "text": "Nghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017”.",
+      "bbox": [
+        0.1428571538414064,
+        0.92393830722981,
+        0.6881833841250561,
+        0.9423444661844937
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "2. Sửa đổi nhiệm vụ của Ngân hàng Nhà nước Việt Nam tại gạch đầu dòng",
+      "bbox": [
+        0.19047620085021716,
+        0.08369834519338722,
+        0.8929336592369206,
+        0.10210452227014827
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "thứ hai khoản 2 Mục VI Điều 1 như sau:",
+      "bbox": [
+        0.1428571538414064,
+        0.10270071142926068,
+        0.524279865092154,
+        0.12110688850602175
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "“Nghiên cứu, rà soát, hoàn thiện cơ chế, chính sách về cấp tín dụng nhằm",
+      "bbox": [
+        0.19635509585908204,
+        0.12882898652355348,
+        0.8929102847241203,
+        0.14723516360031455
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "tạo điều kiện thuận lợi cho doanh nghiệp tiếp cận vốn tín dụng ngân hàng”.",
+      "bbox": [
+        0.1428571538414064,
+        0.14783135275942696,
+        0.8507937184892601,
+        0.16623752983618803
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành từ ngày ký ban hành.",
+      "bbox": [
+        0.19047620085021716,
+        0.1814073757434401,
+        0.8288304931591618,
+        0.19981355282020116
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "Điều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban",
+      "bbox": [
+        0.19047620085021716,
+        0.20765321781403095,
+        0.8925812987084352,
+        0.22605939489079202
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "nhân dân các tỉnh, thành phố và các cơ quan có liên quan chịu trách nhiệm thi",
+      "bbox": [
+        0.1428571538414064,
+        0.22677316914827977,
+        0.8926046732212355,
+        0.2451793462250408
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "hành Quyết định này.",
+      "bbox": [
+        0.1428571538414064,
+        0.24589312048252857,
+        0.35169901952120386,
+        0.26429929755928966
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.1428571538414064,
+        0.3054085774546281,
+        0.22928700354533949,
+        0.3211852954855441
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "KT. THỦ TƯỚNG",
+      "bbox": [
+        0.6744889952178618,
+        0.3055107134821296,
+        0.8589922775940737,
+        0.3239168724368134
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "- Ban Bí thư Trung ương Đảng;",
+      "bbox": [
+        0.1428571538414064,
+        0.32174704363680223,
+        0.37689930731476673,
+        0.33620904120583434
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "PHÓ THỦ TƯỚNG",
+      "bbox": [
+        0.6689426744174364,
+        0.3246306648163784,
+        0.8645218364083461,
+        0.3430368237710622
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "- Thủ tướng, các Phó Thủ tướng Chính phủ;",
+      "bbox": [
+        0.1428571538414064,
+        0.33676959329999256,
+        0.46826576698030203,
+        0.35123159086902467
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "- Các bộ, cơ quan ngang bộ;",
+      "bbox": [
+        0.1428571538414064,
+        0.3517921429631829,
+        0.3511984922619085,
+        0.36625414053221494
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "- HĐND, UBND các tỉnh, thành phố;",
+      "bbox": [
+        0.1428571538414064,
+        0.36681472887052774,
+        0.4189334476360679,
+        0.38127672643955984
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "- Văn phòng Trung ương và các Ban của Đảng;",
+      "bbox": [
+        0.1428571538414064,
+        0.38183727853371807,
+        0.4935786215065612,
+        0.3962992761027502
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "- Văn phòng Tổng Bí thư;",
+      "bbox": [
+        0.1428571538414064,
+        0.39685986444106297,
+        0.3350499845502672,
+        0.411321862010095
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "- Văn phòng Chủ tịch nước;",
+      "bbox": [
+        0.1428571538414064,
+        0.41188241410425325,
+        0.3499420609389952,
+        0.42634441167328535
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "- Hội đồng Dân tộc và các Ủy ban của Quốc hội;",
+      "bbox": [
+        0.1428571538414064,
+        0.42690500001159815,
+        0.5035559502795407,
+        0.4413669975806302
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "- Văn phòng Quốc hội;",
+      "bbox": [
+        0.1428571538414064,
+        0.4419275496747884,
+        0.3132292104725199,
+        0.4563895472438205
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "- Tòa án nhân dân tối cao;",
+      "bbox": [
+        0.1428571538414064,
+        0.4569501355821333,
+        0.3357705705452023,
+        0.47141213315116537
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "Phạm Gia Túc",
+      "bbox": [
+        0.7006651689208377,
+        0.4622185496423137,
+        0.847002639064511,
+        0.48062470859699746
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "- Viện kiểm sát nhân dân tối cao;",
+      "bbox": [
+        0.1428571538414064,
+        0.47197268524532365,
+        0.38759724771262966,
+        0.4864346828143557
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "- Kiểm toán nhà nước;",
+      "bbox": [
+        0.1428571538414064,
+        0.48699523490851393,
+        0.3093861022528314,
+        0.501457232477546
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+      "bbox": [
+        0.1428571538414064,
+        0.5020178208158588,
+        0.5156580530220067,
+        0.5164798183848909
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "- Cơ quan trung ương của các tổ chức chính trị - xã hội;",
+      "bbox": [
+        0.1428571538414064,
+        0.5170403704790492,
+        0.55440330712449,
+        0.5315023680480812
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "- VPCP: BTCN, các PCN, Trợ lý TTg,",
+      "bbox": [
+        0.1428571538414064,
+        0.532062956386394,
+        0.4297606654928834,
+        0.5465249539554261
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "các Vụ, Cục, Công báo;",
+      "bbox": [
+        0.15671454921944505,
+        0.5470855060495843,
+        0.33322082640384965,
+        0.5615475036186164
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "- Lưu: VT, KTTH (2).",
+      "bbox": [
+        0.1428571538414064,
+        0.5621080557127747,
+        0.30783408073679747,
+        0.5765700532818067
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    }
+  }
+}

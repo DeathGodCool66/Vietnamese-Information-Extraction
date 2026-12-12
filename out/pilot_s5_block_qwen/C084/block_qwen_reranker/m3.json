@@ -1,0 +1,26 @@
+{
+  "document_id": "0028",
+  "schema_id": "S5",
+  "fields": [
+    {
+      "field_id": "document_number",
+      "value": "543/TB-VPCP"
+    },
+    {
+      "field_id": "issue_date",
+      "value": "ngày 22 tháng 10 năm 2026"
+    },
+    {
+      "field_id": "signer_name",
+      "value": "Mai Thị Thu Vân"
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "value": "18-KL/TW"
+    },
+    {
+      "field_id": "article_count",
+      "value": 0
+    }
+  ]
+}

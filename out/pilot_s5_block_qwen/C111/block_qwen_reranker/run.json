@@ -1,0 +1,22 @@
+{
+  "case_id": "C111",
+  "schema_id": "S5",
+  "document": "C:\\Users\\nhatvippro\\Desktop\\Semister 261\\VNIEv2\\dataset\\documents\\0037.pdf",
+  "pdf_type": "scanned",
+  "variant": "block_qwen_reranker",
+  "status": "ok",
+  "artifacts": [
+    "m1.json",
+    "m2.json",
+    "m3.json",
+    "m4.json",
+    "final.json"
+  ],
+  "failed_stage": null,
+  "error": null,
+  "shared_m1_seconds": 6.704,
+  "m1_reused_from": null,
+  "m2_seconds": 0.689843,
+  "m3_prompt_tokens": 1367,
+  "variant_seconds_excluding_m1": 3.364
+}

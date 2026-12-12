@@ -1,0 +1,33 @@
+{
+  "document_id": "0028",
+  "fields": {
+    "document_number": {
+      "value": "543/TB-VPCP",
+      "evidence": [
+        "Số: 543/TB-VPCP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 22 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 22 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Mai Thị Thu Vân",
+      "evidence": [
+        "Mai Thị Thu Vân"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "18-KL/TW",
+      "evidence": [
+        "Nghị quyết Đại hội XIV của Đảng, Kết luận số 18-KL/TW, Nghị quyết số 19-NQ/TW về đổi mới mô hình phát triển"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

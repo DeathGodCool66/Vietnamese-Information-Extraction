@@ -1,0 +1,36 @@
+{
+  "document_id": "0035",
+  "fields": {
+    "document_number": {
+      "value": "1970/QĐ-TTg",
+      "evidence": [
+        "Số: 1970/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 13 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 13 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Minh Hưng",
+      "evidence": [
+        "Lê Minh Hưng"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "39-NQ/TW",
+      "evidence": [
+        "Nghị quyết số 39-NQ/TW ngày 15 tháng 01 năm 2019 của Bộ Chính trị"
+      ]
+    },
+    "article_count": {
+      "value": 2,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2."
+      ]
+    }
+  }
+}

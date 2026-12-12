@@ -1,0 +1,40 @@
+{
+  "document_id": "0041",
+  "fields": {
+    "document_number": {
+      "value": "2005/QĐ-TTg",
+      "evidence": [
+        "Số: 2005 /QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 19 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 19 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Lê Minh Hưng",
+      "evidence": [
+        "Lê Minh Hưng"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "63/2025/QH15",
+      "evidence": [
+        "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15 ngày 18 tháng 02 năm 2025;"
+      ]
+    },
+    "article_count": {
+      "value": 6,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4.",
+        "Điều 5.",
+        "Điều 6."
+      ]
+    }
+  }
+}

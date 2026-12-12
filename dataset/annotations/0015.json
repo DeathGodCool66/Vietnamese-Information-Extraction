@@ -1,0 +1,40 @@
+{
+  "document_id": "0015",
+  "fields": {
+    "document_number": {
+      "value": "1948/QĐ-TTg",
+      "evidence": [
+        "Số: 1948/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 07 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 07 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Phạm Gia Túc",
+      "evidence": [
+        "Phạm Gia Túc"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "19/2026/NĐ-CP",
+      "evidence": [
+        "Nghị định số 19/2026/NĐ-CP ngày 14 tháng 01 năm 2026 của Chính phủ quy định về trình tự, thủ tục thẩm định dự án quan trọng quốc gia và giám sát, đánh giá đầu tư;"
+      ]
+    },
+    "article_count": {
+      "value": 6,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4.",
+        "Điều 5.",
+        "Điều 6."
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_id": "S5",
+  "fields": [
+    {
+      "id": "document_number",
+      "name": "Số ký hiệu",
+      "description": "Số ký hiệu của văn bản hiện tại",
+      "type": "string"
+    },
+    {
+      "id": "issue_date",
+      "name": "Ngày ban hành",
+      "description": "Ngày ban hành văn bản",
+      "type": "string"
+    },
+    {
+      "id": "signer_name",
+      "name": "Người ký",
+      "description": "Họ tên người ký văn bản",
+      "type": "string"
+    },
+    {
+      "id": "first_referenced_document_number",
+      "name": "Số ký hiệu dẫn chiếu đầu tiên",
+      "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+      "type": "string"
+    },
+    {
+      "id": "article_count",
+      "name": "Số điều",
+      "description": "Số điều được đánh số trong văn bản chính",
+      "type": "number"
+    }
+  ]
+}

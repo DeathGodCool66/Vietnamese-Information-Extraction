@@ -1,0 +1,26 @@
+{
+  "document_id": "0025",
+  "schema_id": "S5",
+  "fields": [
+    {
+      "field_id": "document_number",
+      "value": "2030/QĐ-TTg"
+    },
+    {
+      "field_id": "issue_date",
+      "value": null
+    },
+    {
+      "field_id": "signer_name",
+      "value": "Phạm Thị Thanh Trà"
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "value": "23/2023/QĐ-TTg"
+    },
+    {
+      "field_id": "article_count",
+      "value": 3
+    }
+  ]
+}

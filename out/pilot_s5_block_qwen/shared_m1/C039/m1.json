@@ -1,0 +1,526 @@
+{
+  "document_id": "0013",
+  "total_pages": 1,
+  "lines": {
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "VĂN PHÒNG CHÍNH PHỦ",
+      "bbox": [
+        0.16575963988487438,
+        0.06799762209350876,
+        0.42960275938174003,
+        0.08508906964734728
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.486433196975174,
+        0.06799762209350876,
+        0.9419735921315648,
+        0.08508906964734728
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5763131196424438,
+        0.08580285296587366,
+        0.8641907999968014,
+        0.10420903004263472
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Số: 10832/VPCP-QHĐP",
+      "bbox": [
+        0.18105652849117315,
+        0.12131116056102471,
+        0.41430760079694784,
+        0.13971733763778577
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "Hà Nội, ngày 24 tháng 10 năm 2026",
+      "bbox": [
+        0.5484572103913242,
+        0.11857957454871679,
+        0.892043377354649,
+        0.13698575162547785
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "V/v kiến nghị của cử tri và Nhân dân",
+      "bbox": [
+        0.14232469166659661,
+        0.14032897586777204,
+        0.4409390136406685,
+        0.15610569389868803
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "gửi đến Kỳ họp thứ 2, Quốc hội Khóa XVI",
+      "bbox": [
+        0.11836399631994951,
+        0.15671735025075156,
+        0.4649097302970798,
+        0.17249406828166752
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "Kính gửi:",
+      "bbox": [
+        0.3095658194499321,
+        0.21144774520765292,
+        0.402734551446175,
+        0.22985392228441398
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ;",
+      "bbox": [
+        0.39287817039896805,
+        0.23056769654190173,
+        0.8185337639711411,
+        0.24897387361866277
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "- Chủ tịch Ủy ban nhân dân các tỉnh, thành phố.",
+      "bbox": [
+        0.39287817039896805,
+        0.25325059324432153,
+        0.8589335850125904,
+        0.2716567703210826
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "Tại Phiên khai mạc Kỳ họp thứ 2, Quốc hội Khóa XVI, Đoàn Chủ tịch Ủy ban",
+      "bbox": [
+        0.19047620085021716,
+        0.30574227738550325,
+        0.9052555131556473,
+        0.32414843634018703
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "Trung ương Mặt trận Tổ quốc Việt Nam đã có Báo cáo số 103/BC-MTTW-ĐCT",
+      "bbox": [
+        0.1428571538414064,
+        0.32486222871975207,
+        0.9047620853920162,
+        0.34326838767443585
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "ngày 15 tháng 10 năm 2026 tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân",
+      "bbox": [
+        0.1428571538414064,
+        0.3439821800540009,
+        0.9047385058396299,
+        0.36238833900868467
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "gửi tới Kỳ họp (gửi kèm theo). Về việc này, Thủ tướng Chính phủ Lê Minh Hưng",
+      "bbox": [
+        0.1428571538414064,
+        0.3631021313882497,
+        0.9047854599048165,
+        0.3815082903429335
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "có ý kiến như sau:",
+      "bbox": [
+        0.1428571538414064,
+        0.3822220827224985,
+        0.314967664232095,
+        0.4006282416771823
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "1. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các",
+      "bbox": [
+        0.19047620085021716,
+        0.4155938155294314,
+        0.9047620853920162,
+        0.4339999744841152
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "tỉnh, thành phố theo chức năng, nhiệm vụ, thẩm quyền, nghiên cứu, tiếp thu, chủ",
+      "bbox": [
+        0.1428571538414064,
+        0.43471380310783475,
+        0.9047384033198369,
+        0.45311996206251853
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "động có giải pháp cụ thể, phù hợp, hiệu quả đối với những vấn đề cử tri, Nhân dân",
+      "bbox": [
+        0.1428571538414064,
+        0.45383375444208357,
+        0.9054438420153587,
+        0.47223991339676735
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "quan tâm và các kiến nghị của Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc",
+      "bbox": [
+        0.1428571538414064,
+        0.4729537057763324,
+        0.9052554106358545,
+        0.49135986473101617
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "Việt Nam tại Báo cáo số 103/BC-MTTW-ĐCT nêu trên; kịp thời báo cáo và đề xuất",
+      "bbox": [
+        0.1428571538414064,
+        0.4920736571105812,
+        0.9052555131556473,
+        0.510479816065265
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "kiến nghị với cấp có thẩm quyền đối với những vấn đề vượt thẩm quyền; trên cơ sở",
+      "bbox": [
+        0.1428571538414064,
+        0.51119360844483,
+        0.9049264246201693,
+        0.5295997673995138
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "đó, tổng hợp báo cáo gửi Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt",
+      "bbox": [
+        0.1428571538414064,
+        0.5303135597790788,
+        0.9052789901882407,
+        0.5487197187337626
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "Nam, đồng gửi Thủ tướng Chính phủ trước ngày 30 tháng 11 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.5494335111133276,
+        0.7904288854027602,
+        0.5678396700680114
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "2. Các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các tỉnh, thành phố tiếp tục",
+      "bbox": [
+        0.19047620085021716,
+        0.582805207676106,
+        0.9052557181952333,
+        0.6012113666307898
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "tăng cường phối hợp chặt chẽ, tạo điều kiện thuận lợi để Mặt trận Tổ quốc Việt Nam",
+      "bbox": [
+        0.1428571538414064,
+        0.6019251590103548,
+        0.9047617778326372,
+        0.6203313179650386
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "thực hiện tốt chức năng, nhiệm vụ được giao.",
+      "bbox": [
+        0.1428571538414064,
+        0.6210451103446036,
+        0.5696649161070282,
+        0.6394512692992874
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan, địa phương biết,",
+      "bbox": [
+        0.19047620085021716,
+        0.6465843363782289,
+        0.9047618803524302,
+        0.6668859921271897
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "thực hiện./.",
+      "bbox": [
+        0.1428571538414064,
+        0.6675878964240647,
+        0.24898297802365213,
+        0.6859940553787485
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.15192745156093562,
+        0.7199275725810941,
+        0.23115481165371193,
+        0.7343895701501262
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "KT.BỘ TRƯỞNG, CHỦ NHIỆM",
+      "bbox": [
+        0.5608919386021263,
+        0.7129536898289044,
+        0.8977526021061256,
+        0.7313598487835882
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "- Như trên;",
+      "bbox": [
+        0.15192745156093562,
+        0.7349501222442845,
+        0.23377847256580592,
+        0.7494121198133165
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "PHÓ CHỦ NHIỆM",
+      "bbox": [
+        0.6306861834280035,
+        0.7320736411631532,
+        0.8279583572802484,
+        0.750479800117837
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "- TTgCP, các Phó TTgCP (để b/c);",
+      "bbox": [
+        0.15192745156093562,
+        0.7499726719074747,
+        0.4100444946153529,
+        0.7644346694765068
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "- Đoàn Chủ tịch UBTW MTTQ Việt Nam;",
+      "bbox": [
+        0.15192745156093562,
+        0.7649952940589742,
+        0.4685412376640496,
+        0.7794572916280063
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "- Tổng Thư ký Quốc hội;",
+      "bbox": [
+        0.15192745156093562,
+        0.7800178437221645,
+        0.337949141776057,
+        0.7944798412911965
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "- Ủy ban Dân nguyện và Giám sát của QH;",
+      "bbox": [
+        0.15192745156093562,
+        0.7950403933853548,
+        0.470555238997217,
+        0.8095023909543869
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "- VPCP: BTCN, các PCN,",
+      "bbox": [
+        0.15192745156093562,
+        0.8100629430485451,
+        0.345788240856721,
+        0.8257125890736342
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p1_l44": {
+      "id": "p1_l44",
+      "page": 1,
+      "text": "các Vụ, Cục;",
+      "bbox": [
+        0.16083314093785517,
+        0.8262732136561015,
+        0.2549156190339888,
+        0.8407352112251336
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p1_l45": {
+      "id": "p1_l45",
+      "page": 1,
+      "text": "- Lưu: VT, QHĐP (2b) LĐM.",
+      "bbox": [
+        0.16082978341463494,
+        0.8412957633192919,
+        0.366831299784893,
+        0.8566912653327271
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p1_l46": {
+      "id": "p1_l46",
+      "page": 1,
+      "text": "Trần Anh Tiến",
+      "bbox": [
+        0.6535231849537031,
+        0.8402672267016775,
+        0.8051046450282924,
+        0.8586733856563613
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    }
+  }
+}

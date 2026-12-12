@@ -1,0 +1,4868 @@
+{
+  "document_id": "0009",
+  "total_pages": 9,
+  "lines": {
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "VIỆN KIẾM SÁT NHÂN DÂN",
+      "bbox": [
+        0.15169902912621358,
+        0.06025641025641026,
+        0.4229368932038835,
+        0.0782051282051282
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.8904340863227844
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4575242718446602,
+        0.06153846153846154,
+        0.8828883495145631,
+        0.07991452991452991
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.7386973242080489
+    },
+    "p1_l7": {
+      "id": "p1_l7",
+      "page": 1,
+      "text": "TỐI CAO",
+      "bbox": [
+        0.23968446601941748,
+        0.07905982905982906,
+        0.3300970873786408,
+        0.09829059829059829
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.8708508440426418
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5266990291262136,
+        0.0811965811965812,
+        0.8058252427184466,
+        0.09914529914529914
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.8552237130977489
+    },
+    "p1_l9": {
+      "id": "p1_l9",
+      "page": 1,
+      "text": "Số 15/2026/TT VKSTC",
+      "bbox": [
+        0.16262135922330098,
+        0.11623931623931624,
+        0.4065533980582524,
+        0.1346153846153846
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.8578067751307237
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Hà Nội, ngày 26 tháng 10năm 2026",
+      "bbox": [
+        0.5849514563106796,
+        0.11538461538461539,
+        0.8974514563106796,
+        0.13376068376068376
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.8418343737721443
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "THÔNG TƯ",
+      "bbox": [
+        0.4587378640776699,
+        0.17094017094017094,
+        0.5904126213592233,
+        0.18974358974358974
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.8897892609238625
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "Hướng dẫn một số điều của Luật Giám định tư pháp",
+      "bbox": [
+        0.25910194174757284,
+        0.18974358974358974,
+        0.7936893203883495,
+        0.21196581196581196
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.8812002349568873
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "trong ngành Kiểm sát nhân dân",
+      "bbox": [
+        0.341626213592233,
+        0.2123931623931624,
+        0.6632281553398058,
+        0.2282051282051282
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.8833745718002319
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "Căn cử Luật Tổ chức Viện kiểm sát nhân dân số 63/2014/QH13 đã được sửa",
+      "bbox": [
+        0.2111650485436893,
+        0.2594017094017094,
+        0.9071601941747572,
+        0.2799145299145299
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.8354154854019483
+    },
+    "p1_l15": {
+      "id": "p1_l15",
+      "page": 1,
+      "text": "đói, bổ sung một số điều theo Luật số 82/2025/QH15;",
+      "bbox": [
+        0.1407766990291262,
+        0.2782051282051282,
+        0.6140776699029126,
+        0.29615384615384616
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.8559974724171209
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "Căn cứ Luật Giám định tư pháp số 105/2025/QH15;",
+      "bbox": [
+        0.2111650485436893,
+        0.30299145299145297,
+        0.6741504854368932,
+        0.3217948717948718
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.8153519400832604
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "Căn cứ Nghị đinh số 177/2026/NĐ-CP ngày 19 tháng 5 năm 2026 của Chính Thuy",
+      "bbox": [
+        0.2111650485436893,
+        0.3282051282051282,
+        0.9065533980582524,
+        0.34615384615384615
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.7568269742741471
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "phủ quy định chi tiết một số điều và biện pháp thi hành Luật Giám định tư pháp (sau",
+      "bbox": [
+        0.13713592233009708,
+        0.34615384615384615,
+        0.9065533980582524,
+        0.3658119658119658
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.8953427859099514
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "đây goi tắt là Nghị định số 177/2026/NĐ-CP);",
+      "bbox": [
+        0.1383495145631068,
+        0.36495726495726494,
+        0.5491504854368932,
+        0.382051282051282
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.8186626504175365
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "Theo đề nghị của Chánh Văn phòng Viện kiểm sát nhân dân tối cao;",
+      "bbox": [
+        0.2087378640776699,
+        0.38846153846153847,
+        0.8125,
+        0.4076923076923077
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.7567127323464343
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "Viện trưởng Viên kiểm sát nhân dân tôi cao ban hành Thông tư hướng dẫn một",
+      "bbox": [
+        0.2099514563106796,
+        0.4132478632478632,
+        0.9053398058252428,
+        0.4329059829059829
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.8306082182563841
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "số điều của Luật Giám định tư pháp trong ngành Kiêm sát nhân dân",
+      "bbox": [
+        0.13713592233009708,
+        0.4311965811965812,
+        0.745752427184466,
+        0.4517094017094017
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.7787516705885336
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "CHƯƠNG TH",
+      "bbox": [
+        0.4654126213592233,
+        0.4670940170940171,
+        0.5825242718446602,
+        0.48376068376068376
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.6949910819530487
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "QUY ĐỊNH CHUNG",
+      "bbox": [
+        0.4229368932038835,
+        0.4858974358974359,
+        0.6219660194174758,
+        0.502991452991453
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.8944589921406337
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "Điều 1. Phạm vi điều chính",
+      "bbox": [
+        0.2099514563106796,
+        0.5217948717948718,
+        0.4654126213592233,
+        0.5384615384615384
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.86055110509579
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "Thông tr này hướng dẫn một số nội dung của Luật Giám định tư pháp, gồm: thu nhiều",
+      "bbox": [
+        0.2099514563106796,
+        0.5461538461538461,
+        0.904126213592233,
+        0.564957264957265
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.8098004123678914
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "trách nhiêm quản lý hoạt đông giám định tư pháp của Viên kiêm sát nhân dân tôi cao;",
+      "bbox": [
+        0.1383495145631068,
+        0.5662393162393162,
+        0.904126213592233,
+        0.5820512820512821
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.8297001908222834
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "tiêu chuân bồ nhiêm, việc bố nhiêm, bố nhiêm lại, miễn nhiệm giám định viên tư pháp;",
+      "bbox": [
+        0.13713592233009708,
+        0.582905982905983,
+        0.9029126213592233,
+        0.6
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.7854419186390856
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "cáp lập, cấp lại, thu hôi thẻ giám định viên tư pháp, tổ chức, quyên hạn của tổ nhang",
+      "bbox": [
+        0.13713592233009708,
+        0.6008547008547008,
+        0.9029126213592233,
+        0.617948717948718
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.7728474980050867
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "chức giám định tư pháp công lập thuộc Viên kiêm sát nhân dân tôi cao, chi phí giám nhang",
+      "bbox": [
+        0.13713592233009708,
+        0.6188034188034188,
+        0.904126213592233,
+        0.6358974358974359
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.8180525144869155
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "định tư pháp, chế độ, chính sách đôi với người giám định tư pháp. thu tri",
+      "bbox": [
+        0.1383495145631068,
+        0.6367521367521367,
+        0.7178398058252428,
+        0.6538461538461539
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.7659747743436808
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "Điều 2. Đối tượng áp dụng",
+      "bbox": [
+        0.20509708737864077,
+        0.6585470085470085,
+        0.46116504854368934,
+        0.6807692307692308
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.8748720407485961
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "Phòng Giám định kỹ thuật hình sự thuộc Viên kiêm sát nhân dân tôi cao (sau",
+      "bbox": [
+        0.2087378640776699,
+        0.6876068376068376,
+        0.904126213592233,
+        0.7029914529914529
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7887508032280345
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "đây gọi tất là Phòng Giám định kỹ thuật hình sự), giám định viên tư pháp, người giúp thuy nha",
+      "bbox": [
+        0.13713592233009708,
+        0.7047008547008548,
+        0.9029126213592233,
+        0.7217948717948718
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.8348659679133404
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "và viếc cho giám đình viên và người tiếp nhận trưng cấu, yêu câu giám định kỹ thuật hinh thuy nha",
+      "bbox": [
+        0.1383495145631068,
+        0.7247863247863248,
+        0.9016990291262136,
+        0.7384615384615385
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.7807064142423806
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "sự cua ngành Kiểm sát nhân dân",
+      "bbox": [
+        0.13713592233009708,
+        0.7431623931623932,
+        0.42839805825242716,
+        0.7564102564102564
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.8356487303972244
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "2. Cơ quan, đơn vị, cá nhân có liên quan đên việc bổ nhiêm lai, miễn nhiều",
+      "bbox": [
+        0.20509708737864077,
+        0.764102564102564,
+        0.9016990291262136,
+        0.782051282051282
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.711134454727858
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "nhiêm, cấp thé, cập lại thẻ và thu hôi thẻ giám định viên tư pháp trong ngành Kiêm sát thuy",
+      "bbox": [
+        0.13713592233009708,
+        0.7841880341880342,
+        0.904126213592233,
+        0.8
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.8114600056880399
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "nhân dân",
+      "bbox": [
+        0.13592233009708737,
+        0.802991452991453,
+        0.22330097087378642,
+        0.8170940170940171
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.8928640261292458
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "3 Người trưng câu giám định tư pháp, người yêu cầu giáp và các tri nhiều",
+      "bbox": [
+        0.20631067961165048,
+        0.8264957264957264,
+        0.904126213592233,
+        0.8423076923076923
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.6776513904333115
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "các cơ quan, đơn vị, cá nhân khác có liền quan đến hoạt động giám định tư pháp trong lĩnh thuy",
+      "bbox": [
+        0.13713592233009708,
+        0.8452991452991453,
+        0.9029126213592233,
+        0.8611111111111112
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.8338634279997725
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "vực kỹ thuật hình sự thuộc ngành Kiếm sát nhân dân",
+      "bbox": [
+        0.13470873786407767,
+        0.8615384615384616,
+        0.6061893203883495,
+        0.8799145299145299
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.886058623790741
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "Điều 3. Giải thích từ ngữ",
+      "bbox": [
+        0.20752427184466019,
+        0.8867521367521367,
+        0.4429611650485437,
+        0.9038461538461539
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.8934514212608338
+    },
+    "p1_l44": {
+      "id": "p1_l44",
+      "page": 1,
+      "text": "1. Người giúp việc cho giám định viên tư pháp\" là trợ lý, kỹ thuật viên và",
+      "bbox": [
+        0.20631067961165048,
+        0.9111111111111111,
+        0.9065533980582524,
+        0.9303418803418804
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.8285366260470488
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "những người khác hỗ trơ giám định viên tư pháp được Trưởng phòng Phòng Giám dinh thuy nha",
+      "bbox": [
+        0.14603365384615385,
+        0.06335616438356165,
+        0.9074519230769231,
+        0.08047945205479452
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.7947531643769016
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "kỹ thuật hình sự phân công tham gia trực tiếp vào quá trình thực hiện giám định thuy",
+      "bbox": [
+        0.14723557692307693,
+        0.08261986301369863,
+        0.8479567307692307,
+        0.09845890410958905
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.8404445029621901
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "2 ?Người tiếp nhân trưng cầu, yêu câu giám định? là công chức của Phòng Giám",
+      "bbox": [
+        0.21634615384615385,
+        0.1053082191780822,
+        0.9074519230769231,
+        0.1228595890410959
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.7931096154416717
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "định kỹ thuật hình sự được giao làm đầu môi tiếp nhận hô sơ trưng cầu, yêu câu giám định thuy nha",
+      "bbox": [
+        0.1484375,
+        0.125,
+        0.90625,
+        0.1404109589041096
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.8148704140456682
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "Điều 4. Tổ chức giám định tư pháp công lập thuộc Viện kiểm sát nhân dân thuy nha",
+      "bbox": [
+        0.21754807692307693,
+        0.1468321917808219,
+        0.90625,
+        0.16652397260273974
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.679933155170427
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "tối cao",
+      "bbox": [
+        0.14302884615384615,
+        0.16267123287671234,
+        0.21334134615384615,
+        0.1853595890410959
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.8902972255434308
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "Phòng Giám định kỹ thuật hình sự là tổ chức giám định tư pháp công lập về kỹ thi thi thi thi thi thi thi thi thi thi thi thi thi",
+      "bbox": [
+        0.21334134615384615,
+        0.1896404109589041,
+        0.90625,
+        0.2093321917808219
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.630151895358581
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "thuật hình sự, có tr cách pháp nhân, có tài khoản, con dâu riêng theo quy định của pháp thu trinh",
+      "bbox": [
+        0.14483173076923078,
+        0.20847602739726026,
+        0.90625,
+        0.2264554794520548
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.8054026806354523
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "luật thực hiện chức năng giám định kỹ thuật hình sự theo quy định của pháp luật thuy",
+      "bbox": [
+        0.14603365384615385,
+        0.2281678082191781,
+        0.8569711538461539,
+        0.24357876712328766
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.800290996104144
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "1.Cơ cấu tổ chức của Phòng Giám định kỹ thuật hình sự:",
+      "bbox": [
+        0.21634615384615385,
+        0.25,
+        0.71875,
+        0.2679794520547945
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.6120625471726793
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "Va Paòa Phòng Giám định kỹ thuật hình sự là đơn vị thuộc Văn phòng Viên kiêm sát thu thuy",
+      "bbox": [
+        0.21754807692307693,
+        0.276541095890411,
+        0.9074519230769231,
+        0.2923801369863014
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.7585878223999516
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "nhân dân tôi cao, chiu sư quản lý, chỉ đao của Chánh Văn piòm sát nhân dân thuy",
+      "bbox": [
+        0.14603365384615385,
+        0.2962328767123288,
+        0.9050480769230769,
+        0.3095034246575342
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.7254723122950351
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "thi tối cao về tổ chức, cán bộ, hành chính, tài chính, tài sản, cơ sở vật chất và các điều kiên",
+      "bbox": [
+        0.14483173076923078,
+        0.3116438356164384,
+        0.9050480769230769,
+        0.3283390410958904
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.8662994499318302
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "bảo đảm hoạt động theo quy định của pháp luật và quy định của Viện kiểm sát nhân dân thuy như",
+      "bbox": [
+        0.14302884615384615,
+        0.3287671232876712,
+        0.90625,
+        0.3476027397260274
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.8229935040236801
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "tối cao",
+      "bbox": [
+        0.14302884615384615,
+        0.3476027397260274,
+        0.21334134615384615,
+        0.3647260273972603
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.889716352735247
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "bị Phòng Giám định kỹ thuật hình sự có Trưởng phòng, Phó Trường phòng nhang",
+      "bbox": [
+        0.21454326923076922,
+        0.3728595890410959,
+        0.9038461538461539,
+        0.3899828767123288
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.7603444328442925
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "nguy giám đình viên tư pháp, người giún viếc cho giám đình viên tư pháp và công chức thu trinh",
+      "bbox": [
+        0.14603365384615385,
+        0.3929794520547945,
+        0.9038461538461539,
+        0.40625
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.7634863538786452
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "khác Việc bô tri, sắp xếp công chức và xác định biên chế của Phòng Giám định kỹ thuy",
+      "bbox": [
+        0.14483173076923078,
+        0.4092465753424658,
+        0.9038461538461539,
+        0.4250856164383562
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.7573446339077275
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "thuật hình sự do Viện trưởng Viện kiêm sát nhân dân tôi cao quyết định trên cơ sở thái",
+      "bbox": [
+        0.14483173076923078,
+        0.4272260273972603,
+        0.90625,
+        0.4430650684931507
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.8374997244289751
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "và vi trí việc làm, yêu câu nhiêm vu và trong phạm vi tổng biên chế được cấp có thâm như nha",
+      "bbox": [
+        0.14483173076923078,
+        0.4443493150684932,
+        0.9038461538461539,
+        0.4601883561643836
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.7739028296572097
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "quyền giao.",
+      "bbox": [
+        0.14483173076923078,
+        0.464041095890411,
+        0.2536057692307692,
+        0.4803082191780822
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.8442203131589022
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "Trưởng phòng, Phó Trưởng phòng phụ trách chuyên môn về giám định tư pháp thu trinh",
+      "bbox": [
+        0.21514423076923078,
+        0.4884417808219178,
+        0.9050480769230769,
+        0.5038527397260274
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.7618630825626579
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "phải là giám định viên tư pháp.",
+      "bbox": [
+        0.14483173076923078,
+        0.5064212328767124,
+        0.4176682692307692,
+        0.521832191780822
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.8953787011484946
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "2.Phòng Giám định kỹ thuật hình sự có nhiệm vụ, quyền hạn:",
+      "bbox": [
+        0.21334134615384615,
+        0.528681506849315,
+        0.7602163461538461,
+        0.5475171232876712
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.6822635639972728
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "a la a la ) Thực hiên nhiêm vu giám định kỹ thuật hình sự về âm thanh, kỹ thuật số và nghiệt",
+      "bbox": [
+        0.21514423076923078,
+        0.5556506849315068,
+        0.9050480769230769,
+        0.5710616438356164
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.7455710945160765
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "điện tư theo quy đinh cua puát",
+      "bbox": [
+        0.14723557692307693,
+        0.5757705479452054,
+        0.45853365384615385,
+        0.589041095890411
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.8142313361167908
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "bi bổ Tổ chức hoặc phôi hợp tổ chức, tham dự tấp huân, tham gia bôi dưỡng, nghiên thu nhiều",
+      "bbox": [
+        0.21514423076923078,
+        0.598458904109589,
+        0.9038461538461539,
+        0.6138698630136986
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.7717871460449565
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "cứu, trao đôi kinh nghiêm về nghiệp vụ giám định kỹ trung và ngoài nước;",
+      "bbox": [
+        0.14483173076923078,
+        0.6172945205479452,
+        0.9038461538461539,
+        0.6327054794520548
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.7194519226693294
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "chiếp phôi hợp với tổ chức giám đình, tố chức chuyên môn, chuyên gia và cá nhân có năng thuy nha",
+      "bbox": [
+        0.14483173076923078,
+        0.6361301369863014,
+        0.9038461538461539,
+        0.6494006849315068
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7767183568018178
+    },
+    "p2_l31": {
+      "id": "p2_l31",
+      "page": 2,
+      "text": "là lực ở nước ngoài thực hiện hoạt động giám định kỹ theo yêu câu tương trợng thuy như",
+      "bbox": [
+        0.14302884615384615,
+        0.6523972602739726,
+        0.9050480769230769,
+        0.6686643835616438
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.7794693049996398
+    },
+    "p2_l32": {
+      "id": "p2_l32",
+      "page": 2,
+      "text": "the tư pháp về hình sự hoặc theo quy định của pháp luật về hợp tác quốc tê, liên quan đến thu nha nha",
+      "bbox": [
+        0.14302884615384615,
+        0.6695205479452054,
+        0.9050480769230769,
+        0.6866438356164384
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.7871333472799547
+    },
+    "p2_l33": {
+      "id": "p2_l33",
+      "page": 2,
+      "text": "chuyên ngành âm thanh, kỹ thuật số và điện tử;",
+      "bbox": [
+        0.14423076923076922,
+        0.6883561643835616,
+        0.5588942307692307,
+        0.7046232876712328
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.6099002636573484
+    },
+    "p2_l34": {
+      "id": "p2_l34",
+      "page": 2,
+      "text": "Quản lý, sử dụng tài chính, cơ sở vật chất, phương bi kỹ thuật thu",
+      "bbox": [
+        0.21514423076923078,
+        0.7131849315068494,
+        0.9026442307692307,
+        0.7290239726027398
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.6777358532113873
+    },
+    "p2_l35": {
+      "id": "p2_l35",
+      "page": 2,
+      "text": "thiết bị máy móc theo quy định; đề xuất mua săm trang bị, phương tiên phục vụ công thuy",
+      "bbox": [
+        0.14483173076923078,
+        0.7311643835616438,
+        0.9038461538461539,
+        0.7470034246575342
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.8060476620282445
+    },
+    "p2_l36": {
+      "id": "p2_l36",
+      "page": 2,
+      "text": "tác giám định;",
+      "bbox": [
+        0.14302884615384615,
+        0.75,
+        0.27103365384615385,
+        0.7654109589041096
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.9012015121323722
+    },
+    "p2_l37": {
+      "id": "p2_l37",
+      "page": 2,
+      "text": "di đề xuất người đủ điều kiên, không đủ điều kiên đề Viện trưởng Viên kiêm sát thuy",
+      "bbox": [
+        0.21514423076923078,
+        0.7735445205479452,
+        0.9050480769230769,
+        0.7889554794520548
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.7104495558695695
+    },
+    "p2_l38": {
+      "id": "p2_l38",
+      "page": 2,
+      "text": "nhân dân tối cao bố nhiêm, bô nhiệm lại, miền nhiệm, cập, cập lại thê giám",
+      "bbox": [
+        0.14423076923076922,
+        0.7923801369863014,
+        0.9038461538461539,
+        0.807791095890411
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.738582416268235
+    },
+    "p2_l39": {
+      "id": "p2_l39",
+      "page": 2,
+      "text": "định viên tư pháp;",
+      "bbox": [
+        0.14362980769230768,
+        0.809931506849315,
+        0.30228365384615385,
+        0.8283390410958904
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.8786856763892703
+    },
+    "p2_l40": {
+      "id": "p2_l40",
+      "page": 2,
+      "text": "dị Phối hợp với cơ quan, tổ chức, cá nhân có liên quan trong hoạt động chuyên thuy",
+      "bbox": [
+        0.21514423076923078,
+        0.8334760273972602,
+        0.90625,
+        0.8514554794520548
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.6729726275476087
+    },
+    "p2_l41": {
+      "id": "p2_l41",
+      "page": 2,
+      "text": "môn giám dịnh tư pháp phục vụ hoạt động khời tổ, điều tra, truy tô, xét xử và giải quyết nhang thuy",
+      "bbox": [
+        0.14302884615384615,
+        0.8514554794520548,
+        0.90625,
+        0.8694349315068494
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.8073958164453506
+    },
+    "p2_l42": {
+      "id": "p2_l42",
+      "page": 2,
+      "text": "Vụ việc theo quy dinh của pháp luật",
+      "bbox": [
+        0.14603365384615385,
+        0.8732876712328768,
+        0.4621394230769231,
+        0.8865582191780822
+      ],
+      "reading_order": 41,
+      "ocr_confidence": 0.45920212737849503
+    },
+    "p2_l43": {
+      "id": "p2_l43",
+      "page": 2,
+      "text": "Be) Hướng dẫn nghiệp vu, giải đáp khó khăn, vướng mắc phát sinh trong hoạt thuy",
+      "bbox": [
+        0.21454326923076922,
+        0.8938356164383562,
+        0.9074519230769231,
+        0.9130993150684932
+      ],
+      "reading_order": 42,
+      "ocr_confidence": 0.624747299748223
+    },
+    "p3_l2": {
+      "id": "p3_l2",
+      "page": 3,
+      "text": "động giám định tư pháp đôi với các đơn vị trong Ngành, xây dựng, quản lý và khai thác thu người",
+      "bbox": [
+        0.14199029126213591,
+        0.06789069171648164,
+        0.9065533980582524,
+        0.08368915456874466
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.7225447718216025
+    },
+    "p3_l3": {
+      "id": "p3_l3",
+      "page": 3,
+      "text": "cơ sở dữ liệu chuyên ngành phục vu công tác giám định tư pháp;",
+      "bbox": [
+        0.1407766990291262,
+        0.08667805294619983,
+        0.7099514563106796,
+        0.10247651579846286
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.759869804084301
+    },
+    "p3_l4": {
+      "id": "p3_l4",
+      "page": 3,
+      "text": "Trong) Thực hiện sơ kết, tông kết, đánh giá và xây dựng báo cáo về công tác giám nhang",
+      "bbox": [
+        0.21177184466019416,
+        0.11016225448334757,
+        0.9065533980582524,
+        0.1259607173356106
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.8023421761833809
+    },
+    "p3_l5": {
+      "id": "p3_l5",
+      "page": 3,
+      "text": "định tư pháp theo chức năng, nhiêm vụ khi có yêu câu có thâm quyền;",
+      "bbox": [
+        0.14199029126213591,
+        0.12894961571306576,
+        0.8683252427184466,
+        0.1443210930828352
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.7163480433324972
+    },
+    "p3_l6": {
+      "id": "p3_l6",
+      "page": 3,
+      "text": "bi bị Trường hợp thuê cá nhân, tổ chức trong nước hoặc nước ngoài thực hiên giám thuy như",
+      "bbox": [
+        0.2099514563106796,
+        0.1524338172502135,
+        0.9065533980582524,
+        0.16780529461998292
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.7765511817644152
+    },
+    "p3_l7": {
+      "id": "p3_l7",
+      "page": 3,
+      "text": "và đinh tư pháp, viếc quản lý, bảo quản và bảo mất thông tin, tài liêu, mâu vất và các thông nhang",
+      "bbox": [
+        0.14199029126213591,
+        0.17207514944491886,
+        0.9065533980582524,
+        0.18531169940222034
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.8047194839740286
+    },
+    "p3_l8": {
+      "id": "p3_l8",
+      "page": 3,
+      "text": "tin khác có liên quan đền vụ việc giám định phải thực hiên theo quy định của Luật Giám",
+      "bbox": [
+        0.1395631067961165,
+        0.1883005977796755,
+        0.9071601941747572,
+        0.2040990606319385
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.7357575369829481
+    },
+    "p3_l9": {
+      "id": "p3_l9",
+      "page": 3,
+      "text": "định tư pháp và pháp luật có liên quan;",
+      "bbox": [
+        0.1407766990291262,
+        0.20623398804440649,
+        0.4842233009708738,
+        0.2220324508966695
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.8739321690339309
+    },
+    "p3_l10": {
+      "id": "p3_l10",
+      "page": 3,
+      "text": "1 Thực hiện các nhiệm vụ, quyền hạn khác do Chánh Văn phòng Viên kiểm sát thuy",
+      "bbox": [
+        0.2087378640776699,
+        0.22886421861656703,
+        0.9071601941747572,
+        0.24594363791631085
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.7708772058997836
+    },
+    "p3_l11": {
+      "id": "p3_l11",
+      "page": 3,
+      "text": "nhân dân tôi cao, Viện trưởng Viên kiểm sát nhân dân tôi cao phân công theo quy định",
+      "bbox": [
+        0.1395631067961165,
+        0.24765157984628522,
+        0.9071601941747572,
+        0.26345004269854827
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.7219201503733618
+    },
+    "p3_l12": {
+      "id": "p3_l12",
+      "page": 3,
+      "text": "của pháp luật và quy định của ngành Kiếm dân",
+      "bbox": [
+        0.1395631067961165,
+        0.26473099914602904,
+        0.6371359223300971,
+        0.28223740392826646
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.6538003718273507
+    },
+    "p3_l13": {
+      "id": "p3_l13",
+      "page": 3,
+      "text": "CHƯƠNG II",
+      "bbox": [
+        0.46055825242718446,
+        0.29931682322801023,
+        0.587378640776699,
+        0.31725021349274124
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.8788388040330675
+    },
+    "p3_l14": {
+      "id": "p3_l14",
+      "page": 3,
+      "text": "QUẢN LÝ HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP",
+      "bbox": [
+        0.28701456310679613,
+        0.31725021349274124,
+        0.7609223300970874,
+        0.33432963279248507
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.613262201845646
+    },
+    "p3_l15": {
+      "id": "p3_l15",
+      "page": 3,
+      "text": "Điều 5. Nội dung quản lý hoạt động giám định tư pháp của Viện kiếm sát thuy",
+      "bbox": [
+        0.2087378640776699,
+        0.35311699402220326,
+        0.9071601941747572,
+        0.37190435525192145
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.7824213533174424
+    },
+    "p3_l16": {
+      "id": "p3_l16",
+      "page": 3,
+      "text": "nhân dân tối cao",
+      "bbox": [
+        0.1383495145631068,
+        0.37105038428693426,
+        0.2991504854368932,
+        0.3889837745516652
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.8987607061862946
+    },
+    "p3_l17": {
+      "id": "p3_l17",
+      "page": 3,
+      "text": "Viện kiểm sát nhân dân tối cao thực hiện quản lý hoạt động giám định tư pháp thuy nha",
+      "bbox": [
+        0.2111650485436893,
+        0.3962425277540564,
+        0.9071601941747572,
+        0.41417591801878734
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.8285531178116798
+    },
+    "p3_l18": {
+      "id": "p3_l18",
+      "page": 3,
+      "text": "thuộc thum quyên, bao gồm: bồ nhiêm, bố nhiêm lại, cập, cập lại, thu hôi nhiều nhiều thu thu thu nhiên nhiên nhiên nhiên nhiên nh",
+      "bbox": [
+        0.1395631067961165,
+        0.41545687446626817,
+        0.9071601941747572,
+        0.43125533731853116
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.5857573714136153
+    },
+    "p3_l19": {
+      "id": "p3_l19",
+      "page": 3,
+      "text": "thẻ giám định viên tư pháp, lập, đăng tải, cập nhật danh sách giám định viên tư pháp;",
+      "bbox": [
+        0.1395631067961165,
+        0.43424423569598636,
+        0.9065533980582524,
+        0.45004269854824935
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.7111889887896795
+    },
+    "p3_l20": {
+      "id": "p3_l20",
+      "page": 3,
+      "text": "điều kiên hoạt đông, đảo tạo, bôi dưỡng, quản lý, kiêm tra, giám sát hoạt động giám định thu trinh",
+      "bbox": [
+        0.1407766990291262,
+        0.4517506404782237,
+        0.9071601941747572,
+        0.4671221178479932
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.7148753881704908
+    },
+    "p3_l21": {
+      "id": "p3_l21",
+      "page": 3,
+      "text": "the tư pháp, thông kê, đánh giá, sơ kết, tông kết, tôn vinh, khen thưởng tô chức, cá nhân có nha nha",
+      "bbox": [
+        0.1383495145631068,
+        0.46797608881298036,
+        0.9065533980582524,
+        0.4850555081127242
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.709927578146259
+    },
+    "p3_l22": {
+      "id": "p3_l22",
+      "page": 3,
+      "text": "thành tích xuất sắc trong hoạt đông giám định tư pháp và thực hiện chế độ báo cáo theo thu thuy",
+      "bbox": [
+        0.1383495145631068,
+        0.48590947907771137,
+        0.9065533980582524,
+        0.5029888983774552
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.7287134166468273
+    },
+    "p3_l23": {
+      "id": "p3_l23",
+      "page": 3,
+      "text": "quy định của pháp luật.",
+      "bbox": [
+        0.1383495145631068,
+        0.5046968403074296,
+        0.345873786407767,
+        0.5217762596071733
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.8893116064693617
+    },
+    "p3_l24": {
+      "id": "p3_l24",
+      "page": 3,
+      "text": "Điều 6. Trách nhiệm của các đơn vị thuộc Viện kiếm sát nhân dân tối cao",
+      "bbox": [
+        0.2087378640776699,
+        0.5281810418445773,
+        0.9065533980582524,
+        0.5461144321093083
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.8134609633125365
+    },
+    "p3_l25": {
+      "id": "p3_l25",
+      "page": 3,
+      "text": "trong quản lý hoạt động giám định tư pháp",
+      "bbox": [
+        0.1395631067961165,
+        0.5478223740392827,
+        0.5455097087378641,
+        0.5649017933390265
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.902188324346775
+    },
+    "p3_l26": {
+      "id": "p3_l26",
+      "page": 3,
+      "text": "Văn phòng thực hiện nội dung quản lý hoạt động giám định tư pháp",
+      "bbox": [
+        0.2111650485436893,
+        0.5734415029888984,
+        0.8367718446601942,
+        0.5892399658411615
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.7615546699832467
+    },
+    "p3_l27": {
+      "id": "p3_l27",
+      "page": 3,
+      "text": "Via Na) Quản lý, chỉ đạo Phòng Giám định kỹ thuật hình sự về công tác hành chính thuy",
+      "bbox": [
+        0.2099514563106796,
+        0.5960717335610589,
+        0.9065533980582524,
+        0.61400512382579
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.8030317915582109
+    },
+    "p3_l28": {
+      "id": "p3_l28",
+      "page": 3,
+      "text": "theo chức năng, nhiệm vụ, quyên hạn được giao;",
+      "bbox": [
+        0.1395631067961165,
+        0.6165670367207515,
+        0.5716019417475728,
+        0.6319385140905209
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.6532073803246021
+    },
+    "p3_l29": {
+      "id": "p3_l29",
+      "page": 3,
+      "text": "bi bi Chủ trì, phối hợp với các cơ quan, đơn vị chuyên môn hoặc có liên quan tổ tháng",
+      "bbox": [
+        0.20752427184466019,
+        0.6374893253629377,
+        0.9071601941747572,
+        0.6562766865926558
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.796883165403161
+    },
+    "p3_l30": {
+      "id": "p3_l30",
+      "page": 3,
+      "text": "chức tuyên truyền, phố biên pháp luật về giám định tư pháp;",
+      "bbox": [
+        0.1395631067961165,
+        0.659265584970111,
+        0.6705097087378641,
+        0.6750640478223741
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7681641863783201
+    },
+    "p3_l31": {
+      "id": "p3_l31",
+      "page": 3,
+      "text": "Chic c) Rà soát, lựa chọn công chức đủ tiêu chuẩn bổ nhiệm lại giám định thuy",
+      "bbox": [
+        0.2087378640776699,
+        0.6806148590947908,
+        0.9065533980582524,
+        0.6998292058070026
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.7729833996431394
+    },
+    "p3_l32": {
+      "id": "p3_l32",
+      "page": 3,
+      "text": "viên tư pháp, đề xuất hồ sơ đề nghị bố nhiêm, bồ nhiệm lại, miễn nhiêm, cấp, cấp lại",
+      "bbox": [
+        0.1383495145631068,
+        0.6998292058070026,
+        0.904126213592233,
+        0.71733561058924
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.8255225709457507
+    },
+    "p3_l33": {
+      "id": "p3_l33",
+      "page": 3,
+      "text": "thu hồi thẻ giám định viên tư pháp;",
+      "bbox": [
+        0.1383495145631068,
+        0.7186165670367207,
+        0.4508495145631068,
+        0.7361229718189581
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.887505853176117
+    },
+    "p3_l34": {
+      "id": "p3_l34",
+      "page": 3,
+      "text": "di thực hiên sơ kết, tổng kết, đánh giá và báo cáo về hoạt định tung",
+      "bbox": [
+        0.2087378640776699,
+        0.7412467976088813,
+        0.9071601941747572,
+        0.7600341588385995
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.740046603557391
+    },
+    "p3_l35": {
+      "id": "p3_l35",
+      "page": 3,
+      "text": "pháp trong lĩnh vực kỹ thuật hình sự;",
+      "bbox": [
+        0.1383495145631068,
+        0.7634500426985482,
+        0.4678398058252427,
+        0.7788215200683177
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.886894661027032
+    },
+    "p3_l36": {
+      "id": "p3_l36",
+      "page": 3,
+      "text": "đị Đề xuất, thực hiên chế độ thi đua khen thưởng, kỷ luật đôi với cá nhân, tổ",
+      "bbox": [
+        0.2099514563106796,
+        0.7852263023057217,
+        0.9065533980582524,
+        0.8023057216054654
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.811910479221233
+    },
+    "p3_l37": {
+      "id": "p3_l37",
+      "page": 3,
+      "text": "chức giám định tư pháp theo quy định của pháp luật;",
+      "bbox": [
+        0.1407766990291262,
+        0.8052946199829206,
+        0.6037621359223301,
+        0.8210930828351836
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.680019388269437
+    },
+    "p3_l38": {
+      "id": "p3_l38",
+      "page": 3,
+      "text": "Te 1) Chủ trì, phối hợp với Cục Tài chính lập dự toán, bảo đảm thanh toán, quyết nhang",
+      "bbox": [
+        0.2099514563106796,
+        0.8274978650725875,
+        0.9065533980582524,
+        0.8462852263023057
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.7984028869223866
+    },
+    "p3_l39": {
+      "id": "p3_l39",
+      "page": 3,
+      "text": "toán kinh phí phục vụ hoạt động giám định tư pháp theo quy định của pháp luật;",
+      "bbox": [
+        0.1383495145631068,
+        0.8467122117847993,
+        0.845873786407767,
+        0.8650725875320239
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.8299706747426706
+    },
+    "p3_l40": {
+      "id": "p3_l40",
+      "page": 3,
+      "text": "Ngo gảo đảm cơ sở vật chất, phương tiện, trang thiết bị và các điều kiện cân thiết thuy",
+      "bbox": [
+        0.2099514563106796,
+        0.8689154568744663,
+        0.9071601941747572,
+        0.8906917164816396
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.8194265017906824
+    },
+    "p3_l41": {
+      "id": "p3_l41",
+      "page": 3,
+      "text": "khác phục vụ hoạt động giám định tư pháp theo quy định",
+      "bbox": [
+        0.13713592233009708,
+        0.8906917164816396,
+        0.6474514563106796,
+        0.9077711357813835
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.7198922282583277
+    },
+    "p4_l2": {
+      "id": "p4_l2",
+      "page": 4,
+      "text": "2 Vụ Tổ chức cán bộ thực hiên nội dung quản lý hoạt định tư pháp thuy nha",
+      "bbox": [
+        0.21618357487922704,
+        0.06469580119965725,
+        0.9064009661835749,
+        0.0844044558697515
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.7766664427518845
+    },
+    "p4_l3": {
+      "id": "p4_l3",
+      "page": 4,
+      "text": "a) Tham mưu về cơ cấu tổ chức, biên chế, nhân sự của Phòng Giám định",
+      "bbox": [
+        0.21195652173913043,
+        0.08911739502999143,
+        0.9082125603864735,
+        0.10925449871465295
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.833735637863477
+    },
+    "p4_l4": {
+      "id": "p4_l4",
+      "page": 4,
+      "text": "kỹ thuật hình sự",
+      "bbox": [
+        0.14371980676328502,
+        0.10925449871465295,
+        0.30495169082125606,
+        0.12510711225364182
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.8787090107798576
+    },
+    "p4_l5": {
+      "id": "p4_l5",
+      "page": 4,
+      "text": "bi bi Tiếp nhân, thẩm định hồ sơ và tham mưu việc bổ nhiêm lại, miễn",
+      "bbox": [
+        0.2143719806763285,
+        0.1319622964867181,
+        0.9064009661835749,
+        0.14995715509854327
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.7463254665460768
+    },
+    "p4_l6": {
+      "id": "p4_l6",
+      "page": 4,
+      "text": "nhiêm giám định viên tư pháp, thực hiện việc cấp, cấp lại, thu hôi thẻ giám định viên nhang",
+      "bbox": [
+        0.1431159420289855,
+        0.15081405312767782,
+        0.9082125603864735,
+        0.168808911739503
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.8294731460271343
+    },
+    "p4_l7": {
+      "id": "p4_l7",
+      "page": 4,
+      "text": "tư pháp theo quy định của pháp luật và Thông tư này;",
+      "bbox": [
+        0.1431159420289855,
+        0.168808911739503,
+        0.625,
+        0.1868037703513282
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.6964301474996515
+    },
+    "p4_l8": {
+      "id": "p4_l8",
+      "page": 4,
+      "text": "ca ch min cường tác đảo tạo, bồi dưỡng chuyên môn, nghiệp vụ đối với người nhiều hai",
+      "bbox": [
+        0.21195652173913043,
+        0.19237360754070265,
+        0.9082125603864735,
+        0.21165381319622964
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.703059426198403
+    },
+    "p4_l9": {
+      "id": "p4_l9",
+      "page": 4,
+      "text": "giám định tư pháp;",
+      "bbox": [
+        0.14371980676328502,
+        0.2125107112253642,
+        0.31280193236714976,
+        0.22793487574978577
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.8878023856216006
+    },
+    "p4_l10": {
+      "id": "p4_l10",
+      "page": 4,
+      "text": "19 du ngu nhi thu tru thu hồ sơ, dữ liêu về công tác bổ nhiêm lại, miễn",
+      "bbox": [
+        0.21316425120772947,
+        0.2352185089974293,
+        0.9051932367149759,
+        0.25235646958012
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.5073477673743453
+    },
+    "p4_l11": {
+      "id": "p4_l11",
+      "page": 4,
+      "text": "nhiệm, cấp, cấp lại, thu hồi thẻ giám đưng tư pháp;",
+      "bbox": [
+        0.1431159420289855,
+        0.2532133676092545,
+        0.6286231884057971,
+        0.2712082262210797
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.8254338502883911
+    },
+    "p4_l12": {
+      "id": "p4_l12",
+      "page": 4,
+      "text": "đ) Chủ tri, phối hợp với Văn phòng tham mưu quy định về chức danh, ngạch thu tri",
+      "bbox": [
+        0.21316425120772947,
+        0.2772065124250214,
+        0.907608695652174,
+        0.2969151670951157
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.785040949604341
+    },
+    "p4_l13": {
+      "id": "p4_l13",
+      "page": 4,
+      "text": "bậc đối với giám định viên tư pháp trong ngành Kiểm sát nhân dân. thuy",
+      "bbox": [
+        0.1431159420289855,
+        0.29605826906598115,
+        0.7342995169082126,
+        0.31319622964867183
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.7784404618715918
+    },
+    "p4_l14": {
+      "id": "p4_l14",
+      "page": 4,
+      "text": "3. Cuc Tài chính thực hiên nội dung quản lý hoạt định tư pháp: thu thu thu",
+      "bbox": [
+        0.21195652173913043,
+        0.3209083119108826,
+        0.8647342995169082,
+        0.3389031705227078
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.7036260487856688
+    },
+    "p4_l15": {
+      "id": "p4_l15",
+      "page": 4,
+      "text": "Chủ tri, phối hợp với Văn phòng trong việc bảo đảm kinh phí, thanh toán, quyết toán nha nha",
+      "bbox": [
+        0.21316425120772947,
+        0.3461868037703513,
+        0.907608695652174,
+        0.363324764353042
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.7143082321349499
+    },
+    "p4_l16": {
+      "id": "p4_l16",
+      "page": 4,
+      "text": "chi phí giám định tư pháp, kinh phí đôi với việc đâu tu, mua săm, sửa chữa, nâng cập cơ sở thu nha",
+      "bbox": [
+        0.14190821256038647,
+        0.36418166238217653,
+        0.907608695652174,
+        0.38217652099400173
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.7254520951490092
+    },
+    "p4_l17": {
+      "id": "p4_l17",
+      "page": 4,
+      "text": "vật chất, trang thiết bị phục vụ hoạt động giám định tư pháp theo quy định của pháp luật thu trinh thu tri",
+      "bbox": [
+        0.14190821256038647,
+        0.38260497000856897,
+        0.873792270531401,
+        0.4001713796058269
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.7342330780651035
+    },
+    "p4_l18": {
+      "id": "p4_l18",
+      "page": 4,
+      "text": "CHƯƠNG HI",
+      "bbox": [
+        0.4577294685990338,
+        0.4168808911739503,
+        0.5917874396135265,
+        0.43444730077120824
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.8417039977179633
+    },
+    "p4_l19": {
+      "id": "p4_l19",
+      "page": 4,
+      "text": "BỎ NHIỆM, BỒ NHIỆM LẠI, MIỄN NHIỆM, CẤP LAI",
+      "bbox": [
+        0.23007246376811594,
+        0.43444730077120824,
+        0.8236714975845411,
+        0.4524421593830334
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.6473126186899942
+    },
+    "p4_l20": {
+      "id": "p4_l20",
+      "page": 4,
+      "text": "VÀ THU HỒI THẾ GIÁM ĐỊNH VIÊN TƯ PHÁP",
+      "bbox": [
+        0.29045893719806765,
+        0.45458440445586973,
+        0.7669082125603864,
+        0.4704370179948586
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.6472733166689674
+    },
+    "p4_l21": {
+      "id": "p4_l21",
+      "page": 4,
+      "text": "Điều 7. Tiêu chuẩn bổ nhiệm giám tư pháp",
+      "bbox": [
+        0.2107487922705314,
+        0.4884318766066838,
+        0.7065217391304348,
+        0.5085689802913453
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.7649891441283019
+    },
+    "p4_l22": {
+      "id": "p4_l22",
+      "page": 4,
+      "text": "Người có đủ tiêu chuân quy định tại khoản 1 Điều 10 của Luật Giám định",
+      "bbox": [
+        0.20954106280193235,
+        0.5154241645244216,
+        0.9051932367149759,
+        0.5312767780634104
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.6595172145224493
+    },
+    "p4_l23": {
+      "id": "p4_l23",
+      "page": 4,
+      "text": "tư pháp, điểm g, điêm k khoản 1, khoản 3 và khoản 3 Điêu 3 của Thông tư số",
+      "bbox": [
+        0.14070048309178743,
+        0.5342759211653814,
+        0.9051932367149759,
+        0.5501285347043702
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.7939205365956471
+    },
+    "p4_l24": {
+      "id": "p4_l24",
+      "page": 4,
+      "text": "66/1026/TT-BCA ngày 22/5/2026 của Bộ trưởng Bộ Công an quy định về giám",
+      "bbox": [
+        0.14190821256038647,
+        0.5522707797772065,
+        0.9051932367149759,
+        0.5681233933161953
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.738837607993799
+    },
+    "p4_l25": {
+      "id": "p4_l25",
+      "page": 4,
+      "text": "định viên tư pháp trong lĩnh vực kỹ thuật hình sự, bồ nhiêm, miền nhiêm giám định thuy",
+      "bbox": [
+        0.14190821256038647,
+        0.5702656383890317,
+        0.9051932367149759,
+        0.5861182519280206
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.8149782217211193
+    },
+    "p4_l26": {
+      "id": "p4_l26",
+      "page": 4,
+      "text": "viên tư pháp và công nhận, hủy bỏ công nhận tô chức, người giám định tư pháp thuy nha",
+      "bbox": [
+        0.13949275362318841,
+        0.5874035989717223,
+        0.9039855072463768,
+        0.6041131105398457
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.8123426456218479
+    },
+    "p4_l27": {
+      "id": "p4_l27",
+      "page": 4,
+      "text": "theo vụ việc trong Công an nhân dân thi có thể được bố nhiệm làm giám định viên",
+      "bbox": [
+        0.13949275362318841,
+        0.604541559554413,
+        0.9039855072463768,
+        0.6225364181662382
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.871614297715629
+    },
+    "p4_l28": {
+      "id": "p4_l28",
+      "page": 4,
+      "text": "tư pháp trong ngành Kiếm sát nhân dân.",
+      "bbox": [
+        0.13949275362318841,
+        0.6233933161953727,
+        0.5120772946859904,
+        0.6396743787489289
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.7709434832237205
+    },
+    "p4_l29": {
+      "id": "p4_l29",
+      "page": 4,
+      "text": "Điều 8. Bổ nhiệm và cấp thẻ giám đưng pháp thuy",
+      "bbox": [
+        0.2107487922705314,
+        0.6478149100257069,
+        0.696256038647343,
+        0.6649528706083976
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.7571233329363167
+    },
+    "p4_l30": {
+      "id": "p4_l30",
+      "page": 4,
+      "text": "Phòng Giám đình kỹ thuật hình sự có trách nhiệm rà soát, lựa chọn công chức thu",
+      "bbox": [
+        0.21195652173913043,
+        0.6735218508997429,
+        0.9039855072463768,
+        0.6889460154241646
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7996313328899088
+    },
+    "p4_l31": {
+      "id": "p4_l31",
+      "page": 4,
+      "text": "thuộc Phòng có đủ tiêu chuẩn theo Điêu 7 của Thông tư này để đê nghị bố nhiệm giám định thuy nha",
+      "bbox": [
+        0.13949275362318841,
+        0.6906598114824336,
+        0.9039855072463768,
+        0.7077977720651243
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.7219771984793725
+    },
+    "p4_l32": {
+      "id": "p4_l32",
+      "page": 4,
+      "text": "viên tư pháp, lập hô sơ đề nghị bô nhiêm và cấp thẻ giám định viên tư pháp theo quy đình",
+      "bbox": [
+        0.14070048309178743,
+        0.7103684661525278,
+        0.9009661835748792,
+        0.7257926306769494
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.8344452941930423
+    },
+    "p4_l33": {
+      "id": "p4_l33",
+      "page": 4,
+      "text": "Sau khi có quyết định bổ nhiệm và cấp thẻ giám định viên tư pháp, Phòng có trách thu nha",
+      "bbox": [
+        0.20954106280193235,
+        0.7322193658954584,
+        0.9064009661835749,
+        0.7506426735218509
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.8406414488669146
+    },
+    "p4_l34": {
+      "id": "p4_l34",
+      "page": 4,
+      "text": "nhiêm báo cáo, đề xuất lãnh đạo Văn phòng cập nhật thông tin của giám định viên tư pháp thuy như",
+      "bbox": [
+        0.14070048309178743,
+        0.7523564695801199,
+        0.9039855072463768,
+        0.7677806341045416
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.8168442542664707
+    },
+    "p4_l35": {
+      "id": "p4_l35",
+      "page": 4,
+      "text": "trên Cổng thông tin điên tử của Viên kiểm sát nhân dân tối cao; đông thời, tham mưu lãnh thuy",
+      "bbox": [
+        0.13949275362318841,
+        0.7686375321336761,
+        0.9051932367149759,
+        0.7857754927163667
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.8422844880210456
+    },
+    "p4_l36": {
+      "id": "p4_l36",
+      "page": 4,
+      "text": "đạo Văn phòng có văn bản đề nghi cập nhật thông tin vào danh sách chung về giám định thuy nha",
+      "bbox": [
+        0.13949275362318841,
+        0.7866323907455013,
+        0.9039855072463768,
+        0.8046272493573264
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.8171370364325021
+    },
+    "p4_l37": {
+      "id": "p4_l37",
+      "page": 4,
+      "text": "viên tư pháp trong ngành Kiểm sát nhân dân trên Công thông tin điện tử của Bộ Tư pháp. thi thi thu thi thi thi thi thi thiệp thiệ",
+      "bbox": [
+        0.13949275362318841,
+        0.805484147386461,
+        0.8961352657004831,
+        0.8226221079691517
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.6714434071277925
+    },
+    "p4_l38": {
+      "id": "p4_l38",
+      "page": 4,
+      "text": "2. Hồ sơ đê nghị bổ nhiệm và cấp thẻ giám đưng gồm",
+      "bbox": [
+        0.20954106280193235,
+        0.829477292202228,
+        0.7989130434782609,
+        0.8474721508140531
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.6751440022389094
+    },
+    "p4_l39": {
+      "id": "p4_l39",
+      "page": 4,
+      "text": "a) Tờ trình đề nghi bố nhiệm và cấp thẻ giám định viên tư pháp của Văn phòng;",
+      "bbox": [
+        0.21195652173913043,
+        0.8556126820908312,
+        0.9051932367149759,
+        0.8736075407026563
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.8637639876309927
+    },
+    "p4_l40": {
+      "id": "p4_l40",
+      "page": 4,
+      "text": "b) Đơn đề nghị bố nhiệm và cấp thẻ giám định viên tư pháp;",
+      "bbox": [
+        0.21195652173913043,
+        0.8821765209940017,
+        0.7421497584541062,
+        0.8976006855184233
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.7302940067004513
+    },
+    "p4_l41": {
+      "id": "p4_l41",
+      "page": 4,
+      "text": "c) Sơ yếu lý lịch theo mẫu quy định có dán ảnh màu cỡ 04 cm x 06 cm được",
+      "bbox": [
+        0.2107487922705314,
+        0.9040274207369323,
+        0.9051932367149759,
+        0.9241645244215938
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.8019826585426927
+    },
+    "p5_l2": {
+      "id": "p5_l2",
+      "page": 5,
+      "text": "Văn phòng xác nhân;",
+      "bbox": [
+        0.1440677966101695,
+        0.06555269922879177,
+        0.33171912832929784,
+        0.0818337617823479
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.8816391449225577
+    },
+    "p5_l3": {
+      "id": "p5_l3",
+      "page": 5,
+      "text": "di dà da vàn sao văn bằng, chứng chỉ và tài liệu chứng minh người được đề nghi tri hiện",
+      "bbox": [
+        0.211864406779661,
+        0.08911739502999143,
+        0.9073849878934624,
+        0.10796915167095116
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.6114823157874356
+    },
+    "p5_l4": {
+      "id": "p5_l4",
+      "page": 5,
+      "text": "đáp ứng các tiêu chuẩn bố nhiệm giám định viên tư pháp theo quy định tại Điều 7 của nghiệp",
+      "bbox": [
+        0.14164648910411623,
+        0.10711225364181662,
+        0.9073849878934624,
+        0.12596401028277635
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.7923049912787974
+    },
+    "p5_l5": {
+      "id": "p5_l5",
+      "page": 5,
+      "text": "Thông tư này;",
+      "bbox": [
+        0.14164648910411623,
+        0.12510711225364182,
+        0.26997578692493945,
+        0.143101970865467
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.8713264557031485
+    },
+    "p5_l6": {
+      "id": "p5_l6",
+      "page": 5,
+      "text": "đ) Bàn tự nhận xét, đánh giá của người được để nghị bố nhiệm trong 03 năm, 1990",
+      "bbox": [
+        0.21004842615012106,
+        0.14824335904027422,
+        0.9073849878934624,
+        0.168808911739503
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.6256572832705594
+    },
+    "p5_l7": {
+      "id": "p5_l7",
+      "page": 5,
+      "text": "có nhận xét của Văn phòng",
+      "bbox": [
+        0.14043583535108958,
+        0.16709511568123395,
+        0.3904358353510896,
+        0.18508997429305912
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.9002067589759827
+    },
+    "p5_l8": {
+      "id": "p5_l8",
+      "page": 5,
+      "text": "e) Bản nhận xét, đánh giá của cấp ủy, lãnh đạo Văn phòng;",
+      "bbox": [
+        0.211864406779661,
+        0.19237360754070265,
+        0.7324455205811138,
+        0.21036846615252786
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.7603627603400398
+    },
+    "p5_l9": {
+      "id": "p5_l9",
+      "page": 5,
+      "text": "gi 22 ảnh màu kiểu chân dung, cỡ 02 cm x 03 cm, ảnh trung thực, rõ nét, phông",
+      "bbox": [
+        0.2106537530266344,
+        0.21636675235646957,
+        0.9085956416464891,
+        0.23607540702656385
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.8373747017089422
+    },
+    "p5_l10": {
+      "id": "p5_l10",
+      "page": 5,
+      "text": "hành màu xanh nước biến, mặc trang phục thường dùng xuân hè, đeo bộ phù hiệu, bộ cập thu trinh",
+      "bbox": [
+        0.13922518159806296,
+        0.2352185089974293,
+        0.9061743341404358,
+        0.2532133676092545
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.6943967274997546
+    },
+    "p5_l11": {
+      "id": "p5_l11",
+      "page": 5,
+      "text": "hiệu, biển tên theo quy định và kũng đội mũ kếpi",
+      "bbox": [
+        0.14043583535108958,
+        0.25235646958012,
+        0.5883777239709443,
+        0.2703513281919452
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.7729959139714435
+    },
+    "p5_l12": {
+      "id": "p5_l12",
+      "page": 5,
+      "text": "3. Văn phòng có trách nhiệm tiếp nhận hồ sơ do Phòng Giám định kỹ thuật hình sự thu triện thi thi thuật hiện kháng thuật hiện khá",
+      "bbox": [
+        0.2076271186440678,
+        0.2759211653813196,
+        0.9085956416464891,
+        0.29605826906598115
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.6673994642473007
+    },
+    "p5_l13": {
+      "id": "p5_l13",
+      "page": 5,
+      "text": "đã đề xuất, kiểm tra, hoàn thiên hồ sơ theo quy định tại khoản 2 Điều này và chuyền hồ sơ đên thuy nhiều",
+      "bbox": [
+        0.14164648910411623,
+        0.2943444730077121,
+        0.9061743341404358,
+        0.31319622964867183
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.7994057483827839
+    },
+    "p5_l14": {
+      "id": "p5_l14",
+      "page": 5,
+      "text": "Vụ Tổ chức cán bộ để thẩm định, trình cấp có thẩm qéy nem xét, quyết định",
+      "bbox": [
+        0.14043583535108958,
+        0.31233933161953725,
+        0.7990314769975787,
+        0.33204798628963156
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.8566872532645317
+    },
+    "p5_l15": {
+      "id": "p5_l15",
+      "page": 5,
+      "text": "4. Vụ Tổ chức cán bộ có trách nhiêm tiếp nhận, kiêm định hồ sơ;",
+      "bbox": [
+        0.20883777239709442,
+        0.33590402742073694,
+        0.9073849878934624,
+        0.3564695801199657
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.5775389058131074
+    },
+    "p5_l16": {
+      "id": "p5_l16",
+      "page": 5,
+      "text": "trường hợp hô sơ đây đủ, người được đề nghi bào đảm tiêu chuẩn thì trình Viên trưởng nhưng",
+      "bbox": [
+        0.13922518159806296,
+        0.3560411311053985,
+        0.9073849878934624,
+        0.3736075407026564
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.8000472578563188
+    },
+    "p5_l17": {
+      "id": "p5_l17",
+      "page": 5,
+      "text": "Viện kiểm sát nhân dân tối cao xem xét, quyết định, trường hợp hồ sơ chưa đây đủ thu tri",
+      "bbox": [
+        0.13922518159806296,
+        0.3740359897172236,
+        0.9061743341404358,
+        0.3916023993144816
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.7800813160361127
+    },
+    "p5_l18": {
+      "id": "p5_l18",
+      "page": 5,
+      "text": "hoặc thông tin, tài liệu chưa rõ thì yêu câu Văn phòng bố sung, làm rõ, trường hợp thuyên",
+      "bbox": [
+        0.13861985472154964,
+        0.39203084832904883,
+        0.9061743341404358,
+        0.41002570694087404
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.7855345879495144
+    },
+    "p5_l19": {
+      "id": "p5_l19",
+      "page": 5,
+      "text": "người được đề nghi không đù tiêu chuân hoắc hô sơ không đủ căn cứ bố nhiêm thiến thiến",
+      "bbox": [
+        0.14043583535108958,
+        0.41259640102827766,
+        0.9049636803874092,
+        0.4258783204798629
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.7555223202772354
+    },
+    "p5_l20": {
+      "id": "p5_l20",
+      "page": 5,
+      "text": "thông báo bằng văn bản cho Văn phòng, nêu rõ lý do.",
+      "bbox": [
+        0.13861985472154964,
+        0.42802056555269924,
+        0.6192493946731235,
+        0.44515852613538986
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.8824223244891447
+    },
+    "p5_l21": {
+      "id": "p5_l21",
+      "page": 5,
+      "text": "5. Viện trưởng Viện kiểm sát nhân dân tối cao xem xét, quyết định việc bồ",
+      "bbox": [
+        0.20883777239709442,
+        0.4524421593830334,
+        0.9073849878934624,
+        0.4704370179948586
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.8465042761281917
+    },
+    "p5_l22": {
+      "id": "p5_l22",
+      "page": 5,
+      "text": "nhiệm và cấp thẻ giám định viên tư pháp theo thấm quyền",
+      "bbox": [
+        0.13922518159806296,
+        0.4717223650385604,
+        0.6549636803874092,
+        0.4875749785775493
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.7386174498939179
+    },
+    "p5_l23": {
+      "id": "p5_l23",
+      "page": 5,
+      "text": "6. Trường hợp một người được đề nghị bổ nhiêm giám định viên tư pháp từ hai the nhiều",
+      "bbox": [
+        0.20883777239709442,
+        0.4944301628106255,
+        0.9073849878934624,
+        0.5132819194515853
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.6360611538563309
+    },
+    "p5_l24": {
+      "id": "p5_l24",
+      "page": 5,
+      "text": "chuyên ngành kỹ thuật hình sự trở lên trong cùng một đợt, hô sơ đề nghị bô nhiêm phải thi thi thi thi thiên hiệm phải biện thu th",
+      "bbox": [
+        0.14043583535108958,
+        0.5149957155098543,
+        0.9061743341404358,
+        0.5304198800342759
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.6910924789632937
+    },
+    "p5_l25": {
+      "id": "p5_l25",
+      "page": 5,
+      "text": "thế hiện rõ từng chuyên ngành dê nghi bố nhiêm và tài liệu chứng minh người được đên thu thu thuy",
+      "bbox": [
+        0.13922518159806296,
+        0.5329905741216795,
+        0.9061743341404358,
+        0.5484147386461011
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.7085278886583967
+    },
+    "p5_l26": {
+      "id": "p5_l26",
+      "page": 5,
+      "text": "nghi đáp ứng tiêu chuân bô nhiệm đôi với từng chuyên ngành việc xem xét, thầm đinh thuy nha",
+      "bbox": [
+        0.13922518159806296,
+        0.5509854327335048,
+        0.9037530266343826,
+        0.5664095972579263
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.7412715608564516
+    },
+    "p5_l27": {
+      "id": "p5_l27",
+      "page": 5,
+      "text": "quyết định bô nhiệm và cập thẻ giám định viên tư pháp thực hiện theo quy định tại Điều thu trinh",
+      "bbox": [
+        0.13922518159806296,
+        0.5685518423307626,
+        0.9049636803874092,
+        0.5844044558697515
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.7827784027904272
+    },
+    "p5_l28": {
+      "id": "p5_l28",
+      "page": 5,
+      "text": "này và quy định khác của pháp luật có liên quan",
+      "bbox": [
+        0.13861985472154964,
+        0.5874035989717223,
+        0.5690072639225182,
+        0.6032562125107113
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.8882328804503096
+    },
+    "p5_l29": {
+      "id": "p5_l29",
+      "page": 5,
+      "text": "7 Trường hợp giám định viên tư pháp đã được bồ nhiệm ở một chuyên ngành thuy",
+      "bbox": [
+        0.20883777239709442,
+        0.6101113967437874,
+        0.9061743341404358,
+        0.6281062553556127
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.8347263239420853
+    },
+    "p5_l30": {
+      "id": "p5_l30",
+      "page": 5,
+      "text": "kỹ thuật hình sự, có nhu câu hoặc được đề nghị bô nhiêm thêm chuyên ngành kỹ thuật thu trinh",
+      "bbox": [
+        0.13861985472154964,
+        0.6298200514138818,
+        0.9061743341404358,
+        0.6452442159383034
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.690893824924441
+    },
+    "p5_l31": {
+      "id": "p5_l31",
+      "page": 5,
+      "text": "thình sự khác thì Phòng Giám định kỹ thuật hình sự có trách nhiêm rà soát tiêu chuân thuy nha",
+      "bbox": [
+        0.13922518159806296,
+        0.6478149100257069,
+        0.9037530266343826,
+        0.6632390745501285
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.7943222576066067
+    },
+    "p5_l32": {
+      "id": "p5_l32",
+      "page": 5,
+      "text": "chi của người được đề nghị đôi với chuyên ngành bố sung và lập hô sơ đề nghị bố nhiệm như như nha",
+      "bbox": [
+        0.137409200968523,
+        0.6649528706083976,
+        0.9049636803874092,
+        0.6812339331619537
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.7685159369558096
+    },
+    "p5_l33": {
+      "id": "p5_l33",
+      "page": 5,
+      "text": "theo quy đinh tai khoản 2 Điều nay, Trình tư, thủ tực thâm đình, quyết định bô nhiêm nhang",
+      "bbox": [
+        0.14043583535108958,
+        0.6842330762639246,
+        0.9031476997578692,
+        0.6975149957155099
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.7899820551276207
+    },
+    "p5_l34": {
+      "id": "p5_l34",
+      "page": 5,
+      "text": "và cập thẻ giám định viên tư pháp thực hiện theo quy định tại Điều này và quy định khác thuy nhiều",
+      "bbox": [
+        0.13861985472154964,
+        0.700942587832048,
+        0.9031476997578692,
+        0.7163667523564696
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.736698818417777
+    },
+    "p5_l35": {
+      "id": "p5_l35",
+      "page": 5,
+      "text": "của pháp luật có liên quan.",
+      "bbox": [
+        0.13861985472154964,
+        0.7193658954584404,
+        0.37590799031476996,
+        0.7352185089974294
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.9000811444388496
+    },
+    "p5_l36": {
+      "id": "p5_l36",
+      "page": 5,
+      "text": "Điều 9. Miễn nhiệm và thu hồi thẻ giám định viên tư pháp",
+      "bbox": [
+        0.2076271186440678,
+        0.7412167952013711,
+        0.7542372881355932,
+        0.7609254498714653
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.7305757039239709
+    },
+    "p5_l37": {
+      "id": "p5_l37",
+      "page": 5,
+      "text": "P.òP Thung Giám định kỹ thuật hình sự có trách nhiệm rà soát tiêu chuân giám",
+      "bbox": [
+        0.2106537530266344,
+        0.7686375321336761,
+        0.9049636803874092,
+        0.784490145672665
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.6502921169002851
+    },
+    "p5_l38": {
+      "id": "p5_l38",
+      "page": 5,
+      "text": "định viên tư pháp thuộc Phòng, trường hợp giám định viên tư pháp thuộc diện miền nhưng",
+      "bbox": [
+        0.13922518159806296,
+        0.7857754927163667,
+        0.9037530266343826,
+        0.8033419023136247
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.7202699518668543
+    },
+    "p5_l39": {
+      "id": "p5_l39",
+      "page": 5,
+      "text": "nhiêm theo quy định tại khoản 4 và khoản 5 Điều 11 của Luật Giám định tư pháp thi lập thuy thiến",
+      "bbox": [
+        0.137409200968523,
+        0.803770351328192,
+        0.9037530266343826,
+        0.8209083119108826
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.7150955148972571
+    },
+    "p5_l40": {
+      "id": "p5_l40",
+      "page": 5,
+      "text": "nhiều hồ sơ đề nghi miên nhiêm và thu hồi thẻ giám định viên tư pháp theo quy định thuy",
+      "bbox": [
+        0.13922518159806296,
+        0.8243359040274207,
+        0.8323244552058111,
+        0.837617823479006
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.7865656239234589
+    },
+    "p5_l41": {
+      "id": "p5_l41",
+      "page": 5,
+      "text": "Sau khi có quyết định miễn nhiệm và thu hồi thẻ giám định viên tư pháp,",
+      "bbox": [
+        0.2076271186440678,
+        0.8444730077120822,
+        0.9049636803874092,
+        0.8641816623821765
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.8616829959524644
+    },
+    "p5_l42": {
+      "id": "p5_l42",
+      "page": 5,
+      "text": "Phòng có trách nhiệm báo cáo, đề xuất lãnh đạo Văn phòng cập nhật, điều chỉnh thu",
+      "bbox": [
+        0.137409200968523,
+        0.8641816623821765,
+        0.9061743341404358,
+        0.8821765209940017
+      ],
+      "reading_order": 41,
+      "ocr_confidence": 0.8190406762501773
+    },
+    "p5_l43": {
+      "id": "p5_l43",
+      "page": 5,
+      "text": "thông tin trong danh sách giám định viên tư pháp trên Công thông tin điên tử của nha nha",
+      "bbox": [
+        0.13861985472154964,
+        0.8821765209940017,
+        0.9061743341404358,
+        0.9005998286203942
+      ],
+      "reading_order": 42,
+      "ocr_confidence": 0.7904646048142064
+    },
+    "p5_l44": {
+      "id": "p5_l44",
+      "page": 5,
+      "text": "Viên kiêm sát nhân dân tôi cao; đông thời, tham mưu lãnh đạo Văn phòng có văn bản như",
+      "bbox": [
+        0.13922518159806296,
+        0.9001713796058269,
+        0.9061743341404358,
+        0.9185946872322194
+      ],
+      "reading_order": 43,
+      "ocr_confidence": 0.7070780227984395
+    },
+    "p6_l2": {
+      "id": "p6_l2",
+      "page": 6,
+      "text": "đề nghị cập nhật, điều chính thông tin trong danh sách chung về giám định viên tướng trinh",
+      "bbox": [
+        0.14199029126213591,
+        0.06383890317052271,
+        0.908373786407767,
+        0.0844044558697515
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.8069796135767977
+    },
+    "p6_l3": {
+      "id": "p6_l3",
+      "page": 6,
+      "text": "pháp tròng ngành Kiếm sát nhân dân trên Công thông tin điên tử của Bộ Tư pháp thuy nhiều",
+      "bbox": [
+        0.1395631067961165,
+        0.08354755784061697,
+        0.8841019417475728,
+        0.10154241645244216
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.7897862585882346
+    },
+    "p6_l4": {
+      "id": "p6_l4",
+      "page": 6,
+      "text": "2.Hồ sơ đề nghi miễn nhiệm và thu hồi thẻ giám định viên tư pháp gồm:",
+      "bbox": [
+        0.2111650485436893,
+        0.10711225364181662,
+        0.8549757281553398,
+        0.12596401028277635
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.7424506262637848
+    },
+    "p6_l5": {
+      "id": "p6_l5",
+      "page": 6,
+      "text": "a hai a) Tờ trình đề nghị miễn nhiệm và thu hồi thẻ giám định viên tư pháp của nhau",
+      "bbox": [
+        0.2111650485436893,
+        0.13110539845758354,
+        0.9071601941747572,
+        0.15167095115681234
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.7748687431730074
+    },
+    "p6_l6": {
+      "id": "p6_l6",
+      "page": 6,
+      "text": "Văn phòng;",
+      "bbox": [
+        0.1395631067961165,
+        0.14995715509854327,
+        0.2487864077669903,
+        0.168808911739503
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.8874740421772003
+    },
+    "p6_l7": {
+      "id": "p6_l7",
+      "page": 6,
+      "text": "bi bà là liệu chứng minh giám định viên tư pháp thuộc trường hợp miễn nhiệm như như",
+      "bbox": [
+        0.2099514563106796,
+        0.17437874892887748,
+        0.9065533980582524,
+        0.1928020565552699
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.7548411793568555
+    },
+    "p6_l8": {
+      "id": "p6_l8",
+      "page": 6,
+      "text": "theo quy định của Luật Giám định tư pháp;",
+      "bbox": [
+        0.1383495145631068,
+        0.1928020565552699,
+        0.5212378640776699,
+        0.21079691516709512
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.8904014447840248
+    },
+    "p6_l9": {
+      "id": "p6_l9",
+      "page": 6,
+      "text": "Các că ch căn đề nghị miễn nhiệm của giám định viên tư pháp trong trường hợp tự chiến thuy",
+      "bbox": [
+        0.2087378640776699,
+        0.21550985432733505,
+        0.9071601941747572,
+        0.23693230505569837
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.7161023969669918
+    },
+    "p6_l10": {
+      "id": "p6_l10",
+      "page": 6,
+      "text": "nguyện xin miến nhiệm;",
+      "bbox": [
+        0.1395631067961165,
+        0.23693230505569837,
+        0.3574029126213592,
+        0.25235646958012
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.8436138711192391
+    },
+    "p6_l11": {
+      "id": "p6_l11",
+      "page": 6,
+      "text": "di thẻ giám định viên tư pháp đã được cấp, trừ trẻ bị mất hoặc triện",
+      "bbox": [
+        0.2099514563106796,
+        0.26006855184233074,
+        0.9053398058252428,
+        0.2772065124250214
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.6728908952544718
+    },
+    "p6_l12": {
+      "id": "p6_l12",
+      "page": 6,
+      "text": "không thế thu hồi.",
+      "bbox": [
+        0.1395631067961165,
+        0.27892030848329047,
+        0.3015776699029126,
+        0.2943444730077121
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.8744399580690596
+    },
+    "p6_l13": {
+      "id": "p6_l13",
+      "page": 6,
+      "text": "3. Văn phòng có trách nhiêm tiếp nhận hồ sơ do Phòng Giám định kỹ thuật thuy",
+      "bbox": [
+        0.20752427184466019,
+        0.30248500428449016,
+        0.9071601941747572,
+        0.32047986289631536
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.7498913988813587
+    },
+    "p6_l14": {
+      "id": "p6_l14",
+      "page": 6,
+      "text": "hiện hình sự đề xuất: kiểm tra, hoàn thiên hồ sơ theo quy định tại khoản 2 Điều này và thuy",
+      "bbox": [
+        0.1383495145631068,
+        0.32047986289631536,
+        0.9065533980582524,
+        0.3384747215081405
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.7998636756488617
+    },
+    "p6_l15": {
+      "id": "p6_l15",
+      "page": 6,
+      "text": "chuyến hồ sơ đến Vụ Tố chức cán bộ để thầm định.",
+      "bbox": [
+        0.1395631067961165,
+        0.3397600685518423,
+        0.6183252427184466,
+        0.3556126820908312
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.7211052638292312
+    },
+    "p6_l16": {
+      "id": "p6_l16",
+      "page": 6,
+      "text": "4 Vu Tổ chức cản bộ có trách nhiêm tiếp nhân, kiểm tra, thẩm đình hô so, trường nhang",
+      "bbox": [
+        0.2087378640776699,
+        0.36246786632390743,
+        0.9071601941747572,
+        0.38131962296486716
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.7827602727545633
+    },
+    "p6_l17": {
+      "id": "p6_l17",
+      "page": 6,
+      "text": "hợp có đủ căn cứ miền nhiệm thi trình Viện trường Viên kiếm sát nhân dân tối cao xem xét,",
+      "bbox": [
+        0.1383495145631068,
+        0.38260497000856897,
+        0.9065533980582524,
+        0.39845758354755784
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.8115877937329443
+    },
+    "p6_l18": {
+      "id": "p6_l18",
+      "page": 6,
+      "text": "quyết định, trường hợp hô sơ chưa đây đủ hoặc thông tin, tài liệu chưa rõ thì yêu câu Văn thuy nha",
+      "bbox": [
+        0.1395631067961165,
+        0.40059982862039417,
+        0.9065533980582524,
+        0.41645244215938304
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.8245119289019887
+    },
+    "p6_l19": {
+      "id": "p6_l19",
+      "page": 6,
+      "text": "phòng bô sung, hoàn thiên, trường hợp không đủ căn cứ miền nhiệm thì thông báo băng thuy",
+      "bbox": [
+        0.1383495145631068,
+        0.4181662382176521,
+        0.9065533980582524,
+        0.43530419880034277
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.8163003399968147
+    },
+    "p6_l20": {
+      "id": "p6_l20",
+      "page": 6,
+      "text": "văn bản cho Văn phòng, nêu rõ lý do.",
+      "bbox": [
+        0.1395631067961165,
+        0.4365895458440446,
+        0.45995145631067963,
+        0.4524421593830334
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.8661401818195978
+    },
+    "p6_l21": {
+      "id": "p6_l21",
+      "page": 6,
+      "text": "5. Viên trưởng Viện kiểm sát nhân dân tối cao xem xét, quyết định việc miền",
+      "bbox": [
+        0.20752427184466019,
+        0.4592973436161097,
+        0.9065533980582524,
+        0.4781491002570694
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.8627572046084837
+    },
+    "p6_l22": {
+      "id": "p6_l22",
+      "page": 6,
+      "text": "nhiệm và thu hồi thẻ giám định viên tư pháp theo thấm quyền",
+      "bbox": [
+        0.1383495145631068,
+        0.47900599828620394,
+        0.6850728155339806,
+        0.4961439588688946
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.7466206308454275
+    },
+    "p6_l23": {
+      "id": "p6_l23",
+      "page": 6,
+      "text": "Điều 10. Bổ nhiệm lại và cấp thẻ gián tư pháp thuy",
+      "bbox": [
+        0.20752427184466019,
+        0.5029991431019709,
+        0.7354368932038835,
+        0.5209940017137961
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.6696842236293329
+    },
+    "p6_l24": {
+      "id": "p6_l24",
+      "page": 6,
+      "text": "Phòng Giám định kỹ thuật hình sự có trách nhiệm rà soát, lựa chọn công chức thuy",
+      "bbox": [
+        0.2099514563106796,
+        0.5295629820051414,
+        0.9053398058252428,
+        0.5454155955441302
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.7938186127523129
+    },
+    "p6_l25": {
+      "id": "p6_l25",
+      "page": 6,
+      "text": "thuộc Phòng đã được miễn nhiêm giám định viên tư pháp mà thuộc trường hợp được thu tri thuy",
+      "bbox": [
+        0.1383495145631068,
+        0.5467009425878321,
+        0.9053398058252428,
+        0.5634104541559555
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.7829309786953356
+    },
+    "p6_l26": {
+      "id": "p6_l26",
+      "page": 6,
+      "text": "xem xét bố nhiêm lại giám định viên tư pháp theo quy định tại khoản 6 Điều 11 của Luật thi thuy",
+      "bbox": [
+        0.13592233009708737,
+        0.5655526992287918,
+        0.9065533980582524,
+        0.5814053127677806
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.8223922463754813
+    },
+    "p6_l27": {
+      "id": "p6_l27",
+      "page": 6,
+      "text": "Giám định tư pháp, lập hô sơ đề nghị bố nhiệm lại và cấp thẻ giám định viên tư pháp thuy",
+      "bbox": [
+        0.13713592233009708,
+        0.5826906598114824,
+        0.9053398058252428,
+        0.5998286203941731
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.8207857410113016
+    },
+    "p6_l28": {
+      "id": "p6_l28",
+      "page": 6,
+      "text": "theo quy định",
+      "bbox": [
+        0.1383495145631068,
+        0.6015424164524421,
+        0.2669902912621359,
+        0.6178234790059983
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.8851854250981257
+    },
+    "p6_l29": {
+      "id": "p6_l29",
+      "page": 6,
+      "text": "Sau khi có quyết định bố nhiệm lại và cấp thẻ giám định viên tư pháp, Phong Nam",
+      "bbox": [
+        0.20752427184466019,
+        0.6251071122536418,
+        0.9065533980582524,
+        0.6422450728363325
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.826294334782731
+    },
+    "p6_l30": {
+      "id": "p6_l30",
+      "page": 6,
+      "text": "có trách nhiêm báo cao, đề xuất lãnh đao Văn phòng cấp nhật thông tin của giám định thuy thuy",
+      "bbox": [
+        0.1383495145631068,
+        0.6452442159383034,
+        0.904126213592233,
+        0.6585261353898886
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7882273302123111
+    },
+    "p6_l31": {
+      "id": "p6_l31",
+      "page": 6,
+      "text": "viên tư pháp trên Cổng thông tin điện tử của Viện kiêm sát nhân dân tối cao, đông thời thuy nhiều",
+      "bbox": [
+        0.13592233009708737,
+        0.6610968294772922,
+        0.904126213592233,
+        0.6782347900599829
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.8112715357511314
+    },
+    "p6_l32": {
+      "id": "p6_l32",
+      "page": 6,
+      "text": "tham mưu lãnh đạo Văn phòng có văn bản đề nghi cập nhật thông tin vao danh sach thuy nha",
+      "bbox": [
+        0.1383495145631068,
+        0.6812339331619537,
+        0.904126213592233,
+        0.694515852613539
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.7830000990493731
+    },
+    "p6_l33": {
+      "id": "p6_l33",
+      "page": 6,
+      "text": "chung về giám định viên tư pháp trong ngành Kiêm sát nhân dân trên Công thông tinh",
+      "bbox": [
+        0.1383495145631068,
+        0.6983718937446444,
+        0.904126213592233,
+        0.7142245072836333
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.8204582533902592
+    },
+    "p6_l34": {
+      "id": "p6_l34",
+      "page": 6,
+      "text": "điện tử của Bộ Tư pháp",
+      "bbox": [
+        0.13713592233009708,
+        0.715509854327335,
+        0.35133495145631066,
+        0.7326478149100257
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.8700322752649133
+    },
+    "p6_l35": {
+      "id": "p6_l35",
+      "page": 6,
+      "text": "2. Hồ sơ đề nghị bồ nhiệm lại và cấp thẻ giám đưnh viên tư pháp gôm:",
+      "bbox": [
+        0.20752427184466019,
+        0.7390745501285347,
+        0.8258495145631068,
+        0.7570694087403599
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.754245174685856
+    },
+    "p6_l36": {
+      "id": "p6_l36",
+      "page": 6,
+      "text": "a) Tờ trình đề nghị bồ nhiệm lại và cấp thẻ giam định viên tư pháp của Văn phòng:",
+      "bbox": [
+        0.2087378640776699,
+        0.7647814910025706,
+        0.9065533980582524,
+        0.7827763496143959
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.8618300719025694
+    },
+    "p6_l37": {
+      "id": "p6_l37",
+      "page": 6,
+      "text": "b) Đơn đề nghị bồ nhiệm lại và cấp thẻ giám định viên tư pháp;",
+      "bbox": [
+        0.2087378640776699,
+        0.7896315338474722,
+        0.7712378640776699,
+        0.8076263924592973
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.7454248150881333
+    },
+    "p6_l38": {
+      "id": "p6_l38",
+      "page": 6,
+      "text": "Các cả ci chứng minh người được đề nghị thuộc trường hợp được xem xét bổ tháng thuy",
+      "bbox": [
+        0.20631067961165048,
+        0.8123393316195373,
+        0.9071601941747572,
+        0.8337617823479005
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.7033423378892328
+    },
+    "p6_l39": {
+      "id": "p6_l39",
+      "page": 6,
+      "text": "nhiêm lại theo quy định tại khoản 6 Điều 11 của Luật Giám định tư pháp;",
+      "bbox": [
+        0.13713592233009708,
+        0.8337617823479005,
+        0.7870145631067961,
+        0.8508997429305912
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.8238534872196143
+    },
+    "p6_l40": {
+      "id": "p6_l40",
+      "page": 6,
+      "text": "di di là di tài liệu chứng minh lý do miễn nhiêm không còn và người được đề nghị đáp thuy nha",
+      "bbox": [
+        0.2087378640776699,
+        0.856898029134533,
+        0.9065533980582524,
+        0.8748928877463582
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.7411057445951688
+    },
+    "p6_l41": {
+      "id": "p6_l41",
+      "page": 6,
+      "text": "trong tiêu chuẩn bố nhiệm giám định viên tư pháp theo Điều 7 của Thông tư này, trường nghiệm",
+      "bbox": [
+        0.13713592233009708,
+        0.8748928877463582,
+        0.9065533980582524,
+        0.8937446443873179
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.7921814429573715
+    },
+    "p6_l42": {
+      "id": "p6_l42",
+      "page": 6,
+      "text": "họ phợp tiêu chuân đã được chứng minh trong hố sơ bố nhiệm trước đây và không có thay nghiệp",
+      "bbox": [
+        0.13592233009708737,
+        0.8928877463581834,
+        0.904126213592233,
+        0.9125964010282777
+      ],
+      "reading_order": 41,
+      "ocr_confidence": 0.7909435894144209
+    },
+    "p7_l2": {
+      "id": "p7_l2",
+      "page": 7,
+      "text": "đổi thì không phải cung cấp lại tài liệu chứng minh;",
+      "bbox": [
+        0.1407766990291262,
+        0.06475128644939966,
+        0.5970873786407767,
+        0.08533447684391081
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.8698688229689231
+    },
+    "p7_l3": {
+      "id": "p7_l3",
+      "page": 7,
+      "text": "đ) 02 ảnh màu kiểu chân dung, cỡ 02 cm x 03 cm, ảnh trung thực, rõ nét, phông nhang nha",
+      "bbox": [
+        0.2099514563106796,
+        0.09133790737564322,
+        0.9071601941747572,
+        0.10849056603773585
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.7828278795712524
+    },
+    "p7_l4": {
+      "id": "p7_l4",
+      "page": 7,
+      "text": "hà hành màu xanh nước biên, mặc trang phục thường dùng xuân hè, đeo bộ phù hiệu, bộ cấp thuy nhang",
+      "bbox": [
+        0.1383495145631068,
+        0.10934819897084049,
+        0.9053398058252428,
+        0.12650085763293312
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.7881318210643165
+    },
+    "p7_l5": {
+      "id": "p7_l5",
+      "page": 7,
+      "text": "hiệu, biên tên theo quy định và không đội mũ kêpi.",
+      "bbox": [
+        0.1383495145631068,
+        0.12735849056603774,
+        0.5879854368932039,
+        0.14451114922813035
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.812010890096426
+    },
+    "p7_l6": {
+      "id": "p7_l6",
+      "page": 7,
+      "text": "33 Văn phòng có trách nhiêm tiếp nhận hồ sơ do Phòng Giám định kỹ thuật thuy thuy",
+      "bbox": [
+        0.2099514563106796,
+        0.15222984562607203,
+        0.9065533980582524,
+        0.1680960548885077
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.7376934651933287
+    },
+    "p7_l7": {
+      "id": "p7_l7",
+      "page": 7,
+      "text": "hình sự đề xuất, kiêm tra, hoàn thiện hồ sơ và chuyển hô sơ đền Vụ Tổ chức cán bô",
+      "bbox": [
+        0.1383495145631068,
+        0.1702401372212693,
+        0.9065533980582524,
+        0.18610634648370497
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.8171740950181566
+    },
+    "p7_l8": {
+      "id": "p7_l8",
+      "page": 7,
+      "text": "để thấm định theo quy định.",
+      "bbox": [
+        0.1383495145631068,
+        0.1873927958833619,
+        0.4029126213592233,
+        0.20411663807890223
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.8638300277568676
+    },
+    "p7_l9": {
+      "id": "p7_l9",
+      "page": 7,
+      "text": "4 Vu Tổ chức cán bộ có trách nhiệm tiếp nhận, kiểm định hồ sơ;",
+      "bbox": [
+        0.20752427184466019,
+        0.21012006861063465,
+        0.9071601941747572,
+        0.22984562607204118
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.7171252003560463
+    },
+    "p7_l10": {
+      "id": "p7_l10",
+      "page": 7,
+      "text": "trường hợp hô sơ đây đủ, người được đề nghi bào đảm tiêu chuẩn bố nhiêm lại thi trình thuy nha",
+      "bbox": [
+        0.1383495145631068,
+        0.23027444253859347,
+        0.9053398058252428,
+        0.24614065180102915
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.7940909596199685
+    },
+    "p7_l11": {
+      "id": "p7_l11",
+      "page": 7,
+      "text": "Viện trưởng Viên kiêm sát nhân dân tôi cao xem xét, quyết định, trường hợp hô sơ chưa nhang",
+      "bbox": [
+        0.1407766990291262,
+        0.24828473413379074,
+        0.9065533980582524,
+        0.2641509433962264
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.8275411081440905
+    },
+    "p7_l12": {
+      "id": "p7_l12",
+      "page": 7,
+      "text": "đây đủ hoặc thông tin, tài liêu chưa rõ thì yêu câu Văn phòng bố sung, hoàn thiện, trường nhang",
+      "bbox": [
+        0.1383495145631068,
+        0.26500857632933106,
+        0.9065533980582524,
+        0.2830188679245283
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.8403165893008312
+    },
+    "p7_l13": {
+      "id": "p7_l13",
+      "page": 7,
+      "text": "hợp người được đề nghị không đủ tiêu chuân hoặc hô sơ không đủ căn cứ bô nhiêm lại",
+      "bbox": [
+        0.13713592233009708,
+        0.28430531732418524,
+        0.9053398058252428,
+        0.30017152658662094
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.8115594188372294
+    },
+    "p7_l14": {
+      "id": "p7_l14",
+      "page": 7,
+      "text": "thì thông báo băng văn bản cho Văn phòng, nêu rõ lý do",
+      "bbox": [
+        0.1383495145631068,
+        0.30231560891938253,
+        0.6383495145631068,
+        0.3181818181818182
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.8783732409830447
+    },
+    "p7_l15": {
+      "id": "p7_l15",
+      "page": 7,
+      "text": "5. Viên trường Viện kiểm sát nhân dân tối cao quyết định bồ nhiệm lại và cấp",
+      "bbox": [
+        0.20631067961165048,
+        0.32332761578044594,
+        0.9065533980582524,
+        0.3439108061749571
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.8236051661732756
+    },
+    "p7_l16": {
+      "id": "p7_l16",
+      "page": 7,
+      "text": "thẻ giám định viên tư pháp.",
+      "bbox": [
+        0.13713592233009708,
+        0.3439108061749571,
+        0.3816747572815534,
+        0.36192109777015435
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.8837695408750463
+    },
+    "p7_l17": {
+      "id": "p7_l17",
+      "page": 7,
+      "text": "Điều 11. Cấp lại thẻ giám đưng tư pháp",
+      "bbox": [
+        0.20752427184466019,
+        0.36620926243567753,
+        0.620752427184466,
+        0.3876500857632933
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.7206156598620637
+    },
+    "p7_l18": {
+      "id": "p7_l18",
+      "page": 7,
+      "text": "1. Giám đỉnh viên tư pháp được cấp lại thẻ trong các trường hợp theo quy định thuy nha",
+      "bbox": [
+        0.2099514563106796,
+        0.3936535162950257,
+        0.9053398058252428,
+        0.41080617495711835
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.7674111297561063
+    },
+    "p7_l19": {
+      "id": "p7_l19",
+      "page": 7,
+      "text": "của pháp luật về giám định tư pháp",
+      "bbox": [
+        0.1383495145631068,
+        0.4125214408233276,
+        0.4544902912621359,
+        0.42967409948542024
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.9040424736107097
+    },
+    "p7_l20": {
+      "id": "p7_l20",
+      "page": 7,
+      "text": "2.Hồ sơ đề nghị cấp lại thẻ giám đưng gồm",
+      "bbox": [
+        0.20752427184466019,
+        0.4365351629502573,
+        0.7117718446601942,
+        0.45454545454545453
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.6754919190732938
+    },
+    "p7_l21": {
+      "id": "p7_l21",
+      "page": 7,
+      "text": "a) Tờ trình đề nghị cấp lại thẻ của Văn phòng;",
+      "bbox": [
+        0.20752427184466019,
+        0.4609777015437393,
+        0.6183252427184466,
+        0.48027444253859347
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.876595033251721
+    },
+    "p7_l22": {
+      "id": "p7_l22",
+      "page": 7,
+      "text": "bi bơn đề nghi cấp lại thẻ giám định viên tư pháp trình bày lý do cấp lại thẻ thi tháng",
+      "bbox": [
+        0.2087378640776699,
+        0.48670668953687823,
+        0.8816747572815534,
+        0.5047169811320755
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.7725532907007755
+    },
+    "p7_l23": {
+      "id": "p7_l23",
+      "page": 7,
+      "text": "Trường hợp đề nghị cấp đôi thẻ giám định viên tư pháp do thẻ bị hỏng hoặc tri chiến",
+      "bbox": [
+        0.21177184466019416,
+        0.5107204116638079,
+        0.904126213592233,
+        0.5295883361921098
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.7944548070257487
+    },
+    "p7_l24": {
+      "id": "p7_l24",
+      "page": 7,
+      "text": "thay đổi thông tin ghi trên thẻ, người đề nghị cấp đối phải nộp lại thẻ giám định viên thu trinh",
+      "bbox": [
+        0.1383495145631068,
+        0.5313036020583191,
+        0.9053398058252428,
+        0.5467409948542024
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.7998103691109767
+    },
+    "p7_l25": {
+      "id": "p7_l25",
+      "page": 7,
+      "text": "tư pháp đã được cấp trong hồ sơ đề nghị cấp đôi thẻ;",
+      "bbox": [
+        0.13592233009708737,
+        0.5484562607204116,
+        0.6195388349514563,
+        0.5656089193825042
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.8650975606913837
+    },
+    "p7_l26": {
+      "id": "p7_l26",
+      "page": 7,
+      "text": "190 12 02 ảnh màu kiêu chân dung, cỡ 02 cm x 03 cm, ảnh trung thực, rõ nét, phông nhang",
+      "bbox": [
+        0.2099514563106796,
+        0.5741852487135506,
+        0.9053398058252428,
+        0.5900514579759862
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.7377552665196933
+    },
+    "p7_l27": {
+      "id": "p7_l27",
+      "page": 7,
+      "text": "thành màu xanh nước biển, mặc trang phục thường dùng xuân hè, đeo bộ phù hiệu, bô cấp thuy nha",
+      "bbox": [
+        0.13713592233009708,
+        0.5921955403087479,
+        0.9029126213592233,
+        0.6076329331046312
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.7808999981176346
+    },
+    "p7_l28": {
+      "id": "p7_l28",
+      "page": 7,
+      "text": "hiệu, biên tên theo quy đinh và kếông đội kếp",
+      "bbox": [
+        0.13713592233009708,
+        0.6119210977701544,
+        0.5861650485436893,
+        0.6252144082332761
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.704824298620224
+    },
+    "p7_l29": {
+      "id": "p7_l29",
+      "page": 7,
+      "text": "13 3 Văn phòng có trách nhiệm tiếp nhân hồ sơ đê nghị cấp lại thẻ giám định thuy",
+      "bbox": [
+        0.20631067961165048,
+        0.6337907375643225,
+        0.904126213592233,
+        0.6509433962264151
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.7611519395407423
+    },
+    "p7_l30": {
+      "id": "p7_l30",
+      "page": 7,
+      "text": "và viên tư pháp, kiểm tra, hoàn thiện hồ sơ và chuyển hồ sơ đến Vụ Tổ chức cán bộ thái",
+      "bbox": [
+        0.13592233009708737,
+        0.6513722126929674,
+        0.904126213592233,
+        0.6689536878216124
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7791593240816956
+    },
+    "p7_l31": {
+      "id": "p7_l31",
+      "page": 7,
+      "text": "để thẩm định",
+      "bbox": [
+        0.1383495145631068,
+        0.6710977701543739,
+        0.2669902912621359,
+        0.6865351629502573
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.8458942224582037
+    },
+    "p7_l32": {
+      "id": "p7_l32",
+      "page": 7,
+      "text": "4. Vu Tổ chức cán bộ có trách nhiêm tiếp nhân, kiểm tra, thầm định hồ sơ,",
+      "bbox": [
+        0.20752427184466019,
+        0.6938250428816467,
+        0.904126213592233,
+        0.7109777015437393
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.7261751112627223
+    },
+    "p7_l33": {
+      "id": "p7_l33",
+      "page": 7,
+      "text": "trường hợp hô sơ chưa đây đủ hoặc thông tin, tài liêu chưa rõ thì yêu cầu Văn phòng bồng nhưng",
+      "bbox": [
+        0.13592233009708737,
+        0.7118353344768439,
+        0.904126213592233,
+        0.7307032590051458
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.8340530300394018
+    },
+    "p7_l34": {
+      "id": "p7_l34",
+      "page": 7,
+      "text": "sung, hoàn thiên, trường hợp hồ sơ đây đủ, đủ điều kiên cấp lại thẻ thì trình Viện trưởng nhang",
+      "bbox": [
+        0.1341019417475728,
+        0.7289879931389366,
+        0.9065533980582524,
+        0.7491423670668954
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.8283827122456083
+    },
+    "p7_l35": {
+      "id": "p7_l35",
+      "page": 7,
+      "text": "Viện kiểm sát nhân dân tối cao xem xét, quyết đình",
+      "bbox": [
+        0.1383495145631068,
+        0.7491423670668954,
+        0.595873786407767,
+        0.7654373927958834
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.8453099916003785
+    },
+    "p7_l36": {
+      "id": "p7_l36",
+      "page": 7,
+      "text": "5. Viên trưởng Viện kiểm sát nhân dân tối cao xem xét, quyết định việc cấp lại",
+      "bbox": [
+        0.20631067961165048,
+        0.7710120068610634,
+        0.9065533980582524,
+        0.7915951972555746
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.8475086058421832
+    },
+    "p7_l37": {
+      "id": "p7_l37",
+      "page": 7,
+      "text": "thể giám định viên tư pháp thẩm quyền",
+      "bbox": [
+        0.13713592233009708,
+        0.7920240137221269,
+        0.5315533980582524,
+        0.8091766723842195
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.7113088313490152
+    },
+    "p7_l38": {
+      "id": "p7_l38",
+      "page": 7,
+      "text": "6 T. Trường hợp giám định viên tư pháp được bổ nhiệm thêm chuyên ngành giám thu trinh",
+      "bbox": [
+        0.2087378640776699,
+        0.8147512864493996,
+        0.9053398058252428,
+        0.8344768439108061
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.776175775240327
+    },
+    "p7_l39": {
+      "id": "p7_l39",
+      "page": 7,
+      "text": "định cùng lĩnh vực giám đình sau khi đã được cấp thẻ lân đâu thì thực hiện cấp lại thẻ điện",
+      "bbox": [
+        0.13713592233009708,
+        0.8327615780445969,
+        0.9065533980582524,
+        0.8524871355060034
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.8037778204208926
+    },
+    "p7_l40": {
+      "id": "p7_l40",
+      "page": 7,
+      "text": "để bồ sung chuyên ngành giám định, Hồ sơ đề nghị cấp lại thẻ gồm quyết định bố nhiêm như như như",
+      "bbox": [
+        0.13713592233009708,
+        0.8507718696397941,
+        0.9065533980582524,
+        0.8709262435677531
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.7964455059263855
+    },
+    "p7_l41": {
+      "id": "p7_l41",
+      "page": 7,
+      "text": "bổ sung chuyên ngành giám định và ảnh theo quy định tại điểm d khoản 2 Điều này, Số",
+      "bbox": [
+        0.13470873786407767,
+        0.8670668953687821,
+        0.9071601941747572,
+        0.8897941680960549
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.8618900040493293
+    },
+    "p7_l42": {
+      "id": "p7_l42",
+      "page": 7,
+      "text": "thẻ được giữ nguyên theo số đã cấp lần đầu.",
+      "bbox": [
+        0.13470873786407767,
+        0.8872212692967409,
+        0.5266990291262136,
+        0.9086620926243568
+      ],
+      "reading_order": 41,
+      "ocr_confidence": 0.8890100509621376
+    },
+    "p8_l2": {
+      "id": "p8_l2",
+      "page": 8,
+      "text": "Điều 12. Mẫu giấy tờ, văn bản trong thủ tục thuy",
+      "bbox": [
+        0.21195652173913043,
+        0.06549657534246575,
+        0.7167874396135265,
+        0.08347602739726027
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.6553521012685385
+    },
+    "p8_l3": {
+      "id": "p8_l3",
+      "page": 8,
+      "text": "1 Mẫu thẻ giám định viên tư pháp và các mẫu giáy tờ, văn bản phục vụ việc trinh",
+      "bbox": [
+        0.21195652173913043,
+        0.0898972602739726,
+        0.9064009661835749,
+        0.1095890410958904
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.7604499088430946
+    },
+    "p8_l4": {
+      "id": "p8_l4",
+      "page": 8,
+      "text": "hồ bồ nhiêm và cấp thẻ, miến nhiêm và thu hồi thẻ, bô nhiêm lại và cấp thẻ, cáp lại thẻ tháng",
+      "bbox": [
+        0.14070048309178743,
+        0.10873287671232877,
+        0.9039855072463768,
+        0.12585616438356165
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.7761615748468198
+    },
+    "p8_l5": {
+      "id": "p8_l5",
+      "page": 8,
+      "text": "ngiám định viên tư pháp trong ngành Kiêm sát nhân dân được thực hiên theo các thu triện",
+      "bbox": [
+        0.14070048309178743,
+        0.1271404109589041,
+        0.9027777777777778,
+        0.1429794520547945
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.7667202889919281
+    },
+    "p8_l6": {
+      "id": "p8_l6",
+      "page": 8,
+      "text": "mấu quy định tại Phụ lục ban hành kèm theo Nghị định số 177/2026/ND-CP",
+      "bbox": [
+        0.14070048309178743,
+        0.14597602739726026,
+        0.8514492753623188,
+        0.1618150684931507
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.7508098104630004
+    },
+    "p8_l7": {
+      "id": "p8_l7",
+      "page": 8,
+      "text": "2. Đối với giây tò, văn bản phục vụ các thủ tục quy định tại Thông tư này mà nhang",
+      "bbox": [
+        0.20954106280193235,
+        0.16866438356164384,
+        0.9064009661835749,
+        0.18664383561643835
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.7486881238772817
+    },
+    "p8_l8": {
+      "id": "p8_l8",
+      "page": 8,
+      "text": "Nghi định số 177/2026/ND-CP không quy định mẫu, Vụ Tổ chức cán bộ có trách nhiêm như",
+      "bbox": [
+        0.13828502415458938,
+        0.18664383561643835,
+        0.9039855072463768,
+        0.20376712328767124
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.8016420005077727
+    },
+    "p8_l9": {
+      "id": "p8_l9",
+      "page": 8,
+      "text": "ngường dân áp dung mấu tương ứng đôi với các chức danh khác trong ngành Kiêm sát thuy thuy",
+      "bbox": [
+        0.13949275362318841,
+        0.20633561643835616,
+        0.9051932367149759,
+        0.22174657534246575
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.7744854507587289
+    },
+    "p8_l10": {
+      "id": "p8_l10",
+      "page": 8,
+      "text": "nhân dân",
+      "bbox": [
+        0.13828502415458938,
+        0.22345890410958905,
+        0.22644927536231885,
+        0.23972602739726026
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.9052480533719063
+    },
+    "p8_l11": {
+      "id": "p8_l11",
+      "page": 8,
+      "text": "CHƯƠNG IV",
+      "bbox": [
+        0.46859903381642515,
+        0.2568493150684932,
+        0.5984299516908212,
+        0.2735445205479452
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.7922251619398594
+    },
+    "p8_l12": {
+      "id": "p8_l12",
+      "page": 8,
+      "text": "CHI PHÍ, CHẾ ĐỘ CHÍNH SÁCH ĐỐI VỚI CÔNG TÁC GIÁM ĐỊNH THUY",
+      "bbox": [
+        0.196256038647343,
+        0.2744006849315068,
+        0.8695652173913043,
+        0.2923801369863014
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.6580504598440947
+    },
+    "p8_l13": {
+      "id": "p8_l13",
+      "page": 8,
+      "text": "Điều 13. Chi phí giám định tư pháp",
+      "bbox": [
+        0.20954106280193235,
+        0.3107876712328767,
+        0.5434782608695652,
+        0.3287671232876712
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.862863326773924
+    },
+    "p8_l14": {
+      "id": "p8_l14",
+      "page": 8,
+      "text": "1. Chi phí giám đình tư pháp trong lĩnh vực kỹ thuật hình sự tại Viên kiểm sát thuy",
+      "bbox": [
+        0.20954106280193235,
+        0.3360445205479452,
+        0.9051932367149759,
+        0.3531678082191781
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.7719955500215292
+    },
+    "p8_l15": {
+      "id": "p8_l15",
+      "page": 8,
+      "text": "nhân dân tôi cao được thực hiện theo quy định của Bộ luật Tô tung hình sự, Luật Giám Thuy Nhiều",
+      "bbox": [
+        0.13949275362318841,
+        0.3553082191780822,
+        0.9039855072463768,
+        0.3711472602739726
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.8182889349366489
+    },
+    "p8_l16": {
+      "id": "p8_l16",
+      "page": 8,
+      "text": "định tư pháp, Điêu 35 của Nghị định số 177/2026/ND CP và các quy định khác của pháp",
+      "bbox": [
+        0.14070048309178743,
+        0.3732876712328767,
+        0.9015700483091788,
+        0.3891267123287671
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.8252516882808021
+    },
+    "p8_l17": {
+      "id": "p8_l17",
+      "page": 8,
+      "text": "luật có liên quan.",
+      "bbox": [
+        0.13828502415458938,
+        0.3904109589041096,
+        0.29347826086956524,
+        0.4088184931506849
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.890001548661126
+    },
+    "p8_l18": {
+      "id": "p8_l18",
+      "page": 8,
+      "text": "2 Văn phòng có trách nhiệm:",
+      "bbox": [
+        0.20954106280193235,
+        0.4165239726027397,
+        0.47342995169082125,
+        0.4319349315068493
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.8821542550016332
+    },
+    "p8_l19": {
+      "id": "p8_l19",
+      "page": 8,
+      "text": "a lap dư toán, bảo đảm thanh toán, quyết toán kinh phí thực hiện giám định tư nhưng",
+      "bbox": [
+        0.20954106280193235,
+        0.4396404109589041,
+        0.9064009661835749,
+        0.4576198630136986
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.767683630105522
+    },
+    "p8_l20": {
+      "id": "p8_l20",
+      "page": 8,
+      "text": "pháp, phối hợp với Cục Tài chính tổng hợp, trình cập có thầm quyên phê duyệt,",
+      "bbox": [
+        0.13828502415458938,
+        0.4584760273972603,
+        0.8405797101449275,
+        0.4764554794520548
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.7745671758995109
+    },
+    "p8_l21": {
+      "id": "p8_l21",
+      "page": 8,
+      "text": "ba b) Căn cứ đề xuất của Phòng Giám đình kỹ thuật hình sự, Văn phòng thực thuy",
+      "bbox": [
+        0.20954106280193235,
+        0.4837328767123288,
+        0.9039855072463768,
+        0.4991438356164384
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.7574479370871011
+    },
+    "p8_l22": {
+      "id": "p8_l22",
+      "page": 8,
+      "text": "hiện việc thuê chuyên gia, tổ chức chuyên môn có năng lực ngoài khu vưc nhà nước thu tri thuy",
+      "bbox": [
+        0.13828502415458938,
+        0.5017123287671232,
+        0.9027777777777778,
+        0.5171232876712328
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.7658861422158302
+    },
+    "p8_l23": {
+      "id": "p8_l23",
+      "page": 8,
+      "text": "tham gia hoạt đông giám định kỹ thuật hình sự trong ngành Kiểm sát nhân dân và thu triện",
+      "bbox": [
+        0.13828502415458938,
+        0.5188356164383562,
+        0.9039855072463768,
+        0.535958904109589
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.7866508678087721
+    },
+    "p8_l24": {
+      "id": "p8_l24",
+      "page": 8,
+      "text": "thực hiện thanh toán, quyết toán kinh phí theo quy định của pháp luật",
+      "bbox": [
+        0.13828502415458938,
+        0.5376712328767124,
+        0.7880434782608695,
+        0.5547945205479452
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.7575505402955142
+    },
+    "p8_l25": {
+      "id": "p8_l25",
+      "page": 8,
+      "text": "Điều 14, Chế độ, chính sách đối với người giám định tư pháp trong ngành thu tri",
+      "bbox": [
+        0.20772946859903382,
+        0.559931506849315,
+        0.9039855072463768,
+        0.5796232876712328
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.7898264366914244
+    },
+    "p8_l26": {
+      "id": "p8_l26",
+      "page": 8,
+      "text": "Kiếm sát nhân dân",
+      "bbox": [
+        0.14070048309178743,
+        0.5804794520547946,
+        0.32004830917874394,
+        0.5967465753424658
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.8835282255621517
+    },
+    "p8_l27": {
+      "id": "p8_l27",
+      "page": 8,
+      "text": "Người giám định tư pháp trong ngành Kiểm sát nhân dân được hưởng các chế thu thu thu",
+      "bbox": [
+        0.20652173913043478,
+        0.6040239726027398,
+        0.9039855072463768,
+        0.6220034246575342
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.7846249645186025
+    },
+    "p8_l28": {
+      "id": "p8_l28",
+      "page": 8,
+      "text": "độ, chính sách theo quy định của pháp luật, gôm:",
+      "bbox": [
+        0.14070048309178743,
+        0.6241438356164384,
+        0.571256038647343,
+        0.6399828767123288
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.6530535933218504
+    },
+    "p8_l29": {
+      "id": "p8_l29",
+      "page": 8,
+      "text": "1) Chế đô bôi dưỡng giám định tư pháp theo quy định tại khoản 3 Điêu 41 của Luật thuy thuy",
+      "bbox": [
+        0.2107487922705314,
+        0.6485445205479452,
+        0.9039855072463768,
+        0.6639554794520548
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.7836412590119864
+    },
+    "p8_l30": {
+      "id": "p8_l30",
+      "page": 8,
+      "text": "Giám định tư pháp và Quyết định số 08/2025/QĐ TTg ngày 047/1005 của Thủ tướng tháng",
+      "bbox": [
+        0.13949275362318841,
+        0.665667808219178,
+        0.9039855072463768,
+        0.682791095890411
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.7747904943640936
+    },
+    "p8_l31": {
+      "id": "p8_l31",
+      "page": 8,
+      "text": "Chính phủ về chế độ bòi dưỡng giám định tư pháp, được sửa đôi, bố sung bỏi Quyết định thu trinh",
+      "bbox": [
+        0.14070048309178743,
+        0.6845034246575342,
+        0.9039855072463768,
+        0.6999143835616438
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.7996484110229893
+    },
+    "p8_l32": {
+      "id": "p8_l32",
+      "page": 8,
+      "text": "số 22/2026/QĐ-TTg ngày 01/5/2026 và chính sách hồ trợ đặc thù, vượt trội cho người giám như nha",
+      "bbox": [
+        0.13828502415458938,
+        0.7016267123287672,
+        0.9039855072463768,
+        0.71875
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.8236570762960534
+    },
+    "p8_l33": {
+      "id": "p8_l33",
+      "page": 8,
+      "text": "định tư pháp theo Điều 36 của Nghị định số 177/2026/NĐ-CP;",
+      "bbox": [
+        0.13949275362318841,
+        0.7196061643835616,
+        0.6721014492753623,
+        0.7367294520547946
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.6126724170753732
+    },
+    "p8_l34": {
+      "id": "p8_l34",
+      "page": 8,
+      "text": "2) Chi phí tham gia phiên tòa, chi phí cần thiết khác theo quy định tại điểm han nhang",
+      "bbox": [
+        0.20772946859903382,
+        0.7414383561643836,
+        0.9051932367149759,
+        0.7624143835616438
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.7625132037266609
+    },
+    "p8_l35": {
+      "id": "p8_l35",
+      "page": 8,
+      "text": "khoản 1 Điều 24 của Luật Giám định tư pháp;",
+      "bbox": [
+        0.13828502415458938,
+        0.7624143835616438,
+        0.5458937198067633,
+        0.7803938356164384
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.6685253567593072
+    },
+    "p8_l36": {
+      "id": "p8_l36",
+      "page": 8,
+      "text": "33 3 1 3) Phụ cấp trách nhiệm công việc giám định tư pháp theo quy định tại Điều 1 và thu trinh",
+      "bbox": [
+        0.20893719806763286,
+        0.7851027397260274,
+        0.9051932367149759,
+        0.8047945205479452
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.7792344352916667
+    },
+    "p8_l37": {
+      "id": "p8_l37",
+      "page": 8,
+      "text": "Điều 2 Thông tư số 02/2009/TT-BTP ngày 1719/2009 của Bộ trưởng Bộ Tư pháp quy",
+      "bbox": [
+        0.13949275362318841,
+        0.8060787671232876,
+        0.9015700483091788,
+        0.821917808219178
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.8520743232220411
+    },
+    "p8_l38": {
+      "id": "p8_l38",
+      "page": 8,
+      "text": "định về chê độ phụ cấp trách nhiệm công việc giám định tư pháp;",
+      "bbox": [
+        0.14190821256038647,
+        0.8249143835616438,
+        0.7028985507246377,
+        0.8407534246575342
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.7020524758845568
+    },
+    "p8_l39": {
+      "id": "p8_l39",
+      "page": 8,
+      "text": "4 19 1 19 1 19 Các chế độ, chính sách khác đối với người giám định tư pháp theo quy định thu trinh",
+      "bbox": [
+        0.20954106280193235,
+        0.8458904109589042,
+        0.9039855072463768,
+        0.865582191780822
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.7293352505230174
+    },
+    "p8_l40": {
+      "id": "p8_l40",
+      "page": 8,
+      "text": "của pháp luật.",
+      "bbox": [
+        0.13949275362318841,
+        0.8681506849315068,
+        0.2632850241545894,
+        0.884417808219178
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.8882885490145002
+    },
+    "p9_l2": {
+      "id": "p9_l2",
+      "page": 9,
+      "text": "CHƯƠNG V",
+      "bbox": [
+        0.4987864077669903,
+        0.06660973526900085,
+        0.6213592233009708,
+        0.08283518360375747
+      ],
+      "reading_order": 1,
+      "ocr_confidence": 0.8940046280622482
+    },
+    "p9_l3": {
+      "id": "p9_l3",
+      "page": 9,
+      "text": "ĐIỀU KHOẢN THI HÀNH",
+      "bbox": [
+        0.42718446601941745,
+        0.08368915456874466,
+        0.6887135922330098,
+        0.10076857386848848
+      ],
+      "reading_order": 2,
+      "ocr_confidence": 0.7532017538323998
+    },
+    "p9_l4": {
+      "id": "p9_l4",
+      "page": 9,
+      "text": "Điều 15. Hiệu lực thi hành",
+      "bbox": [
+        0.2111650485436893,
+        0.10845431255337319,
+        0.4587378640776699,
+        0.1259607173356106
+      ],
+      "reading_order": 3,
+      "ocr_confidence": 0.8728678432794718
+    },
+    "p9_l5": {
+      "id": "p9_l5",
+      "page": 9,
+      "text": "1. Thông tư này có hiệu lực thi hành kế từ ngày 1 tháng//năm 2026.",
+      "bbox": [
+        0.2111650485436893,
+        0.1353543979504697,
+        0.8137135922330098,
+        0.15072587532023912
+      ],
+      "reading_order": 4,
+      "ocr_confidence": 0.7219048295827473
+    },
+    "p9_l6": {
+      "id": "p9_l6",
+      "page": 9,
+      "text": "2 Trường hợp văn bản quy phạm pháp luật dẫn chiếu áp dụng tại Thông tư này nghiệt",
+      "bbox": [
+        0.2087378640776699,
+        0.15841161400512382,
+        0.904126213592233,
+        0.17677198975234842
+      ],
+      "reading_order": 5,
+      "ocr_confidence": 0.8237611937486096
+    },
+    "p9_l7": {
+      "id": "p9_l7",
+      "page": 9,
+      "text": "được sửa đổi, bổ sung, thay thế thì áp dụng theo văn bản sửa đổi, bổ sung, thay thế đó",
+      "bbox": [
+        0.1383495145631068,
+        0.17591801878736124,
+        0.8986650485436893,
+        0.19470538001707943
+      ],
+      "reading_order": 6,
+      "ocr_confidence": 0.8812306656919676
+    },
+    "p9_l8": {
+      "id": "p9_l8",
+      "page": 9,
+      "text": "Điều 16. Điều khoản chuyển tiếp",
+      "bbox": [
+        0.2087378640776699,
+        0.19940222032450897,
+        0.5169902912621359,
+        0.21861656703672075
+      ],
+      "reading_order": 7,
+      "ocr_confidence": 0.8841821147549537
+    },
+    "p9_l9": {
+      "id": "p9_l9",
+      "page": 9,
+      "text": "11 Giám định viên tư pháp đã được cấp thẻ giám định viên tư pháp trước ngày nghiệt",
+      "bbox": [
+        0.2087378640776699,
+        0.22587532023911186,
+        0.904126213592233,
+        0.24295473953885569
+      ],
+      "reading_order": 8,
+      "ocr_confidence": 0.7570740867938314
+    },
+    "p9_l10": {
+      "id": "p9_l10",
+      "page": 9,
+      "text": "Thông tư này có hiệu lực thi hành được tiếp tục sử dụng thẻ đã được cấp và thực hiện thu nhiều",
+      "bbox": [
+        0.1395631067961165,
+        0.24466268146883005,
+        0.9065533980582524,
+        0.2600341588385995
+      ],
+      "reading_order": 9,
+      "ocr_confidence": 0.8307792971584391
+    },
+    "p9_l11": {
+      "id": "p9_l11",
+      "page": 9,
+      "text": "thủ tục cấp lại thẻ theo quy định tại Điều 11 của Thông tư này. thuy",
+      "bbox": [
+        0.1395631067961165,
+        0.26259607173356103,
+        0.6899271844660194,
+        0.2779675491033305
+      ],
+      "reading_order": 10,
+      "ocr_confidence": 0.7758943246383416
+    },
+    "p9_l12": {
+      "id": "p9_l12",
+      "page": 9,
+      "text": "2. Đối với vụ việc giám định được tiếp nhận kể từ ngày Luật Giám định tư pháp thuy nhiều",
+      "bbox": [
+        0.2087378640776699,
+        0.2843723313407344,
+        0.9065533980582524,
+        0.3040136635354398
+      ],
+      "reading_order": 11,
+      "ocr_confidence": 0.7980496459217234
+    },
+    "p9_l13": {
+      "id": "p9_l13",
+      "page": 9,
+      "text": "số 105/2025/QH15 có hiệu lực thi hành, Văn phòng thựn toán, quyết lang thuy",
+      "bbox": [
+        0.1383495145631068,
+        0.3031596925704526,
+        0.9071601941747572,
+        0.3210930828351836
+      ],
+      "reading_order": 12,
+      "ocr_confidence": 0.6863580568134785
+    },
+    "p9_l14": {
+      "id": "p9_l14",
+      "page": 9,
+      "text": "nghi toán chi phí giám định và tiên bôi dưỡng giám định tư pháp theo quy định của pháp luật chiến thiến",
+      "bbox": [
+        0.1383495145631068,
+        0.3232280102476516,
+        0.904126213592233,
+        0.3390264730999146
+      ],
+      "reading_order": 13,
+      "ocr_confidence": 0.7946965068000035
+    },
+    "p9_l15": {
+      "id": "p9_l15",
+      "page": 9,
+      "text": "3, Trường hợp người đã có chứng chỉ bồi dưỡng nghiệp vụ giám định theo quy nha người",
+      "bbox": [
+        0.20752427184466019,
+        0.34671221178479933,
+        0.9053398058252428,
+        0.36421861656703675
+      ],
+      "reading_order": 14,
+      "ocr_confidence": 0.8071270256879783
+    },
+    "p9_l16": {
+      "id": "p9_l16",
+      "page": 9,
+      "text": "định tại khoản 5 Điều 4 của Thông tư số 32/2022/TT-BCA ngày 12/9/2022 của Bộ trưởng",
+      "bbox": [
+        0.1395631067961165,
+        0.36421861656703675,
+        0.9065533980582524,
+        0.38300597779675494
+      ],
+      "reading_order": 15,
+      "ocr_confidence": 0.8967882610229124
+    },
+    "p9_l17": {
+      "id": "p9_l17",
+      "page": 9,
+      "text": "Bộ Công an quy định về giám định viên lĩnh vực kỹ thuật hình sự, tiêu chuân bố nhiệm như nhang",
+      "bbox": [
+        0.1383495145631068,
+        0.38343296327924853,
+        0.9065533980582524,
+        0.3992314261315115
+      ],
+      "reading_order": 16,
+      "ocr_confidence": 0.8049984429914927
+    },
+    "p9_l18": {
+      "id": "p9_l18",
+      "page": 9,
+      "text": "chức danh giám định viên lĩnh vực kỹ thuật hình sự, pháp y trong Công an nhân dân; công nhang",
+      "bbox": [
+        0.1383495145631068,
+        0.4013663535439795,
+        0.9065533980582524,
+        0.41716481639624253
+      ],
+      "reading_order": 17,
+      "ocr_confidence": 0.8289434409018644
+    },
+    "p9_l19": {
+      "id": "p9_l19",
+      "page": 9,
+      "text": "bố tổ chức, người giám định theo vụ việc trong Công an nhân dân thì đủ tiêu chuẩn quy nhưng",
+      "bbox": [
+        0.13713592233009708,
+        0.4180187873612297,
+        0.904126213592233,
+        0.4359521776259607
+      ],
+      "reading_order": 18,
+      "ocr_confidence": 0.8016343328756156
+    },
+    "p9_l20": {
+      "id": "p9_l20",
+      "page": 9,
+      "text": "định tại khoản 3 Điều 3 của Thông tư số 67/2026/TT-BCA.",
+      "bbox": [
+        0.1395631067961165,
+        0.4368061485909479,
+        0.6438106796116505,
+        0.4521776259607173
+      ],
+      "reading_order": 19,
+      "ocr_confidence": 0.7346612616545625
+    },
+    "p9_l21": {
+      "id": "p9_l21",
+      "page": 9,
+      "text": "Điều 17. Tổ chức thực hiện",
+      "bbox": [
+        0.2099514563106796,
+        0.46114432109308284,
+        0.4654126213592233,
+        0.47736976942783943
+      ],
+      "reading_order": 20,
+      "ocr_confidence": 0.887239375939736
+    },
+    "p9_l22": {
+      "id": "p9_l22",
+      "page": 9,
+      "text": "1. Văn phòng, Vụ Tổ chức cán bộ, Cục Tài chính Viên kiểm sát nhân dân tối cao",
+      "bbox": [
+        0.2099514563106796,
+        0.4850555081127242,
+        0.9053398058252428,
+        0.5025619128949615
+      ],
+      "reading_order": 21,
+      "ocr_confidence": 0.7984622286924397
+    },
+    "p9_l23": {
+      "id": "p9_l23",
+      "page": 9,
+      "text": "và các cơ quan, đơn vị, cá nhân khác có liên quan trong phạm vi chức năng, nhiệm vụ thu trung",
+      "bbox": [
+        0.1383495145631068,
+        0.5046968403074296,
+        0.9029126213592233,
+        0.5204953031596926
+      ],
+      "reading_order": 22,
+      "ocr_confidence": 0.7967651720450382
+    },
+    "p9_l24": {
+      "id": "p9_l24",
+      "page": 9,
+      "text": "quyền hạn của mình chịu trách nhiệm tổ chức thực hiện Thông tư này. nghiệt",
+      "bbox": [
+        0.1395631067961165,
+        0.5234842015371477,
+        0.745752427184466,
+        0.5388556789069172
+      ],
+      "reading_order": 23,
+      "ocr_confidence": 0.7335120372474193
+    },
+    "p9_l25": {
+      "id": "p9_l25",
+      "page": 9,
+      "text": "2, Trong quá trình thực hiện, nếu có khó khăn, vướng mắc hoặc phát sinh những nhang",
+      "bbox": [
+        0.20509708737864077,
+        0.5461144321093083,
+        0.9071601941747572,
+        0.5640478223740393
+      ],
+      "reading_order": 24,
+      "ocr_confidence": 0.8422349827984968
+    },
+    "p9_l26": {
+      "id": "p9_l26",
+      "page": 9,
+      "text": "và vấn đề cần phải sửa đổi, bổ sung, đề nghi kịp thời phản ánh về Viện kiểm sát nhân dân",
+      "bbox": [
+        0.13713592233009708,
+        0.5640478223740393,
+        0.9053398058252428,
+        0.581127241673783
+      ],
+      "reading_order": 25,
+      "ocr_confidence": 0.7848846581247118
+    },
+    "p9_l27": {
+      "id": "p9_l27",
+      "page": 9,
+      "text": "tối cao (qua Văn phòng) để hướng dẫn hoặc sửa đổi, bổ sung cho phù hợp.. lum",
+      "bbox": [
+        0.13470873786407767,
+        0.5798462852263023,
+        0.8349514563106796,
+        0.6037574722459437
+      ],
+      "reading_order": 26,
+      "ocr_confidence": 0.8298090501473501
+    },
+    "p9_l28": {
+      "id": "p9_l28",
+      "page": 9,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.1462378640776699,
+        0.6195559350982066,
+        0.2366504854368932,
+        0.6336464560204953
+      ],
+      "reading_order": 27,
+      "ocr_confidence": 0.8839094109005399
+    },
+    "p9_l29": {
+      "id": "p9_l29",
+      "page": 9,
+      "text": "VIỆN TRƯỞNG",
+      "bbox": [
+        0.6638349514563107,
+        0.6178479931682322,
+        0.8203883495145631,
+        0.6345004269854825
+      ],
+      "reading_order": 28,
+      "ocr_confidence": 0.90061955018477
+    },
+    "p9_l30": {
+      "id": "p9_l30",
+      "page": 9,
+      "text": "- Ủy ban Thường vụ Quốc hội;",
+      "bbox": [
+        0.14502427184466019,
+        0.6345004269854825,
+        0.379247572815534,
+        0.6515798462852262
+      ],
+      "reading_order": 29,
+      "ocr_confidence": 0.8715317036424365
+    },
+    "p9_l31": {
+      "id": "p9_l31",
+      "page": 9,
+      "text": "NHÂN",
+      "bbox": [
+        0.6134708737864077,
+        0.637062339880444,
+        0.6680825242718447,
+        0.6549957301451751
+      ],
+      "reading_order": 30,
+      "ocr_confidence": 0.7988893538713455
+    },
+    "p9_l32": {
+      "id": "p9_l32",
+      "page": 9,
+      "text": "- Văn phòng Quốc hội;",
+      "bbox": [
+        0.1474514563106796,
+        0.6524338172502135,
+        0.32160194174757284,
+        0.6656703672075149
+      ],
+      "reading_order": 31,
+      "ocr_confidence": 0.8801854990777516
+    },
+    "p9_l33": {
+      "id": "p9_l33",
+      "page": 9,
+      "text": "- Ủy ban Pháp luật và Tư pháp của Quốc hội;",
+      "bbox": [
+        0.14502427184466019,
+        0.6648163962425278,
+        0.4854368932038835,
+        0.6818958155422715
+      ],
+      "reading_order": 32,
+      "ocr_confidence": 0.8602892104969468
+    },
+    "p9_l34": {
+      "id": "p9_l34",
+      "page": 9,
+      "text": "WITY",
+      "bbox": [
+        0.5588592233009708,
+        0.6780529461998293,
+        0.5758495145631068,
+        0.7109308283518361
+      ],
+      "reading_order": 33,
+      "ocr_confidence": 0.4419797286391258
+    },
+    "p9_l35": {
+      "id": "p9_l35",
+      "page": 9,
+      "text": "- Văn phòng Chủ tịch nước;",
+      "bbox": [
+        0.1474514563106796,
+        0.6827497865072587,
+        0.3580097087378641,
+        0.6959863364645602
+      ],
+      "reading_order": 34,
+      "ocr_confidence": 0.8774781616834494
+    },
+    "p9_l36": {
+      "id": "p9_l36",
+      "page": 9,
+      "text": "- Văn phòng Chính phủ;",
+      "bbox": [
+        0.1462378640776699,
+        0.6959863364645602,
+        0.3313106796116505,
+        0.7126387702818104
+      ],
+      "reading_order": 35,
+      "ocr_confidence": 0.8726904690265656
+    },
+    "p9_l37": {
+      "id": "p9_l37",
+      "page": 9,
+      "text": "- Bộ Công an;",
+      "bbox": [
+        0.1474514563106796,
+        0.7134927412467976,
+        0.254247572815534,
+        0.726729291204099
+      ],
+      "reading_order": 36,
+      "ocr_confidence": 0.8679488622225248
+    },
+    "p9_l38": {
+      "id": "p9_l38",
+      "page": 9,
+      "text": "NJIA",
+      "bbox": [
+        0.5649271844660194,
+        0.7143467122117848,
+        0.6177184466019418,
+        0.7506404782237404
+      ],
+      "reading_order": 37,
+      "ocr_confidence": 0.6318966150283813
+    },
+    "p9_l39": {
+      "id": "p9_l39",
+      "page": 9,
+      "text": "- Bộ Tư pháp;",
+      "bbox": [
+        0.1462378640776699,
+        0.7280102476515798,
+        0.2524271844660194,
+        0.7421007685738685
+      ],
+      "reading_order": 38,
+      "ocr_confidence": 0.8565767820064838
+    },
+    "p9_l40": {
+      "id": "p9_l40",
+      "page": 9,
+      "text": "- Tòa án nhân dân tối cao;",
+      "bbox": [
+        0.14502427184466019,
+        0.7412467976088813,
+        0.3446601941747573,
+        0.7570452604611443
+      ],
+      "reading_order": 39,
+      "ocr_confidence": 0.8795800919716175
+    },
+    "p9_l41": {
+      "id": "p9_l41",
+      "page": 9,
+      "text": "t",
+      "bbox": [
+        0.6341019417475728,
+        0.7391118701964133,
+        0.6438106796116505,
+        0.746797608881298
+      ],
+      "reading_order": 40,
+      "ocr_confidence": 0.4245811104774475
+    },
+    "p9_l42": {
+      "id": "p9_l42",
+      "page": 9,
+      "text": "Nguyễn Huy Tiến",
+      "bbox": [
+        0.6559466019417476,
+        0.7485055508112725,
+        0.8270631067961165,
+        0.7694278394534586
+      ],
+      "reading_order": 41,
+      "ocr_confidence": 0.8980952302614847
+    },
+    "p9_l43": {
+      "id": "p9_l43",
+      "page": 9,
+      "text": "- Bộ Quốc phòng;",
+      "bbox": [
+        0.1474514563106796,
+        0.7587532023911187,
+        0.2821601941747573,
+        0.7719897523484202
+      ],
+      "reading_order": 42,
+      "ocr_confidence": 0.8665247559547424
+    },
+    "p9_l44": {
+      "id": "p9_l44",
+      "page": 9,
+      "text": "- VKSQS trung ương;",
+      "bbox": [
+        0.1474514563106796,
+        0.7724167378309138,
+        0.3125,
+        0.7873612297181896
+      ],
+      "reading_order": 43,
+      "ocr_confidence": 0.8911033680564479
+    },
+    "p9_l45": {
+      "id": "p9_l45",
+      "page": 9,
+      "text": "- Đơn vị thuộc VKSND tối cao;",
+      "bbox": [
+        0.1462378640776699,
+        0.7865072587532024,
+        0.3871359223300971,
+        0.8023057216054654
+      ],
+      "reading_order": 44,
+      "ocr_confidence": 0.8707050640007545
+    },
+    "p9_l46": {
+      "id": "p9_l46",
+      "page": 9,
+      "text": "- VKSND các tỉnh, TP;",
+      "bbox": [
+        0.1462378640776699,
+        0.8040136635354398,
+        0.32281553398058255,
+        0.8172502134927413
+      ],
+      "reading_order": 45,
+      "ocr_confidence": 0.8539060439382281
+    },
+    "p9_l47": {
+      "id": "p9_l47",
+      "page": 9,
+      "text": "- UBND các tỉnh, TP;",
+      "bbox": [
+        0.1462378640776699,
+        0.8189581554227157,
+        0.3125,
+        0.832194705380017
+      ],
+      "reading_order": 46,
+      "ocr_confidence": 0.8597554683685302
+    },
+    "p9_l48": {
+      "id": "p9_l48",
+      "page": 9,
+      "text": "- Công báo; Cổng TTĐT Ngàng tải);",
+      "bbox": [
+        0.14381067961165048,
+        0.832194705380017,
+        0.49089805825242716,
+        0.8484201537147738
+      ],
+      "reading_order": 47,
+      "ocr_confidence": 0.83402050354264
+    },
+    "p9_l49": {
+      "id": "p9_l49",
+      "page": 9,
+      "text": "- Lưu: VT, VP.",
+      "bbox": [
+        0.1474514563106796,
+        0.8492741246797609,
+        0.2633495145631068,
+        0.8625106746370623
+      ],
+      "reading_order": 48,
+      "ocr_confidence": 0.874820066349847
+    }
+  }
+}

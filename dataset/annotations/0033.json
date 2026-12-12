@@ -1,0 +1,33 @@
+{
+  "document_id": "0033",
+  "fields": {
+    "document_number": {
+      "value": "10744/VPCP-CN",
+      "evidence": [
+        "Số: 10744/VPCP-CN"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 21 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 21 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Nguyễn Danh Huy",
+      "evidence": [
+        "Nguyễn Danh Huy"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "10083/VPCP-CN",
+      "evidence": [
+        "chỉ đạo của Lãnh đạo Chính phủ tại văn bản số 10083/VPCP-CN ngày 02 tháng 10 năm 2026"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

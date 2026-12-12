@@ -1,0 +1,477 @@
+{
+  "document_id": "0023",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10790/VPCP-CN",
+      "line_ids": [
+        "p1_l5",
+        "p1_l10"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l6",
+        "p1_l8",
+        "p1_l11"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "V/v tập trung triển khai ngay các\ngiải pháp bảo đảm cung ứng điện\ngiai đoạn 2027 – 2030",
+      "line_ids": [
+        "p1_l12",
+        "p1_l13",
+        "p1_l14"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Kính gửi:",
+      "line_ids": [
+        "p1_l15"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "- Đồng chí Bộ trưởng Bộ Công Thương;\n- Đồng chí Bí thư Thành ủy, Tỉnh ủy các tỉnh, thành phố;\n- Đồng chí Chủ tịch Ủy ban nhân dân các tỉnh, thành phố.",
+      "line_ids": [
+        "p1_l16",
+        "p1_l17",
+        "p1_l18"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Bảo đảm vững chắc an ninh năng lượng quốc gia, cung ứng đủ điện là yếu\ntố nền tảng và quyết định thực hiện thành công nhiệm vụ phát triển kinh tế xã hội,\nlà nhiệm vụ chính trị đặc biệt quan trọng của cả hệ thống chính trị. Ngày 12 tháng\n10 năm 2026, Thủ tướng Chính phủ đã họp và có chỉ đạo về các giải pháp bảo\nđảm cung ứng điện giai đoạn 2026-2030 và điều chỉnh Quy hoạch điện VIII\nđiều chỉnh (văn bản số 531/TB-VPCP ngày 17 tháng 10 năm 2026). Thực hiện\ncác kết luận của Trung ương, Nghị quyết của Bộ Chính trị và chỉ đạo của lãnh đạo\nChủ chốt, Thủ tướng Chính phủ yêu cầu:",
+      "line_ids": [
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25",
+        "p1_l26"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "1. Bộ Công Thương tập trung triển khai ngay, có kết quả cụ thể các chỉ đạo\ncủa Thủ tướng Chính phủ về bảo đảm cung ứng điện cho năm 2027 và các năm\ntiếp theo; chỉ đạo, giao nhiệm vụ hoặc đề xuất cấp có thẩm quyền giao nhiệm vụ\ncho các cơ quan, đơn vị và địa phương triển khai đồng bộ, quyết liệt các giải pháp\nhiệu quả, khả thi để bảo đảm cung ứng đủ điện cho phát triển kinh tế xã hội và\nphục vụ cuộc sống của nhân dân, không để xảy ra thiếu điện trong bất cứ tình\nhuống nào, trong đó cần xác định rõ nhiệm vụ, trách nhiệm cụ thể của từng bộ, cơ\nquan và địa phương liên quan, thời hạn hoàn thành để theo dõi, đôn đốc và giám\nsát thực hiện. Cụ thể:\na) Tập trung thực hiện các giải pháp cấp bách trước mắt để bảo đảm cung\nứng đủ điện năm 2027:\n- Chỉ đạo, đôn đốc các bộ, cơ quan và địa phương tập trung phát triển điện\nmặt trời mái nhà tự sản tự tiêu tại các hộ gia đình, cơ quan, công sở, cơ sở sản\nxuất kinh doanh, bảo đảm thực hiện đúng chỉ đạo của Thủ tướng Chính phủ tại\nChỉ thị 10/CT-TTg ngày 30 tháng 3 năm 2026, khuyến khích lắp đặt hệ thống lưu\ntrữ năng lượng (BESS) nhằm giảm phụ tải giờ cao điểm và tăng khả năng tự chủ\nnguồn điện tại chỗ, trong đó, đề xuất Chính phủ, Thủ tướng Chính phủ giao chỉ\ntiêu cho từng địa phương, đặc biệt là các tỉnh miền Bắc (trong đó nêu rõ số lượng,\nmốc thời gian vận hành), kết quả triển khai nhiệm vụ được giao này sẽ là chỉ tiêu",
+      "line_ids": [
+        "p1_l27",
+        "p1_l28",
+        "p1_l29",
+        "p1_l30",
+        "p1_l31",
+        "p1_l32",
+        "p1_l33",
+        "p1_l34",
+        "p1_l35",
+        "p1_l36",
+        "p1_l37",
+        "p1_l38",
+        "p1_l39",
+        "p1_l40",
+        "p1_l41",
+        "p1_l42",
+        "p1_l43",
+        "p1_l44",
+        "p1_l45"
+      ],
+      "reading_order": 7
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "quan trọng để đánh giá mức độ hoàn thành nhiệm vụ của lãnh đạo các bộ, ngành\nvà địa phương, hoàn thành trước ngày 30 tháng 10 năm 2026.\n- Hướng dẫn và đôn đốc các địa phương khẩn trương ban hành chính sách\nhỗ trợ cho hộ gia đình lắp đặt điện mặt trời tự sản xuất, tự tiêu thụ theo khoản 2\n- Chỉ đạo các chủ đầu tư tập trung triển khai bảo đảm tiến độ, hoàn thành\nvà đưa vào vận hành thương mại các nhà máy nhiệt điện Na Dương 2, nhà máy\nnhiệt điện Quảng Trạch I trong năm 2026.\n- Khẩn trương rà soát, đôn đốc và đề xuất Thủ tướng Chính phủ giao\nnhiệm vụ cụ thể cho các địa phương, tập đoàn triển khai ngay các dự án điện\nmặt trời tập trung, điện mặt trời trên hồ thủy điện và các lưới điện đồng bộ giải\ntỏa công suất, đã có trong Quy hoạch điện VIII điều chỉnh, đủ điều kiện, nhất\nlà các dự án tại khu vực miền Bắc như tại Hồ thủy điện Lai Châu, Sơn La,…và\ncác khu vực có điều kiện thuận lợi về đấu nối, giải tỏa công suất; Tập đoàn\nĐiện lực tiếp tục nghiên cứu, triển khai đầu tư BESS tại các trạm biến áp và vị\ntrí phù hợp trong hệ thống bảo đảm đưa vào vận hành trong năm 2027.",
+      "line_ids": [
+        "p2_l2",
+        "p2_l3",
+        "p2_l4",
+        "p2_l5",
+        "p2_l7",
+        "p2_l8",
+        "p2_l9",
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13",
+        "p2_l14",
+        "p2_l15",
+        "p2_l16",
+        "p2_l17"
+      ],
+      "reading_order": 8
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "Điều 22 Luật Điện lực, hoàn thành trong tháng 12 năm 2026.",
+      "line_ids": [
+        "p2_l6"
+      ],
+      "reading_order": 9
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "- Chủ trì, phối hợp với Bộ Tài chính, Bộ Tư pháp và các bộ, cơ quan liên\nquan nghiên cứu, ban hành cơ chế, chính sách, hướng dẫn phát triển nhanh hệ\nthống lưu trữ năng lượng (BESS); khuyến khích lắp đặt điện mặt trời mái nhà\ntự sản xuất, tự tiêu thụ tại các khu công nghiệp, cụm công nghiệp kết hợp BESS\nđặc biệt là các tỉnh miền Bắc, hoàn thành trong tháng 12 năm 2026.\n- Chỉ đạo các bộ, cơ quan và địa phương đẩy mạnh việc sử dụng điện tiết\nkiệm, hằng năm tiết kiệm điện tối thiểu đạt 3% tổng điện năng tiêu thụ toàn quốc;\ntrong các tháng cao điểm nắng nóng (tháng 4, 5, 6, 7), tiết kiệm điện tối thiểu đạt\n10% điện năng tiêu thụ.\n- Triển khai đồng bộ các chương trình quản lý nhu cầu điện, dịch chuyển\nphụ tải và điều chỉnh phụ tải; tiết giảm tối thiểu 3.000 MW công suất phụ tải vào\ncác khung giờ cao điểm của hệ thống điện; giảm tổn thất điện năng trên toàn hệ\nthống dưới 6%.",
+      "line_ids": [
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21",
+        "p2_l22",
+        "p2_l23",
+        "p2_l24",
+        "p2_l25",
+        "p2_l26",
+        "p2_l27",
+        "p2_l28",
+        "p2_l29",
+        "p2_l30"
+      ],
+      "reading_order": 10
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "- Chủ động phối hợp với Bộ Nông nghiệp và Môi trường khẩn trương thực\nhiện ý kiến chỉ đạo của Phó Thủ tướng Thường trực Chính phủ tại văn bản số\n9678/VPCP-CN ngày 23 tháng 9 năm 2026 của Văn phòng Chính phủ về việc áp\ndụng cơ chế đặc thù miễn trừ tạm thời việc áp dụng quy định về nhiệt độ nước\nlàm mát thải, báo cáo Thủ tướng Chính phủ xem xét, quyết định để chủ động huy\nđộng các nhà máy điện nhằm bảo đảm an ninh cung cấp điện trong tình huống\nkhẩn cấp theo quy định tại khoản 3 Điều 53 Luật Điện lực.\nb) Về các giải pháp bảo đảm cung ứng điện thời gian 2028-2030 và các năm\ntiếp theo:",
+      "line_ids": [
+        "p2_l31",
+        "p2_l32",
+        "p2_l33",
+        "p2_l34",
+        "p2_l35",
+        "p2_l36",
+        "p2_l37",
+        "p2_l38",
+        "p2_l39"
+      ],
+      "reading_order": 11
+    },
+    "p3_b1": {
+      "id": "p3_b1",
+      "text": "- Trực tiếp làm việc với lãnh đạo Bộ Tài chính, Chủ tịch, Tổng Giám đốc\ncác Tập đoàn: Điện lực Việt Nam (EVN), Công nghiệp – Năng lượng Quốc gia\nViệt Nam (PVN), Công nghiệp Than – Khoáng sản Việt Nam (TKV) rà soát các\ndự án nguồn điện, lưới truyền tải điện đã, đang và cần phải triển khai đầu tư trong\nthời gian tới để thống nhất danh mục các dự án giao cho các tập đoàn nhà nước\nphải đảm nhận để bảo đảm mục tiêu cung ứng đủ điện. Mỗi dự án cần đánh giá\ntiến độ triển khai, thời gian đưa vào vận hành thương mại, khả năng thu xếp vốn\nvà các vướng mắc cần tháo gỡ và thẩm quyền xử lý. Trường hợp cần thiết, có thể\nnghiên cứu phương án đề xuất sử dụng ngân sách nhà nước đầu tư một số dự án,\ncông trình điện lực khẩn cấp; báo cáo Thủ tướng Chính phủ xem xét, chỉ đạo trước\nngày 30 tháng 10 năm 2026.\n- Trực tiếp làm việc với các địa phương xây dựng kế hoạch chi tiết, đường\ngăng tiến độ triển khai các công trình, dự án thuộc phạm vi quản lý, bảo đảm hoàn\nthành theo đúng Quy hoạch điện VIII điều chỉnh, trong đó xác định rõ các mốc\ntiến độ, thời điểm đưa vào vận hành và cam kết bằng văn bản, đồng gửi Bộ Công\nThương để tổng hợp, theo dõi, giám sát; rà soát cụ thể tính khả thi từng dự án,\ntrường hợp không thể hoàn thành theo đúng tiến độ yêu cầu, Bộ Công Thương\nchủ trì phối hợp với Ủy ban nhân dân tỉnh, thành phố có dự án xem xét, quyết\nđịnh phương án thay thế. Trường hợp vượt thẩm quyền, báo cáo Thủ tướng Chính\nphủ xem xét theo quy định.",
+      "line_ids": [
+        "p3_l2",
+        "p3_l3",
+        "p3_l4",
+        "p3_l5",
+        "p3_l6",
+        "p3_l7",
+        "p3_l8",
+        "p3_l9",
+        "p3_l10",
+        "p3_l11",
+        "p3_l12",
+        "p3_l13",
+        "p3_l14",
+        "p3_l15",
+        "p3_l16",
+        "p3_l17",
+        "p3_l18",
+        "p3_l19",
+        "p3_l20",
+        "p3_l21"
+      ],
+      "reading_order": 12
+    },
+    "p3_b2": {
+      "id": "p3_b2",
+      "text": "- Chủ trì, phối hợp với các bộ, cơ quan liên quan, rà soát, tổng hợp, trao đổi\nthống nhất với các địa phương để hoàn thiện việc điều chỉnh Quy hoạch điện VIII\nđiều chỉnh, báo cáo cấp thẩm quyền xem xét, quyết định.\n- Chủ trì, phối hợp với các bộ, cơ quan và địa phương khẩn trương đề xuất\ncác dự án, công trình điện lực khẩn cấp theo phân cấp quy mô công suất theo quy\nđịnh pháp luật về điện lực, trình Thủ tướng Chính phủ phê duyệt theo quy định.\n- Theo dõi, đôn đốc các địa phương triển khai nhanh các thủ tục đầu tư dự\nán, lựa chọn nhà đầu tư; kiểm tra, đôn đốc các nhà đầu tư đã được cấp giấy chứng\nnhận đầu tư thực hiện các dự án đúng tiến độ cam kết; không được buông lỏng\nquản lý sau khi cấp phép, phối hợp xử lý nghiêm đối với các nhà đầu tư chây ỳ,\nvi phạm; chịu trách nhiệm trước Chính phủ, Thủ tướng Chính phủ nếu dự án có\ntrong quy hoạch không được triển khai hoặc triển khai mà không đưa vào vận\nhành khai thác đúng tiến độ.",
+      "line_ids": [
+        "p3_l22",
+        "p3_l23",
+        "p3_l24",
+        "p3_l25",
+        "p3_l26",
+        "p3_l27",
+        "p3_l28",
+        "p3_l29",
+        "p3_l30",
+        "p3_l31",
+        "p3_l32",
+        "p3_l33",
+        "p3_l34"
+      ],
+      "reading_order": 13
+    },
+    "p3_b3": {
+      "id": "p3_b3",
+      "text": "Việc đảm bảo cung ứng điện giai đoạn 2027-2030 phục vụ phát triển kinh tế là\nnhiệm vụ chính trị hàng đầu, yêu cầu Bộ Công Thương chủ động thực hiện nhiệm\nvụ được giao, không trông chờ, ỷ lại, không đùn đẩy trách nhiệm lên cấp trên; kịp\nthời báo cáo cấp thẩm quyền những vấn đề vượt thẩm quyền. Bộ Công Thương là\ncơ quan thực hiện chức năng quản lý nhà nước về năng lượng, điện, chịu trách nhiệm\ncuối cùng trước Chính phủ, Thủ tướng Chính phủ nếu để xảy ra thiếu điện trong bất\ncứ tình huống nào.",
+      "line_ids": [
+        "p3_l35",
+        "p3_l36",
+        "p3_l37",
+        "p3_l38",
+        "p3_l39",
+        "p3_l40",
+        "p3_l41"
+      ],
+      "reading_order": 14
+    },
+    "p4_b1": {
+      "id": "p4_b1",
+      "text": "2. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố chịu trách nhiệm chỉ đạo:\n- Khẩn trương ban hành chính sách hỗ trợ cho hộ gia đình lắp đặt điện mặt\ntrời tự sản xuất, tự tiêu thụ theo khoản 2 Điều 22 Luật Điện lực, hoàn thành trong\ntháng 12 năm 2026.\n- Chỉ đạo triển khai nhanh thủ tục đầu tư, lựa chọn nhà đầu tư; kiểm tra, đôn\nđốc các nhà đầu tư đã được cấp giấy chứng nhận đầu tư thực hiện các dự án đúng\ntiến độ cam kết; không được buông lỏng quản lý sau khi cấp phép, xử lý nghiêm\nđối với các nhà đầu tư chây ỳ, vi phạm; chịu trách nhiệm trước Chính phủ,\nThủ tướng Chính phủ nếu dự án có trong quy hoạch không được triển khai hoặc\ntriển khai mà không đưa vào vận hành khai thác đúng tiến độ.\n- Chỉ đạo chủ đầu tư xây dựng kế hoạch chi tiết, đường găng tiến độ triển\nkhai các công trình, dự án thuộc phạm vi quản lý, bảo đảm hoàn thành theo đúng\nQuy hoạch điện VIII điều chỉnh, trong đó xác định rõ các mốc tiến độ, thời điểm\nđưa vào vận hành và cam kết bằng văn bản, đồng gửi Bộ Công Thương để tổng\nhợp, theo dõi, giám sát. Thực hiện nghiêm chế độ báo cáo Bộ Công Thương định\nkỳ hàng quý về tiến độ thực hiện theo cam kết và kết quả thực hiện là một chỉ tiêu\nquan trọng để đánh giá mức độ hoàn thành nhiệm vụ của lãnh đạo các địa phương.",
+      "line_ids": [
+        "p4_l2",
+        "p4_l3",
+        "p4_l4",
+        "p4_l5",
+        "p4_l6",
+        "p4_l7",
+        "p4_l8",
+        "p4_l9",
+        "p4_l10",
+        "p4_l11",
+        "p4_l12",
+        "p4_l13",
+        "p4_l14",
+        "p4_l15",
+        "p4_l16",
+        "p4_l17",
+        "p4_l18"
+      ],
+      "reading_order": 15
+    },
+    "p4_b2": {
+      "id": "p4_b2",
+      "text": "3. Đề nghị các đồng chí Bí thư Thành ủy, Tỉnh ủy lãnh đạo, chỉ đạo Ủy ban\nnhân dân các tỉnh, thành phố thực hiện nghiêm chỉ đạo của Thủ tướng Chính phủ,\ntriển khai ngay các giải pháp bảo đảm cung ứng điện giai đoạn 2027-2030.",
+      "line_ids": [
+        "p4_l19",
+        "p4_l20",
+        "p4_l21"
+      ],
+      "reading_order": 16
+    },
+    "p4_b3": {
+      "id": "p4_b3",
+      "text": "Văn phòng Chính phủ thông báo để các đồng chí Bộ trưởng Bộ Công Thương\nvà Bí thư, Chủ tịch UBND các tỉnh, thành phố biết, chỉ đạo thực hiện./.",
+      "line_ids": [
+        "p4_l22",
+        "p4_l23"
+      ],
+      "reading_order": 17
+    },
+    "p4_b4": {
+      "id": "p4_b4",
+      "text": "Nơi nhận:\n- Như trên;\n- Thường trực Ban Bí thư (để b/c);\n- Thủ tướng, PTTgTT Phạm Gia Túc (để b/c);\n- Văn phòng Trung ương Đảng;\n- Ban Tổ chức Trung ương;\n- Ủy ban Kiểm tra Trung ương;\n- Ban Chính sách, chiến lược Trung ương;\n- Các Bộ, cơ quan: CT, TC, CA, XD, TP, TTCP;\n- Thành ủy, Tỉnh ủy, UBND các tỉnh, thành phố;\n- EVN, PVN, TKV;\n- VPCP: BTCN, PCN Nguyễn Danh Huy;\nTrợ lý TTg; các Vụ, Cục: QHĐP, PL, CTTCP;\n- Lưu: VT, CN (2) Tm",
+      "line_ids": [
+        "p4_l24",
+        "p4_l26",
+        "p4_l27",
+        "p4_l28",
+        "p4_l29",
+        "p4_l30",
+        "p4_l31",
+        "p4_l32",
+        "p4_l33",
+        "p4_l34",
+        "p4_l36",
+        "p4_l37",
+        "p4_l38",
+        "p4_l39"
+      ],
+      "reading_order": 18
+    },
+    "p4_b5": {
+      "id": "p4_b5",
+      "text": "BỘ TRƯỞNG, CHỦ NHIỆM\nĐặng Xuân Phong",
+      "line_ids": [
+        "p4_l25",
+        "p4_l35"
+      ],
+      "reading_order": 19
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10790/VPCP-CN"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 2,
+          "score": 0.083333,
+          "unit_text": "- Chủ động phối hợp với Bộ Nông nghiệp và Môi trường khẩn trương thực\nhiện ý kiến chỉ đạo của Phó Thủ tướng Thường trực Chính phủ tại văn bản số\n9678/VPCP-CN ngày 23 tháng 9 năm 2026 của Văn phòng Chính phủ về việc áp\ndụng cơ chế đặc thù miễn trừ tạm thời việc áp dụng quy định về nhiệt độ nước\nlàm mát thải, báo cáo Thủ tướng Chính phủ xem xét, quyết định để chủ động huy\nđộng các nhà máy điện nhằm bảo đảm an ninh cung cấp điện trong tình huống\nkhẩn cấp theo quy định tại khoản 3 Điều 53 Luật Điện lực.\nb) Về các giải pháp bảo đảm cung ứng điện thời gian 2028-2030 và các năm\ntiếp theo:"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 3,
+          "score": 0.076923,
+          "unit_text": "Bảo đảm vững chắc an ninh năng lượng quốc gia, cung ứng đủ điện là yếu\ntố nền tảng và quyết định thực hiện thành công nhiệm vụ phát triển kinh tế xã hội,\nlà nhiệm vụ chính trị đặc biệt quan trọng của cả hệ thống chính trị. Ngày 12 tháng\n10 năm 2026, Thủ tướng Chính phủ đã họp và có chỉ đạo về các giải pháp bảo\nđảm cung ứng điện giai đoạn 2026-2030 và điều chỉnh Quy hoạch điện VIII\nđiều chỉnh (văn bản số 531/TB-VPCP ngày 17 tháng 10 năm 2026). Thực hiện\ncác kết luận của Trung ương, Nghị quyết của Bộ Chính trị và chỉ đạo của lãnh đạo\nChủ chốt, Thủ tướng Chính phủ yêu cầu:"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 4,
+          "score": 0.066667,
+          "unit_text": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 5,
+          "score": 0.065179,
+          "unit_text": "Kính gửi:"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p1_b6",
+          "rank": 1,
+          "score": 0.088636,
+          "unit_text": "Bảo đảm vững chắc an ninh năng lượng quốc gia, cung ứng đủ điện là yếu\ntố nền tảng và quyết định thực hiện thành công nhiệm vụ phát triển kinh tế xã hội,\nlà nhiệm vụ chính trị đặc biệt quan trọng của cả hệ thống chính trị. Ngày 12 tháng\n10 năm 2026, Thủ tướng Chính phủ đã họp và có chỉ đạo về các giải pháp bảo\nđảm cung ứng điện giai đoạn 2026-2030 và điều chỉnh Quy hoạch điện VIII\nđiều chỉnh (văn bản số 531/TB-VPCP ngày 17 tháng 10 năm 2026). Thực hiện\ncác kết luận của Trung ương, Nghị quyết của Bộ Chính trị và chỉ đạo của lãnh đạo\nChủ chốt, Thủ tướng Chính phủ yêu cầu:"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 2,
+          "score": 0.077273,
+          "unit_text": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 3,
+          "score": 0.075275,
+          "unit_text": "- Chủ động phối hợp với Bộ Nông nghiệp và Môi trường khẩn trương thực\nhiện ý kiến chỉ đạo của Phó Thủ tướng Thường trực Chính phủ tại văn bản số\n9678/VPCP-CN ngày 23 tháng 9 năm 2026 của Văn phòng Chính phủ về việc áp\ndụng cơ chế đặc thù miễn trừ tạm thời việc áp dụng quy định về nhiệt độ nước\nlàm mát thải, báo cáo Thủ tướng Chính phủ xem xét, quyết định để chủ động huy\nđộng các nhà máy điện nhằm bảo đảm an ninh cung cấp điện trong tình huống\nkhẩn cấp theo quy định tại khoản 3 Điều 53 Luật Điện lực.\nb) Về các giải pháp bảo đảm cung ứng điện thời gian 2028-2030 và các năm\ntiếp theo:"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 4,
+          "score": 0.074123,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10790/VPCP-CN"
+        },
+        {
+          "unit_id": "p2_b1",
+          "rank": 5,
+          "score": 0.069744,
+          "unit_text": "quan trọng để đánh giá mức độ hoàn thành nhiệm vụ của lãnh đạo các bộ, ngành\nvà địa phương, hoàn thành trước ngày 30 tháng 10 năm 2026.\n- Hướng dẫn và đôn đốc các địa phương khẩn trương ban hành chính sách\nhỗ trợ cho hộ gia đình lắp đặt điện mặt trời tự sản xuất, tự tiêu thụ theo khoản 2\n- Chỉ đạo các chủ đầu tư tập trung triển khai bảo đảm tiến độ, hoàn thành\nvà đưa vào vận hành thương mại các nhà máy nhiệt điện Na Dương 2, nhà máy\nnhiệt điện Quảng Trạch I trong năm 2026.\n- Khẩn trương rà soát, đôn đốc và đề xuất Thủ tướng Chính phủ giao\nnhiệm vụ cụ thể cho các địa phương, tập đoàn triển khai ngay các dự án điện\nmặt trời tập trung, điện mặt trời trên hồ thủy điện và các lưới điện đồng bộ giải\ntỏa công suất, đã có trong Quy hoạch điện VIII điều chỉnh, đủ điều kiện, nhất\nlà các dự án tại khu vực miền Bắc như tại Hồ thủy điện Lai Châu, Sơn La,…và\ncác khu vực có điều kiện thuận lợi về đấu nối, giải tỏa công suất; Tập đoàn\nĐiện lực tiếp tục nghiên cứu, triển khai đầu tư BESS tại các trạm biến áp và vị\ntrí phù hợp trong hệ thống bảo đảm đưa vào vận hành trong năm 2027."
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p1_b6",
+          "rank": 1,
+          "score": 0.083333,
+          "unit_text": "Bảo đảm vững chắc an ninh năng lượng quốc gia, cung ứng đủ điện là yếu\ntố nền tảng và quyết định thực hiện thành công nhiệm vụ phát triển kinh tế xã hội,\nlà nhiệm vụ chính trị đặc biệt quan trọng của cả hệ thống chính trị. Ngày 12 tháng\n10 năm 2026, Thủ tướng Chính phủ đã họp và có chỉ đạo về các giải pháp bảo\nđảm cung ứng điện giai đoạn 2026-2030 và điều chỉnh Quy hoạch điện VIII\nđiều chỉnh (văn bản số 531/TB-VPCP ngày 17 tháng 10 năm 2026). Thực hiện\ncác kết luận của Trung ương, Nghị quyết của Bộ Chính trị và chỉ đạo của lãnh đạo\nChủ chốt, Thủ tướng Chính phủ yêu cầu:"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 2,
+          "score": 0.081283,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10790/VPCP-CN"
+        },
+        {
+          "unit_id": "p3_b1",
+          "rank": 3,
+          "score": 0.075275,
+          "unit_text": "- Trực tiếp làm việc với lãnh đạo Bộ Tài chính, Chủ tịch, Tổng Giám đốc\ncác Tập đoàn: Điện lực Việt Nam (EVN), Công nghiệp – Năng lượng Quốc gia\nViệt Nam (PVN), Công nghiệp Than – Khoáng sản Việt Nam (TKV) rà soát các\ndự án nguồn điện, lưới truyền tải điện đã, đang và cần phải triển khai đầu tư trong\nthời gian tới để thống nhất danh mục các dự án giao cho các tập đoàn nhà nước\nphải đảm nhận để bảo đảm mục tiêu cung ứng đủ điện. Mỗi dự án cần đánh giá\ntiến độ triển khai, thời gian đưa vào vận hành thương mại, khả năng thu xếp vốn\nvà các vướng mắc cần tháo gỡ và thẩm quyền xử lý. Trường hợp cần thiết, có thể\nnghiên cứu phương án đề xuất sử dụng ngân sách nhà nước đầu tư một số dự án,\ncông trình điện lực khẩn cấp; báo cáo Thủ tướng Chính phủ xem xét, chỉ đạo trước\nngày 30 tháng 10 năm 2026.\n- Trực tiếp làm việc với các địa phương xây dựng kế hoạch chi tiết, đường\ngăng tiến độ triển khai các công trình, dự án thuộc phạm vi quản lý, bảo đảm hoàn\nthành theo đúng Quy hoạch điện VIII điều chỉnh, trong đó xác định rõ các mốc\ntiến độ, thời điểm đưa vào vận hành và cam kết bằng văn bản, đồng gửi Bộ Công\nThương để tổng hợp, theo dõi, giám sát; rà soát cụ thể tính khả thi từng dự án,\ntrường hợp không thể hoàn thành theo đúng tiến độ yêu cầu, Bộ Công Thương\nchủ trì phối hợp với Ủy ban nhân dân tỉnh, thành phố có dự án xem xét, quyết\nđịnh phương án thay thế. Trường hợp vượt thẩm quyền, báo cáo Thủ tướng Chính\nphủ xem xét theo quy định."
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 4,
+          "score": 0.071023,
+          "unit_text": "- Chủ động phối hợp với Bộ Nông nghiệp và Môi trường khẩn trương thực\nhiện ý kiến chỉ đạo của Phó Thủ tướng Thường trực Chính phủ tại văn bản số\n9678/VPCP-CN ngày 23 tháng 9 năm 2026 của Văn phòng Chính phủ về việc áp\ndụng cơ chế đặc thù miễn trừ tạm thời việc áp dụng quy định về nhiệt độ nước\nlàm mát thải, báo cáo Thủ tướng Chính phủ xem xét, quyết định để chủ động huy\nđộng các nhà máy điện nhằm bảo đảm an ninh cung cấp điện trong tình huống\nkhẩn cấp theo quy định tại khoản 3 Điều 53 Luật Điện lực.\nb) Về các giải pháp bảo đảm cung ứng điện thời gian 2028-2030 và các năm\ntiếp theo:"
+        },
+        {
+          "unit_id": "p4_b5",
+          "rank": 5,
+          "score": 0.065789,
+          "unit_text": "BỘ TRƯỞNG, CHỦ NHIỆM\nĐặng Xuân Phong"
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10790/VPCP-CN"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 2,
+          "score": 0.08141,
+          "unit_text": "Bảo đảm vững chắc an ninh năng lượng quốc gia, cung ứng đủ điện là yếu\ntố nền tảng và quyết định thực hiện thành công nhiệm vụ phát triển kinh tế xã hội,\nlà nhiệm vụ chính trị đặc biệt quan trọng của cả hệ thống chính trị. Ngày 12 tháng\n10 năm 2026, Thủ tướng Chính phủ đã họp và có chỉ đạo về các giải pháp bảo\nđảm cung ứng điện giai đoạn 2026-2030 và điều chỉnh Quy hoạch điện VIII\nđiều chỉnh (văn bản số 531/TB-VPCP ngày 17 tháng 10 năm 2026). Thực hiện\ncác kết luận của Trung ương, Nghị quyết của Bộ Chính trị và chỉ đạo của lãnh đạo\nChủ chốt, Thủ tướng Chính phủ yêu cầu:"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 3,
+          "score": 0.072596,
+          "unit_text": "Kính gửi:"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 4,
+          "score": 0.071667,
+          "unit_text": "- Chủ động phối hợp với Bộ Nông nghiệp và Môi trường khẩn trương thực\nhiện ý kiến chỉ đạo của Phó Thủ tướng Thường trực Chính phủ tại văn bản số\n9678/VPCP-CN ngày 23 tháng 9 năm 2026 của Văn phòng Chính phủ về việc áp\ndụng cơ chế đặc thù miễn trừ tạm thời việc áp dụng quy định về nhiệt độ nước\nlàm mát thải, báo cáo Thủ tướng Chính phủ xem xét, quyết định để chủ động huy\nđộng các nhà máy điện nhằm bảo đảm an ninh cung cấp điện trong tình huống\nkhẩn cấp theo quy định tại khoản 3 Điều 53 Luật Điện lực.\nb) Về các giải pháp bảo đảm cung ứng điện thời gian 2028-2030 và các năm\ntiếp theo:"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 5,
+          "score": 0.067647,
+          "unit_text": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026"
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [
+        {
+          "unit_id": "p2_b2",
+          "rank": 1,
+          "score": 1.0,
+          "unit_text": "Điều 22 Luật Điện lực, hoàn thành trong tháng 12 năm 2026."
+        }
+      ],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

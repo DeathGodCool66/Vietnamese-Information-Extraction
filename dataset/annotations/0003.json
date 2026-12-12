@@ -1,0 +1,31 @@
+{
+  "document_id": "0003",
+  "fields": {
+    "document_number": {
+      "value": "557/TB-VPCP",
+      "evidence": [
+        "Số: 557/TB-VPCP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 27 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 27 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Nguyễn Danh Huy",
+      "evidence": [
+        "Nguyễn Danh Huy"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": null,
+      "evidence": []
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "document_id": "0036",
+  "fields": {
+    "document_number": {
+      "value": "325/NQ-CP",
+      "evidence": [
+        "Số: 325/NQ-CP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 12 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 12 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Phan Văn Giang",
+      "evidence": [
+        "Phan Văn Giang"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "191/2026/NĐ-CP",
+      "evidence": [
+        "Căn cứ Nghị định số 191/2026/NĐ-CP ngày 29 tháng 5 năm 2026 của Chính phủ"
+      ]
+    },
+    "article_count": {
+      "value": 4,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4."
+      ]
+    }
+  }
+}

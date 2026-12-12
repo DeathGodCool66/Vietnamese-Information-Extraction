@@ -1,0 +1,557 @@
+{
+  "document_id": "0028",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 543/TB-VPCP",
+      "line_ids": [
+        "p1_l5",
+        "p1_l10"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l6",
+        "p1_l8",
+        "p1_l11"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "THÔNG BÁO\nKết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng\ntại buổi làm việc với Lãnh đạo thành phố Quảng Ninh",
+      "line_ids": [
+        "p1_l12",
+        "p1_l13",
+        "p1_l14"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Ngày 15 tháng 10 năm 2026, tại trụ sở Ủy ban nhân dân thành phố Quảng Ninh,\nPhó Thủ tướng Chính phủ Nguyễn Văn Thắng chủ trì buổi làm việc với Lãnh đạo\nthành phố Quảng Ninh về tình hình thực hiện nhiệm vụ phát triển kinh tế - xã hội\nvà mục tiêu tăng trưởng “hai con số”, giải ngân vốn đầu tư công, vận hành chính\nquyền địa phương 2 cấp. Cùng dự buổi làm việc với Phó Thủ tướng Chính phủ có\nđại diện các Bộ, cơ quan: Tài chính, Xây dựng, Công Thương, Nông nghiệp và Môi\ntrường, Văn hóa, Thể thao và Du lịch, Công an, Ngoại giao và Văn phòng Chính phủ.\nSau khi nghe Chủ tịch Ủy ban nhân dân thành phố Quảng Ninh báo cáo\ntình hình thực hiện nhiệm vụ phát triển kinh tế - xã hội và mục tiêu tăng trưởng\n“hai con số”, giải ngân vốn đầu tư công, vận hành chính quyền địa phương 2 cấp,\ný kiến các Bộ, cơ quan, Phó Thủ tướng Chính phủ Nguyễn Văn Thắng kết luận",
+      "line_ids": [
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25",
+        "p1_l26"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "như sau:",
+      "line_ids": [
+        "p1_l27"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "I. Đánh giá chung",
+      "line_ids": [
+        "p1_l28"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "1. Chúc mừng Quảng Ninh chính thức trở thành thành phố trực thuộc Trung\nương từ ngày 01 tháng 9 năm 2026, đây là dấu mốc có ý nghĩa đặc biệt trên hành\ntrình phát triển của vùng mỏ giàu truyền thống “Kỷ luật và Đồng tâm”.",
+      "line_ids": [
+        "p1_l29",
+        "p1_l30",
+        "p1_l31"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "2. Ghi nhận, đánh giá cao và biểu dương sự nỗ lực, quyết tâm cao của Đảng\nbộ, chính quyền và Nhân dân thành phố Quảng Ninh trong triển khai thực hiện\ncác mục tiêu, nhiệm vụ, giải pháp đề ra trên các lĩnh vực, nhất là thúc đẩy phát\ntriển kinh tế - xã hội tăng trưởng hai con số và đạt được những kết quả tích cực,\ntoàn diện, thuộc nhóm địa phương dẫn đầu cả nước trên nhiều lĩnh vực. Đặc biệt,\ntăng trưởng kinh tế duy trì ở mức cao, vượt kịch bản và là địa phương tăng trưởng\ndẫn đầu cả nước; GRDP Quý III ước tăng 15,04% (cùng kỳ tăng 12,88%), cao hơn\nbình quân cả nước (9,01%), tính chung 9 tháng đầu năm 2026 ước tăng 12,54%,\ncao nhất từ trước tới nay; Khu vực công nghiệp tiếp tục là động lực chính với giá\ntrị sản xuất công nghiệp tăng 14,02%; Thu ngân sách nhà nước 9 tháng đạt 78.453\ntỷ đồng, vượt dự toán thu cả năm (106,16%), tăng 51,78% so với cùng kỳ; Giải\nngân đầu tư công đạt 16.808 tỷ đồng, trong đó giải ngân vốn kế hoạch năm 2026 đạt\n15.200 tỷ đồng, đạt 78% kế hoạch Thủ tướng Chính phủ giao, các nhiệm vụ phát triển",
+      "line_ids": [
+        "p1_l32",
+        "p1_l33",
+        "p1_l34",
+        "p1_l35",
+        "p1_l36",
+        "p1_l37",
+        "p1_l38",
+        "p1_l39",
+        "p1_l40",
+        "p1_l41",
+        "p1_l42",
+        "p1_l43",
+        "p1_l44"
+      ],
+      "reading_order": 8
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số được tập trung triển khai;\nThành phố đã ban hành Chiến lược chuyển đổi số và Chiến lược dữ liệu đến năm\n2030, tạo nền tảng thúc đẩy phát triển chính quyền số, kinh tế số và xã hội số; an sinh\nxã hội, phúc lợi xã hội, y tế, giáo dục, văn hóa, thể thao được quan tâm, đời sống nhân\ndân được nâng cao; chính quyền địa phương hai cấp vận hành thông suốt, ổn định, tổ\nchức bộ máy tiếp tục được kiện toàn theo hướng tinh gọn; quốc phòng, an ninh,\nchủ quyền biên giới quốc gia trên đất liền, trên biển được củng cố, giữ vững; quan hệ\nđối ngoại được mở rộng, đặc biệt là đối ngoại kinh tế.",
+      "line_ids": [
+        "p2_l2",
+        "p2_l3",
+        "p2_l4",
+        "p2_l5",
+        "p2_l6",
+        "p2_l7",
+        "p2_l8",
+        "p2_l9"
+      ],
+      "reading_order": 9
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "3. Bên cạnh những kết quả đạt được, thành phố Quảng Ninh vẫn còn một số\ntồn tại, hạn chế; trong đó thu từ hoạt động xuất nhập khẩu chưa bảo đảm tiến độ\nđề ra; công tác chuẩn bị đầu tư các dự án thuộc nhiệm vụ chi ngân sách thành phố\ncòn chậm; giải ngân vốn kéo dài từ năm 2025 sang năm 2026 đạt thấp (40%); hạ\ntầng kỹ thuật đô thị, thoát nước, chống ngập còn bất cập, chưa được xử lý triệt để.",
+      "line_ids": [
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13",
+        "p2_l14"
+      ],
+      "reading_order": 10
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "II. Một số nhiệm vụ, giải pháp trọng tâm thời gian tới\nĐề nghị Đảng bộ, chính quyền và Nhân dân thành phố Quảng Ninh tiếp tục\nquán triệt, triển khai đồng bộ, quyết liệt Nghị quyết Đại hội XIV của Đảng,\nKết luận số 18-KL/TW, Nghị quyết số 19-NQ/TW về đổi mới mô hình phát triển;\ncác Nghị quyết chiến lược của Bộ Chính trị; Nghị quyết số 312/NQ-CP ngày 05\ntháng 10 năm 2026 của Chính phủ về Hội nghị trực tuyến Chính phủ với các địa\nphương; Kết luận của đồng chí Tổng Bí thư Tô Lâm tại Thông báo số 14-TB/VPTW\nngày 13 tháng 02 năm 2026; cụ thể hóa các nội dung chỉ đạo thành nhiệm vụ cụ\nthể, xác định rõ cơ quan chủ trì, phối hợp, tiến độ thực hiện, thường xuyên kiểm\ntra, đôn đốc, đánh giá và điều chỉnh phù hợp, kịp thời, bảo đảm đạt được các mục\ntiêu yêu cầu đề ra trên các lĩnh vực trong năm 2026 và thời gian tới.\nTrong những tháng cuối năm 2026, đề nghị thành phố Quảng Ninh tiếp tục\nphát huy kết quả đạt được, tận dụng tối đa thời cơ, phấn đấu hoàn thành đạt mức\ncao nhất các mục tiêu, nhiệm vụ năm 2026, đặc biệt là mục tiêu tăng trưởng, tạo\nđà bứt phá cho năm 2027 và đóng góp cho kết quả chung của cả nước; trong đó\nlưu ý tập trung vào một số nhiệm vụ, giải pháp trọng tâm sau:",
+      "line_ids": [
+        "p2_l15",
+        "p2_l16",
+        "p2_l17",
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21",
+        "p2_l22",
+        "p2_l23",
+        "p2_l24",
+        "p2_l25",
+        "p2_l26",
+        "p2_l27",
+        "p2_l28",
+        "p2_l29",
+        "p2_l30"
+      ],
+      "reading_order": 11
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "1. Tiếp tục duy trì đà tăng trưởng kinh tế ở mức cao, đánh giá các nguyên\nnhân khách quan, chủ quan, nhận diện đầy đủ, xác định rõ các động lực và dư địa\ntăng trưởng mới để rà soát, hoàn thành xây dựng các nhiệm vụ, giải pháp đột phá,\nkhả thi, dồn lực cho các tháng còn lại để bảo đảm hoàn thành toàn diện tất cả các\nmục tiêu tăng trưởng cả năm 2026.",
+      "line_ids": [
+        "p2_l31",
+        "p2_l32",
+        "p2_l33",
+        "p2_l34",
+        "p2_l35"
+      ],
+      "reading_order": 12
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "2. Tập trung khơi thông các nguồn lực hiện có, phát huy tinh thần tự lực, tự\ncường, tháo gỡ các điểm nghẽn, đẩy mạnh tái cấu trúc không gian phát triển, thu\nhút đầu tư, phát triển hạ tầng đồng bộ, hiện đại, nâng cao chất lượng đô thị, dịch\nvụ; đồng thời thúc đẩy các ngành kinh tế mũi nhọn như du lịch, dịch vụ, công\nnghiệp, logistics và kinh tế biển, lan tỏa niềm tin tới thị trường, doanh nghiệp và\nnhà đầu tư.",
+      "line_ids": [
+        "p2_l36",
+        "p2_l37",
+        "p2_l38",
+        "p2_l39",
+        "p2_l40",
+        "p2_l41"
+      ],
+      "reading_order": 13
+    },
+    "p3_b1": {
+      "id": "p3_b1",
+      "text": "3. Tập trung đổi mới mô hình tăng trưởng, làm mới các động lực truyền\nthống và tạo các động lực tăng trưởng mới, định hướng chuyển dịch từ tăng trưởng\ndựa nhiều vào khai thác tài nguyên sang phát triển theo chiều sâu, lấy khoa học,\ncông nghệ, đổi mới sáng tạo, chuyển đổi số và chuyển đổi xanh làm động lực.",
+      "line_ids": [
+        "p3_l2",
+        "p3_l3",
+        "p3_l4",
+        "p3_l5"
+      ],
+      "reading_order": 14
+    },
+    "p3_b2": {
+      "id": "p3_b2",
+      "text": "4. Tiếp tục rà soát, cắt giảm thủ tục hành chính, cải thiện mạnh mẽ môi trường\nđầu tư, kinh doanh; nâng cao năng lực cạnh tranh, phát triển mạnh mẽ hơn nữa\nkinh tế tư nhân, khởi nghiệp, đổi mới sáng tạo; đẩy mạnh chuyển đổi số, xây dựng\ncơ sở dữ liệu “đúng, đủ, sạch, sống, thống nhất, dùng chung” liên thông; chủ động\nhỗ trợ, tháo gỡ khó khăn cho doanh nghiệp, nhất là khu vực tư nhân, đẩy mạnh\nxúc tiến thương mại, mở rộng thị trường và triển khai các dự án lớn trên địa bàn.\nChú trọng phát triển thị trường, kích cầu tiêu dùng, khai thác hiệu quả nhu cầu\nmua sắm, du lịch cuối năm gắn với kiểm soát, bình ổn giá; tận dụng các FTA, xúc\ntiến thương mại biên giới và đa dạng hóa thị trường xuất khẩu, phát triển thương\nmại cân bằng, bền vững.",
+      "line_ids": [
+        "p3_l6",
+        "p3_l7",
+        "p3_l8",
+        "p3_l9",
+        "p3_l10",
+        "p3_l11",
+        "p3_l12",
+        "p3_l13",
+        "p3_l14",
+        "p3_l15"
+      ],
+      "reading_order": 15
+    },
+    "p3_b3": {
+      "id": "p3_b3",
+      "text": "5. Tổ chức thực hiện hiệu quả Quy hoạch Thành phố, phát triển đô thị, nhà ở\nvà bảo vệ môi trường. Đẩy nhanh các dự án nhà ở xã hội, nhà ở cho công nhân\ngắn với khu, cụm công nghiệp, xây dựng lộ trình, đầu tư hệ thống xử lý nước thải\ntập trung cho các cụm công nghiệp còn thiếu. Rà soát, cập nhật số liệu các dự án\nnguồn, lưới điện theo Quy hoạch điện VIII, gửi Bộ Công Thương trong tháng 10\nnăm 2026.",
+      "line_ids": [
+        "p3_l16",
+        "p3_l17",
+        "p3_l18",
+        "p3_l19",
+        "p3_l20",
+        "p3_l21"
+      ],
+      "reading_order": 16
+    },
+    "p3_b4": {
+      "id": "p3_b4",
+      "text": "6. Nâng cao hiệu lực, hiệu quả hoạt động của chính quyền địa phương hai\ncấp, tăng cường kỷ luật, kỷ cương hành chính. Tiếp tục hoàn thiện hạ tầng số, nền\ntảng số, dữ liệu số bảo đảm kết nối thông suốt giữa các cấp chính quyền từ Trung\nương đến cấp xã. Triển khai đánh giá, chấm điểm KPI đối với các sở, ngành, địa\nphương gắn với đánh giá, sử dụng cán bộ; nâng cao năng lực đội ngũ cán bộ cấp\nxã; kiên quyết xử lý tình trạng né tránh, đùn đẩy trách nhiệm; tăng cường kỷ luật\nphát ngôn. Thực hiện nghiêm các kết luận thanh tra, kiểm toán; đẩy mạnh phòng,\nchống tham nhũng, lãng phí, tiêu cực.",
+      "line_ids": [
+        "p3_l22",
+        "p3_l23",
+        "p3_l24",
+        "p3_l25",
+        "p3_l26",
+        "p3_l27",
+        "p3_l28",
+        "p3_l29"
+      ],
+      "reading_order": 17
+    },
+    "p3_b5": {
+      "id": "p3_b5",
+      "text": "7. Xử lý dứt điểm các dự án tồn đọng, tài sản công dôi dư, tăng cường quản\nlý đất đai, tài nguyên. Tập trung cao độ số hóa, làm sạch dữ liệu đất đai, đồng bộ\nvới hệ thống dữ liệu quốc gia; đồng chí Bí thư Thành ủy, Chủ tịch UBND Thành\nphố chịu trách nhiệm về nhiệm vụ này theo Nghị quyết số 312/NQ-CP ngày 05\ntháng 10 năm 2026; chú trọng xử lý hồ sơ tồn đọng, đẩy nhanh cấp Giấy chứng\nnhận quyền sử dụng đất cho người dân, doanh nghiệp.",
+      "line_ids": [
+        "p3_l30",
+        "p3_l31",
+        "p3_l32",
+        "p3_l33",
+        "p3_l34",
+        "p3_l35"
+      ],
+      "reading_order": 18
+    },
+    "p3_b6": {
+      "id": "p3_b6",
+      "text": "8. Thực hiện tốt các nhiệm vụ bảo đảm an sinh xã hội, y tế, giáo dục, văn\nhóa. Tập trung hoàn thành khám sức khỏe định kỳ, khám sàng lọc miễn phí cho\ntoàn dân trong năm 2026 gắn với Sổ sức khỏe điện tử, nhất là tại các xã, phường\nđạt tỷ lệ thấp. Bảo đảm an toàn thực phẩm, bữa ăn học đường, thuốc, vật tư y tế\ntại các cơ sở khám, chữa bệnh công lập. Hoàn thành sắp xếp các đơn vị sự nghiệp\ny tế, giáo dục nghề nghiệp trong tháng 10 năm 2026 theo Nghị quyết số 221/NQ-CP\nngày 09 tháng 8 năm 2026 của Chính phủ. Chú trọng bảo tồn và phát huy giá trị",
+      "line_ids": [
+        "p3_l36",
+        "p3_l37",
+        "p3_l38",
+        "p3_l39",
+        "p3_l40",
+        "p3_l41",
+        "p3_l42"
+      ],
+      "reading_order": 19
+    },
+    "p4_b1": {
+      "id": "p4_b1",
+      "text": "di sản gắn với phát triển du lịch, công nghiệp văn hóa; tổ chức tốt Ngày Văn hóa\nViệt Nam (24/11) gắn với Ngày hội Đại đoàn kết toàn dân tộc... Đẩy nhanh phân\nbổ, giải ngân Chương trình mục tiêu quốc gia, không làm gián đoạn chính sách\nhỗ trợ người dân.",
+      "line_ids": [
+        "p4_l2",
+        "p4_l3",
+        "p4_l4",
+        "p4_l5"
+      ],
+      "reading_order": 20
+    },
+    "p4_b2": {
+      "id": "p4_b2",
+      "text": "9. Tiếp tục củng cố, tăng cường quốc phòng, an ninh, bảo đảm trật tự an toàn\nxã hội và chủ động phòng, chống thiên tai. Nâng cao hiệu quả tiếp công dân, đối\nthoại, giải quyết dứt điểm khiếu nại, tố cáo ngay từ cơ sở, không để hình thành\n“điểm nóng”, tập trung đông người, nhất là trong thời gian diễn ra Kỳ họp thứ 2\nQuốc hội Khóa XVI.",
+      "line_ids": [
+        "p4_l6",
+        "p4_l7",
+        "p4_l8",
+        "p4_l9",
+        "p4_l10"
+      ],
+      "reading_order": 21
+    },
+    "p4_b3": {
+      "id": "p4_b3",
+      "text": "III. Về các kiến nghị của thành phố Quảng Ninh",
+      "line_ids": [
+        "p4_l11"
+      ],
+      "reading_order": 22
+    },
+    "p4_b4": {
+      "id": "p4_b4",
+      "text": "1. Kiến nghị đối với Chính phủ, Thủ tướng Chính phủ:\na) Về kiến nghị cho phép sáp nhập Khu kinh tế cửa khẩu Hoành Mô - Đồng\nVăn và Khu kinh tế cửa khẩu Bắc Phong Sinh. Đồng thời cho phép áp dụng một\nsố cơ chế, chính sách của Khu kinh tế đặc biệt được quy định tại Luật Phát triển\nđô thị để thí điểm triển khai xây dựng Khu kinh tế thế hệ mới:\nGiao Bộ Tài chính chủ trì, phối hợp với các bộ, cơ quan liên quan hướng dẫn\nỦy ban nhân dân thành phố Quảng Ninh rà soát, báo cáo rõ về cơ sở pháp lý, bảo\nđảm an ninh quốc phòng, hiệu quả kinh tế của phương án sáp nhập hoặc mở rộng\nKhu kinh tế cửa khẩu. Trên cơ sở đó, Ủy ban nhân dân thành phố Quảng Ninh\nbáo cáo Chính phủ trong tháng 10 năm 2026.\nb) Về các kiến nghị: (i) chấp thuận cảng biển Quảng Ninh từ cảng biển loại\nI thành cảng biển đặc biệt, trong đó, phát triển khu vực Con Ong - Hòn Nét thành\ncảng trung chuyển quốc tế phía Bắc (dự kiến thu hút khoảng 4,0 tỷ USD);\n(ii) thành lập khu phi thuế quan, trung tâm logistics quốc tế chuyên biệt hướng tới\nthị trường Hoa Kỳ; (iii) có cơ chế hợp tác trong giải quyết thủ tục hải quan giữa\nHải quan Việt Nam với Hải quan Hoa Kỳ đối với hàng hóa Việt Nam xuất khẩu\nsang thị trường Hoa Kỳ:",
+      "line_ids": [
+        "p4_l12",
+        "p4_l13",
+        "p4_l14",
+        "p4_l15",
+        "p4_l16",
+        "p4_l17",
+        "p4_l18",
+        "p4_l19",
+        "p4_l20",
+        "p4_l21",
+        "p4_l22",
+        "p4_l23",
+        "p4_l24",
+        "p4_l25",
+        "p4_l26",
+        "p4_l27",
+        "p4_l28"
+      ],
+      "reading_order": 23
+    },
+    "p4_b5": {
+      "id": "p4_b5",
+      "text": "- Giao Bộ Xây dựng nghiên cứu và hướng dẫn thành phố Quảng Ninh triển\nkhai quy hoạch cảng biển theo thẩm quyền, quy định của pháp luật, bảo đảm tính\nthống nhất, đồng bộ giữa quy hoạch địa phương và quy hoạch ngành quốc gia.\n- Về thành lập khu phi thuế quan, trung tâm logistics quốc tế, đề nghị Ủy ban\nnhân dân thành phố Quảng Ninh nghiên cứu, thực hiện theo quy định tại Luật\nPhát triển đô thị.\n- Về cơ chế hợp tác trong giải quyết thủ tục hải quan giữa Hải quan Việt Nam\nvới Hải quan Hoa Kỳ, đề nghị Ủy ban nhân dân thành phố Quảng Ninh phối hợp\nvới Bộ Tài chính nghiên cứu triển khai trên cơ sở các khuôn khổ hợp tác song\nphương hiện có và pháp luật của mỗi nước. Việc xây dựng cơ chế cụ thể cần được",
+      "line_ids": [
+        "p4_l29",
+        "p4_l30",
+        "p4_l31",
+        "p4_l32",
+        "p4_l33",
+        "p4_l34",
+        "p4_l35",
+        "p4_l36",
+        "p4_l37",
+        "p4_l38"
+      ],
+      "reading_order": 24
+    },
+    "p5_b1": {
+      "id": "p5_b1",
+      "text": "trao đổi, thống nhất giữa các cơ quan có thẩm quyền của hai nước, việc giải quyết\nthủ tục nhập khẩu tại Hoa Kỳ thực hiện theo pháp luật Hoa Kỳ.",
+      "line_ids": [
+        "p5_l2",
+        "p5_l3"
+      ],
+      "reading_order": 25
+    },
+    "p5_b2": {
+      "id": "p5_b2",
+      "text": "2. Về kiến nghị đối với các bộ, cơ quan liên quan:\nGiao các Bộ: Công Thương, Tài chính, Công an, Ngoại giao, Xây dựng theo\nchức năng, nhiệm vụ khẩn trương nghiên cứu, phối hợp chặt chẽ với Ủy ban\nnhân dân thành phố Quảng Ninh, có văn bản hướng dẫn cụ thể, trả lời rõ các đề\nxuất, kiến nghị của Ủy ban nhân dân thành phố Quảng Ninh (phụ lục kèm theo),\ngửi văn bản trả lời địa phương trước ngày 30 tháng 10 năm 2026, báo cáo, đề xuất\nphương án xử lý cụ thể Chính phủ, Thủ tướng Chính phủ đối với các nội dung vượt\nthẩm quyền.\nVăn phòng Chính phủ thông báo để Ủy ban nhân dân thành phố Quảng Ninh\nvà các Bộ, cơ quan liên quan biết, thực hiện./.",
+      "line_ids": [
+        "p5_l4",
+        "p5_l5",
+        "p5_l6",
+        "p5_l7",
+        "p5_l8",
+        "p5_l9",
+        "p5_l10",
+        "p5_l11",
+        "p5_l12",
+        "p5_l13"
+      ],
+      "reading_order": 26
+    },
+    "p5_b3": {
+      "id": "p5_b3",
+      "text": "Nơi nhận:\n- TTgCP, các PTTgCP (để b/c);\n- Các Bộ: CT, CA, TC, XD, NG,\nVHTTDL, NNMT;\n- Thành ủy, HĐND, UBND TP Quảng Ninh;\n- UBND thành phố Hải Phòng;\n- VPCP: BTCN, các PCN, Trợ lý, Thư ký TTg,\nCục TTTT, các Vụ: KTTH, CN, NN, NC;\n- Lưu: Văn thư, QHĐP (2b) TĐT",
+      "line_ids": [
+        "p5_l14",
+        "p5_l16",
+        "p5_l18",
+        "p5_l19",
+        "p5_l20",
+        "p5_l21",
+        "p5_l22",
+        "p5_l23",
+        "p5_l24"
+      ],
+      "reading_order": 27
+    },
+    "p5_b4": {
+      "id": "p5_b4",
+      "text": "KT. BỘ TRƯỞNG, CHỦ NHIỆM\nPHÓ CHỦ NHIỆM [da\nMai Thị Thu Vân",
+      "line_ids": [
+        "p5_l15",
+        "p5_l17",
+        "p5_l25"
+      ],
+      "reading_order": 28
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.086713,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 543/TB-VPCP"
+        },
+        {
+          "unit_id": "p2_b3",
+          "rank": 2,
+          "score": 0.07598,
+          "unit_text": "II. Một số nhiệm vụ, giải pháp trọng tâm thời gian tới\nĐề nghị Đảng bộ, chính quyền và Nhân dân thành phố Quảng Ninh tiếp tục\nquán triệt, triển khai đồng bộ, quyết liệt Nghị quyết Đại hội XIV của Đảng,\nKết luận số 18-KL/TW, Nghị quyết số 19-NQ/TW về đổi mới mô hình phát triển;\ncác Nghị quyết chiến lược của Bộ Chính trị; Nghị quyết số 312/NQ-CP ngày 05\ntháng 10 năm 2026 của Chính phủ về Hội nghị trực tuyến Chính phủ với các địa\nphương; Kết luận của đồng chí Tổng Bí thư Tô Lâm tại Thông báo số 14-TB/VPTW\nngày 13 tháng 02 năm 2026; cụ thể hóa các nội dung chỉ đạo thành nhiệm vụ cụ\nthể, xác định rõ cơ quan chủ trì, phối hợp, tiến độ thực hiện, thường xuyên kiểm\ntra, đôn đốc, đánh giá và điều chỉnh phù hợp, kịp thời, bảo đảm đạt được các mục\ntiêu yêu cầu đề ra trên các lĩnh vực trong năm 2026 và thời gian tới.\nTrong những tháng cuối năm 2026, đề nghị thành phố Quảng Ninh tiếp tục\nphát huy kết quả đạt được, tận dụng tối đa thời cơ, phấn đấu hoàn thành đạt mức\ncao nhất các mục tiêu, nhiệm vụ năm 2026, đặc biệt là mục tiêu tăng trưởng, tạo\nđà bứt phá cho năm 2027 và đóng góp cho kết quả chung của cả nước; trong đó\nlưu ý tập trung vào một số nhiệm vụ, giải pháp trọng tâm sau:"
+        },
+        {
+          "unit_id": "p5_b2",
+          "rank": 3,
+          "score": 0.06875,
+          "unit_text": "2. Về kiến nghị đối với các bộ, cơ quan liên quan:\nGiao các Bộ: Công Thương, Tài chính, Công an, Ngoại giao, Xây dựng theo\nchức năng, nhiệm vụ khẩn trương nghiên cứu, phối hợp chặt chẽ với Ủy ban\nnhân dân thành phố Quảng Ninh, có văn bản hướng dẫn cụ thể, trả lời rõ các đề\nxuất, kiến nghị của Ủy ban nhân dân thành phố Quảng Ninh (phụ lục kèm theo),\ngửi văn bản trả lời địa phương trước ngày 30 tháng 10 năm 2026, báo cáo, đề xuất\nphương án xử lý cụ thể Chính phủ, Thủ tướng Chính phủ đối với các nội dung vượt\nthẩm quyền.\nVăn phòng Chính phủ thông báo để Ủy ban nhân dân thành phố Quảng Ninh\nvà các Bộ, cơ quan liên quan biết, thực hiện./."
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 4,
+          "score": 0.063524,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p4_b4",
+          "rank": 5,
+          "score": 0.063043,
+          "unit_text": "1. Kiến nghị đối với Chính phủ, Thủ tướng Chính phủ:\na) Về kiến nghị cho phép sáp nhập Khu kinh tế cửa khẩu Hoành Mô - Đồng\nVăn và Khu kinh tế cửa khẩu Bắc Phong Sinh. Đồng thời cho phép áp dụng một\nsố cơ chế, chính sách của Khu kinh tế đặc biệt được quy định tại Luật Phát triển\nđô thị để thí điểm triển khai xây dựng Khu kinh tế thế hệ mới:\nGiao Bộ Tài chính chủ trì, phối hợp với các bộ, cơ quan liên quan hướng dẫn\nỦy ban nhân dân thành phố Quảng Ninh rà soát, báo cáo rõ về cơ sở pháp lý, bảo\nđảm an ninh quốc phòng, hiệu quả kinh tế của phương án sáp nhập hoặc mở rộng\nKhu kinh tế cửa khẩu. Trên cơ sở đó, Ủy ban nhân dân thành phố Quảng Ninh\nbáo cáo Chính phủ trong tháng 10 năm 2026.\nb) Về các kiến nghị: (i) chấp thuận cảng biển Quảng Ninh từ cảng biển loại\nI thành cảng biển đặc biệt, trong đó, phát triển khu vực Con Ong - Hòn Nét thành\ncảng trung chuyển quốc tế phía Bắc (dự kiến thu hút khoảng 4,0 tỷ USD);\n(ii) thành lập khu phi thuế quan, trung tâm logistics quốc tế chuyên biệt hướng tới\nthị trường Hoa Kỳ; (iii) có cơ chế hợp tác trong giải quyết thủ tục hải quan giữa\nHải quan Việt Nam với Hải quan Hoa Kỳ đối với hàng hóa Việt Nam xuất khẩu\nsang thị trường Hoa Kỳ:"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.078636,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 543/TB-VPCP"
+        },
+        {
+          "unit_id": "p5_b2",
+          "rank": 2,
+          "score": 0.077083,
+          "unit_text": "2. Về kiến nghị đối với các bộ, cơ quan liên quan:\nGiao các Bộ: Công Thương, Tài chính, Công an, Ngoại giao, Xây dựng theo\nchức năng, nhiệm vụ khẩn trương nghiên cứu, phối hợp chặt chẽ với Ủy ban\nnhân dân thành phố Quảng Ninh, có văn bản hướng dẫn cụ thể, trả lời rõ các đề\nxuất, kiến nghị của Ủy ban nhân dân thành phố Quảng Ninh (phụ lục kèm theo),\ngửi văn bản trả lời địa phương trước ngày 30 tháng 10 năm 2026, báo cáo, đề xuất\nphương án xử lý cụ thể Chính phủ, Thủ tướng Chính phủ đối với các nội dung vượt\nthẩm quyền.\nVăn phòng Chính phủ thông báo để Ủy ban nhân dân thành phố Quảng Ninh\nvà các Bộ, cơ quan liên quan biết, thực hiện./."
+        },
+        {
+          "unit_id": "p2_b1",
+          "rank": 3,
+          "score": 0.076923,
+          "unit_text": "khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số được tập trung triển khai;\nThành phố đã ban hành Chiến lược chuyển đổi số và Chiến lược dữ liệu đến năm\n2030, tạo nền tảng thúc đẩy phát triển chính quyền số, kinh tế số và xã hội số; an sinh\nxã hội, phúc lợi xã hội, y tế, giáo dục, văn hóa, thể thao được quan tâm, đời sống nhân\ndân được nâng cao; chính quyền địa phương hai cấp vận hành thông suốt, ổn định, tổ\nchức bộ máy tiếp tục được kiện toàn theo hướng tinh gọn; quốc phòng, an ninh,\nchủ quyền biên giới quốc gia trên đất liền, trên biển được củng cố, giữ vững; quan hệ\nđối ngoại được mở rộng, đặc biệt là đối ngoại kinh tế."
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 4,
+          "score": 0.073939,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p2_b3",
+          "rank": 5,
+          "score": 0.066667,
+          "unit_text": "II. Một số nhiệm vụ, giải pháp trọng tâm thời gian tới\nĐề nghị Đảng bộ, chính quyền và Nhân dân thành phố Quảng Ninh tiếp tục\nquán triệt, triển khai đồng bộ, quyết liệt Nghị quyết Đại hội XIV của Đảng,\nKết luận số 18-KL/TW, Nghị quyết số 19-NQ/TW về đổi mới mô hình phát triển;\ncác Nghị quyết chiến lược của Bộ Chính trị; Nghị quyết số 312/NQ-CP ngày 05\ntháng 10 năm 2026 của Chính phủ về Hội nghị trực tuyến Chính phủ với các địa\nphương; Kết luận của đồng chí Tổng Bí thư Tô Lâm tại Thông báo số 14-TB/VPTW\nngày 13 tháng 02 năm 2026; cụ thể hóa các nội dung chỉ đạo thành nhiệm vụ cụ\nthể, xác định rõ cơ quan chủ trì, phối hợp, tiến độ thực hiện, thường xuyên kiểm\ntra, đôn đốc, đánh giá và điều chỉnh phù hợp, kịp thời, bảo đảm đạt được các mục\ntiêu yêu cầu đề ra trên các lĩnh vực trong năm 2026 và thời gian tới.\nTrong những tháng cuối năm 2026, đề nghị thành phố Quảng Ninh tiếp tục\nphát huy kết quả đạt được, tận dụng tối đa thời cơ, phấn đấu hoàn thành đạt mức\ncao nhất các mục tiêu, nhiệm vụ năm 2026, đặc biệt là mục tiêu tăng trưởng, tạo\nđà bứt phá cho năm 2027 và đóng góp cho kết quả chung của cả nước; trong đó\nlưu ý tập trung vào một số nhiệm vụ, giải pháp trọng tâm sau:"
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p5_b4",
+          "rank": 1,
+          "score": 0.079426,
+          "unit_text": "KT. BỘ TRƯỞNG, CHỦ NHIỆM\nPHÓ CHỦ NHIỆM [da\nMai Thị Thu Vân"
+        },
+        {
+          "unit_id": "p5_b2",
+          "rank": 2,
+          "score": 0.073077,
+          "unit_text": "2. Về kiến nghị đối với các bộ, cơ quan liên quan:\nGiao các Bộ: Công Thương, Tài chính, Công an, Ngoại giao, Xây dựng theo\nchức năng, nhiệm vụ khẩn trương nghiên cứu, phối hợp chặt chẽ với Ủy ban\nnhân dân thành phố Quảng Ninh, có văn bản hướng dẫn cụ thể, trả lời rõ các đề\nxuất, kiến nghị của Ủy ban nhân dân thành phố Quảng Ninh (phụ lục kèm theo),\ngửi văn bản trả lời địa phương trước ngày 30 tháng 10 năm 2026, báo cáo, đề xuất\nphương án xử lý cụ thể Chính phủ, Thủ tướng Chính phủ đối với các nội dung vượt\nthẩm quyền.\nVăn phòng Chính phủ thông báo để Ủy ban nhân dân thành phố Quảng Ninh\nvà các Bộ, cơ quan liên quan biết, thực hiện./."
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 3,
+          "score": 0.072619,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 543/TB-VPCP"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 4,
+          "score": 0.070513,
+          "unit_text": "THÔNG BÁO\nKết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng\ntại buổi làm việc với Lãnh đạo thành phố Quảng Ninh"
+        },
+        {
+          "unit_id": "p5_b3",
+          "rank": 5,
+          "score": 0.061176,
+          "unit_text": "Nơi nhận:\n- TTgCP, các PTTgCP (để b/c);\n- Các Bộ: CT, CA, TC, XD, NG,\nVHTTDL, NNMT;\n- Thành ủy, HĐND, UBND TP Quảng Ninh;\n- UBND thành phố Hải Phòng;\n- VPCP: BTCN, các PCN, Trợ lý, Thư ký TTg,\nCục TTTT, các Vụ: KTTH, CN, NN, NC;\n- Lưu: Văn thư, QHĐP (2b) TĐT"
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.086713,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 543/TB-VPCP"
+        },
+        {
+          "unit_id": "p2_b3",
+          "rank": 2,
+          "score": 0.072596,
+          "unit_text": "II. Một số nhiệm vụ, giải pháp trọng tâm thời gian tới\nĐề nghị Đảng bộ, chính quyền và Nhân dân thành phố Quảng Ninh tiếp tục\nquán triệt, triển khai đồng bộ, quyết liệt Nghị quyết Đại hội XIV của Đảng,\nKết luận số 18-KL/TW, Nghị quyết số 19-NQ/TW về đổi mới mô hình phát triển;\ncác Nghị quyết chiến lược của Bộ Chính trị; Nghị quyết số 312/NQ-CP ngày 05\ntháng 10 năm 2026 của Chính phủ về Hội nghị trực tuyến Chính phủ với các địa\nphương; Kết luận của đồng chí Tổng Bí thư Tô Lâm tại Thông báo số 14-TB/VPTW\nngày 13 tháng 02 năm 2026; cụ thể hóa các nội dung chỉ đạo thành nhiệm vụ cụ\nthể, xác định rõ cơ quan chủ trì, phối hợp, tiến độ thực hiện, thường xuyên kiểm\ntra, đôn đốc, đánh giá và điều chỉnh phù hợp, kịp thời, bảo đảm đạt được các mục\ntiêu yêu cầu đề ra trên các lĩnh vực trong năm 2026 và thời gian tới.\nTrong những tháng cuối năm 2026, đề nghị thành phố Quảng Ninh tiếp tục\nphát huy kết quả đạt được, tận dụng tối đa thời cơ, phấn đấu hoàn thành đạt mức\ncao nhất các mục tiêu, nhiệm vụ năm 2026, đặc biệt là mục tiêu tăng trưởng, tạo\nđà bứt phá cho năm 2027 và đóng góp cho kết quả chung của cả nước; trong đó\nlưu ý tập trung vào một số nhiệm vụ, giải pháp trọng tâm sau:"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.069444,
+          "unit_text": "THÔNG BÁO\nKết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng\ntại buổi làm việc với Lãnh đạo thành phố Quảng Ninh"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 4,
+          "score": 0.064286,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p5_b2",
+          "rank": 5,
+          "score": 0.064115,
+          "unit_text": "2. Về kiến nghị đối với các bộ, cơ quan liên quan:\nGiao các Bộ: Công Thương, Tài chính, Công an, Ngoại giao, Xây dựng theo\nchức năng, nhiệm vụ khẩn trương nghiên cứu, phối hợp chặt chẽ với Ủy ban\nnhân dân thành phố Quảng Ninh, có văn bản hướng dẫn cụ thể, trả lời rõ các đề\nxuất, kiến nghị của Ủy ban nhân dân thành phố Quảng Ninh (phụ lục kèm theo),\ngửi văn bản trả lời địa phương trước ngày 30 tháng 10 năm 2026, báo cáo, đề xuất\nphương án xử lý cụ thể Chính phủ, Thủ tướng Chính phủ đối với các nội dung vượt\nthẩm quyền.\nVăn phòng Chính phủ thông báo để Ủy ban nhân dân thành phố Quảng Ninh\nvà các Bộ, cơ quan liên quan biết, thực hiện./."
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

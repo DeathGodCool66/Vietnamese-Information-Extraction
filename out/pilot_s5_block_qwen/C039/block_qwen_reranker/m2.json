@@ -1,0 +1,306 @@
+{
+  "document_id": "0013",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10832/VPCP-QHĐP",
+      "line_ids": [
+        "p1_l5",
+        "p1_l10"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 24 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l6",
+        "p1_l8",
+        "p1_l11"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "V/v kiến nghị của cử tri và Nhân dân\ngửi đến Kỳ họp thứ 2, Quốc hội Khóa XVI",
+      "line_ids": [
+        "p1_l12",
+        "p1_l13"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Kính gửi:",
+      "line_ids": [
+        "p1_l14"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ;\n- Chủ tịch Ủy ban nhân dân các tỉnh, thành phố.",
+      "line_ids": [
+        "p1_l15",
+        "p1_l16"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Tại Phiên khai mạc Kỳ họp thứ 2, Quốc hội Khóa XVI, Đoàn Chủ tịch Ủy ban\nTrung ương Mặt trận Tổ quốc Việt Nam đã có Báo cáo số 103/BC-MTTW-ĐCT\nngày 15 tháng 10 năm 2026 tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân\ngửi tới Kỳ họp (gửi kèm theo). Về việc này, Thủ tướng Chính phủ Lê Minh Hưng",
+      "line_ids": [
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "có ý kiến như sau:",
+      "line_ids": [
+        "p1_l21"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "1. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các\ntỉnh, thành phố theo chức năng, nhiệm vụ, thẩm quyền, nghiên cứu, tiếp thu, chủ\nđộng có giải pháp cụ thể, phù hợp, hiệu quả đối với những vấn đề cử tri, Nhân dân\nquan tâm và các kiến nghị của Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc\nViệt Nam tại Báo cáo số 103/BC-MTTW-ĐCT nêu trên; kịp thời báo cáo và đề xuất\nkiến nghị với cấp có thẩm quyền đối với những vấn đề vượt thẩm quyền; trên cơ sở\nđó, tổng hợp báo cáo gửi Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt\nNam, đồng gửi Thủ tướng Chính phủ trước ngày 30 tháng 11 năm 2026.",
+      "line_ids": [
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25",
+        "p1_l26",
+        "p1_l27",
+        "p1_l28",
+        "p1_l29"
+      ],
+      "reading_order": 8
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "2. Các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các tỉnh, thành phố tiếp tục\ntăng cường phối hợp chặt chẽ, tạo điều kiện thuận lợi để Mặt trận Tổ quốc Việt Nam\nthực hiện tốt chức năng, nhiệm vụ được giao.",
+      "line_ids": [
+        "p1_l30",
+        "p1_l31",
+        "p1_l32"
+      ],
+      "reading_order": 9
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan, địa phương biết,\nthực hiện./.",
+      "line_ids": [
+        "p1_l33",
+        "p1_l34"
+      ],
+      "reading_order": 10
+    },
+    "p1_b11": {
+      "id": "p1_b11",
+      "text": "Nơi nhận:\n- Như trên;\n- TTgCP, các Phó TTgCP (để b/c);\n- Đoàn Chủ tịch UBTW MTTQ Việt Nam;\n- Tổng Thư ký Quốc hội;\n- Ủy ban Dân nguyện và Giám sát của QH;\n- VPCP: BTCN, các PCN,\ncác Vụ, Cục;\n- Lưu: VT, QHĐP (2b) LĐM.",
+      "line_ids": [
+        "p1_l35",
+        "p1_l37",
+        "p1_l39",
+        "p1_l40",
+        "p1_l41",
+        "p1_l42",
+        "p1_l43",
+        "p1_l44",
+        "p1_l45"
+      ],
+      "reading_order": 11
+    },
+    "p1_b12": {
+      "id": "p1_b12",
+      "text": "KT.BỘ TRƯỞNG, CHỦ NHIỆM\nPHÓ CHỦ NHIỆM\nTrần Anh Tiến",
+      "line_ids": [
+        "p1_l36",
+        "p1_l38",
+        "p1_l46"
+      ],
+      "reading_order": 12
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10832/VPCP-QHĐP"
+        },
+        {
+          "unit_id": "p1_b10",
+          "rank": 2,
+          "score": 0.078333,
+          "unit_text": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan, địa phương biết,\nthực hiện./."
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.075275,
+          "unit_text": "V/v kiến nghị của cử tri và Nhân dân\ngửi đến Kỳ họp thứ 2, Quốc hội Khóa XVI"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 4,
+          "score": 0.071667,
+          "unit_text": "Tại Phiên khai mạc Kỳ họp thứ 2, Quốc hội Khóa XVI, Đoàn Chủ tịch Ủy ban\nTrung ương Mặt trận Tổ quốc Việt Nam đã có Báo cáo số 103/BC-MTTW-ĐCT\nngày 15 tháng 10 năm 2026 tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân\ngửi tới Kỳ họp (gửi kèm theo). Về việc này, Thủ tướng Chính phủ Lê Minh Hưng"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 5,
+          "score": 0.066827,
+          "unit_text": "1. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân các\ntỉnh, thành phố theo chức năng, nhiệm vụ, thẩm quyền, nghiên cứu, tiếp thu, chủ\nđộng có giải pháp cụ thể, phù hợp, hiệu quả đối với những vấn đề cử tri, Nhân dân\nquan tâm và các kiến nghị của Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc\nViệt Nam tại Báo cáo số 103/BC-MTTW-ĐCT nêu trên; kịp thời báo cáo và đề xuất\nkiến nghị với cấp có thẩm quyền đối với những vấn đề vượt thẩm quyền; trên cơ sở\nđó, tổng hợp báo cáo gửi Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt\nNam, đồng gửi Thủ tướng Chính phủ trước ngày 30 tháng 11 năm 2026."
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p1_b2",
+          "rank": 1,
+          "score": 0.085606,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 24 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 2,
+          "score": 0.083636,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10832/VPCP-QHĐP"
+        },
+        {
+          "unit_id": "p1_b10",
+          "rank": 3,
+          "score": 0.076923,
+          "unit_text": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan, địa phương biết,\nthực hiện./."
+        },
+        {
+          "unit_id": "p1_b11",
+          "rank": 4,
+          "score": 0.06875,
+          "unit_text": "Nơi nhận:\n- Như trên;\n- TTgCP, các Phó TTgCP (để b/c);\n- Đoàn Chủ tịch UBTW MTTQ Việt Nam;\n- Tổng Thư ký Quốc hội;\n- Ủy ban Dân nguyện và Giám sát của QH;\n- VPCP: BTCN, các PCN,\ncác Vụ, Cục;\n- Lưu: VT, QHĐP (2b) LĐM."
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 5,
+          "score": 0.06875,
+          "unit_text": "Tại Phiên khai mạc Kỳ họp thứ 2, Quốc hội Khóa XVI, Đoàn Chủ tịch Ủy ban\nTrung ương Mặt trận Tổ quốc Việt Nam đã có Báo cáo số 103/BC-MTTW-ĐCT\nngày 15 tháng 10 năm 2026 tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân\ngửi tới Kỳ họp (gửi kèm theo). Về việc này, Thủ tướng Chính phủ Lê Minh Hưng"
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.083636,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10832/VPCP-QHĐP"
+        },
+        {
+          "unit_id": "p1_b12",
+          "rank": 2,
+          "score": 0.07598,
+          "unit_text": "KT.BỘ TRƯỞNG, CHỦ NHIỆM\nPHÓ CHỦ NHIỆM\nTrần Anh Tiến"
+        },
+        {
+          "unit_id": "p1_b10",
+          "rank": 3,
+          "score": 0.070513,
+          "unit_text": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan, địa phương biết,\nthực hiện./."
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 4,
+          "score": 0.065789,
+          "unit_text": "V/v kiến nghị của cử tri và Nhân dân\ngửi đến Kỳ họp thứ 2, Quốc hội Khóa XVI"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 5,
+          "score": 0.064253,
+          "unit_text": "Tại Phiên khai mạc Kỳ họp thứ 2, Quốc hội Khóa XVI, Đoàn Chủ tịch Ủy ban\nTrung ương Mặt trận Tổ quốc Việt Nam đã có Báo cáo số 103/BC-MTTW-ĐCT\nngày 15 tháng 10 năm 2026 tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân\ngửi tới Kỳ họp (gửi kèm theo). Về việc này, Thủ tướng Chính phủ Lê Minh Hưng"
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "VĂN PHÒNG CHÍNH PHỦ\nSố: 10832/VPCP-QHĐP"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 2,
+          "score": 0.075275,
+          "unit_text": "V/v kiến nghị của cử tri và Nhân dân\ngửi đến Kỳ họp thứ 2, Quốc hội Khóa XVI"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 3,
+          "score": 0.075,
+          "unit_text": "Tại Phiên khai mạc Kỳ họp thứ 2, Quốc hội Khóa XVI, Đoàn Chủ tịch Ủy ban\nTrung ương Mặt trận Tổ quốc Việt Nam đã có Báo cáo số 103/BC-MTTW-ĐCT\nngày 15 tháng 10 năm 2026 tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân\ngửi tới Kỳ họp (gửi kèm theo). Về việc này, Thủ tướng Chính phủ Lê Minh Hưng"
+        },
+        {
+          "unit_id": "p1_b10",
+          "rank": 4,
+          "score": 0.07197,
+          "unit_text": "Văn phòng Chính phủ xin thông báo để các Bộ, cơ quan, địa phương biết,\nthực hiện./."
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 5,
+          "score": 0.065417,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 24 tháng 10 năm 2026"
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

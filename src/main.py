@@ -2,7 +2,10 @@
 
 import argparse
 import json
+from collections.abc import Callable
+from contextlib import ExitStack
 from pathlib import Path
+from typing import Protocol
 
 from src.contract.models import (
     DocumentInput,
@@ -15,23 +18,31 @@ from src.contract.models import (
 from src.modules.m1_document_processing.processor import process_document
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields
 from src.modules.m3_llm_extractor.extractor import extract_fields
-from src.modules.m4_grounding_verifier.validator import validate_and_correct_fields
+from src.modules.m4_grounding_verifier.gemini import (
+    DEFAULT_GEMINI_MODEL,
+    MissingGeminiAPIKey,
+    create_gemini_client,
+    make_gemini_corrector,
+)
+from src.modules.m4_grounding_verifier.validator import (
+    CorrectionFunction,
+    gemini_correct_fn,
+    validate_and_correct_fields,
+)
 
 DEFAULT_TOP_K = 5
 
 
-def _module_outputs(
-    schema: TargetSchema,
-    document: DocumentRepresentation,
-    retrieval: RetrievalResult,
-    extraction: ExtractionResult,
-    result: PipelineResult,
-) -> dict[str, dict]:
-    """Add missing content to retrieval references for JSON export."""
-    m1 = document.model_dump(mode="json")
+class RetrieveFunction(Protocol):
+    def __call__(
+        self, document: DocumentRepresentation, schema: TargetSchema, *, top_k: int
+    ) -> RetrievalResult:
+        ...
+
+
+def _retrieval_output(schema: TargetSchema, retrieval: RetrievalResult) -> dict:
+    """Add content to retrieval references for JSON export."""
     m2 = retrieval.model_dump(mode="json")
-    m3 = extraction.model_dump(mode="json")
-    m4 = result.model_dump(mode="json")
 
     field_specs = {field.id: field.model_dump(mode="json") for field in schema.fields}
     units = m2["retrieval_units"]
@@ -41,7 +52,7 @@ def _module_outputs(
         for candidate in field["evidence"]:
             candidate["unit_text"] = units[candidate["unit_id"]]["text"]
 
-    return {"m1.json": m1, "m2.json": m2, "m3.json": m3, "m4.json": m4}
+    return m2
 
 
 def _write_json_outputs(outputs: list[tuple[Path, object]]) -> None:
@@ -76,20 +87,43 @@ def run_pipeline(
     top_k: int = DEFAULT_TOP_K,
     modules_output_dir: Path | None = None,
     final_output: Path | None = None,
+    correct_fn: CorrectionFunction | None = gemini_correct_fn,
+    retrieve_fn: RetrieveFunction = retrieve_fields,
+    process_fn: Callable[[DocumentInput], DocumentRepresentation] = process_document,
+    extract_fn: Callable[[TargetSchema, RetrievalResult], ExtractionResult] = extract_fields,
+    checkpoint_stages: bool = False,
 ) -> PipelineResult:
     """Run M1–M4 and optionally write their results and the final output."""
     if type(top_k) is not int or top_k < 1:
         raise ValueError("top_k must be a positive integer")
 
-    document = process_document(source)
-    retrieval = retrieve_fields(document, schema, top_k=top_k)
-    extraction = extract_fields(schema, retrieval)
-    result = validate_and_correct_fields(retrieval, schema, extraction)
+    if checkpoint_stages and modules_output_dir is None:
+        raise ValueError("checkpoint_stages requires modules_output_dir")
 
     outputs: list[tuple[Path, object]] = []
+
+    def record_stage(name: str, data: dict) -> None:
+        if modules_output_dir is None:
+            return
+        output = (modules_output_dir / name, data)
+        if checkpoint_stages:
+            _write_json_outputs([output])
+        else:
+            outputs.append(output)
+
+    document = process_fn(source)
     if modules_output_dir is not None:
-        snapshots = _module_outputs(schema, document, retrieval, extraction, result)
-        outputs.extend((modules_output_dir / name, data) for name, data in snapshots.items())
+        record_stage("m1.json", document.model_dump(mode="json"))
+    retrieval = retrieve_fn(document, schema, top_k=top_k)
+    if modules_output_dir is not None:
+        record_stage("m2.json", _retrieval_output(schema, retrieval))
+    extraction = extract_fn(schema, retrieval)
+    if modules_output_dir is not None:
+        record_stage("m3.json", extraction.model_dump(mode="json"))
+    result = validate_and_correct_fields(retrieval, schema, extraction, correct_fn=correct_fn)
+    if modules_output_dir is not None:
+        record_stage("m4.json", result.model_dump(mode="json"))
+
     if final_output is not None:
         outputs.append((final_output, result.final))
     if outputs:
@@ -98,8 +132,12 @@ def run_pipeline(
     return result
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the KIE pipeline and write JSON output.")
+def main(
+    *,
+    retrieve_fn: RetrieveFunction = retrieve_fields,
+    description: str = "Run the KIE pipeline and write JSON output.",
+) -> None:
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--schema", type=Path, required=True, help="Target schema JSON file.")
     parser.add_argument("--doc", type=Path, required=True, help="Input document.")
     parser.add_argument(
@@ -109,6 +147,13 @@ def main() -> None:
         help="Directory for m1.json, m2.json, m3.json, and m4.json.",
     )
     parser.add_argument("--output", type=Path, required=True, help="Final IE result JSON file.")
+    parser.add_argument(
+        "--m4-gemini",
+        nargs="?",
+        const=DEFAULT_GEMINI_MODEL,
+        metavar="MODEL",
+        help=f"Select the M4 Gemini model (default: {DEFAULT_GEMINI_MODEL}).",
+    )
     args = parser.parse_args()
 
     try:
@@ -116,12 +161,24 @@ def main() -> None:
             raise FileNotFoundError(f"Input document not found: {args.doc}")
         source = DocumentInput(document_id=args.doc.stem, source_path=str(args.doc))
         schema = TargetSchema.model_validate_json(args.schema.read_text(encoding="utf-8-sig"))
-        run_pipeline(
-            source,
-            schema,
-            modules_output_dir=args.modules_output_dir,
-            final_output=args.output,
-        )
+        with ExitStack() as stack:
+            correct_fn: CorrectionFunction | None = None
+            try:
+                client = stack.enter_context(create_gemini_client())
+            except MissingGeminiAPIKey:
+                if args.m4_gemini is not None:
+                    raise
+            else:
+                model = DEFAULT_GEMINI_MODEL if args.m4_gemini is None else args.m4_gemini
+                correct_fn = make_gemini_corrector(client, model=model)
+            run_pipeline(
+                source,
+                schema,
+                modules_output_dir=args.modules_output_dir,
+                final_output=args.output,
+                correct_fn=correct_fn,
+                retrieve_fn=retrieve_fn,
+            )
     except (OSError, ValueError, NotImplementedError) as exc:
         parser.exit(2, f"{exc}\n")
 

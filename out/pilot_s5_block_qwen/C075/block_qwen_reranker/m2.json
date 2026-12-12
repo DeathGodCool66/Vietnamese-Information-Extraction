@@ -1,0 +1,391 @@
+{
+  "document_id": "0025",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "G",
+      "line_ids": [
+        "p1_l1"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "line_ids": [
+        "p1_l7"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "Độc lập - Tự do - Hạnh phúc\nHà Nội, ngày 22 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l8",
+        "p1_l10"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Số: 2030/QĐ-TTg",
+      "line_ids": [
+        "p1_l9"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "QUYẾT ĐỊNH\nVề việc kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam",
+      "line_ids": [
+        "p1_l11",
+        "p1_l12"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "line_ids": [
+        "p1_l13"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 năm 2025;\nCăn cứ Luật Người cao tuổi ngày 23 tháng 11 năm 2009;\nCăn cứ Quyết định số 23/2023/QĐ-TTg ngày 18 tháng 9 năm 2023 của nghiệt\nThủ tướng Chính phủ về thành lập, tổ chức và hoạt động của tổ chức phối hợp thuy\nliên ngành;\nCăn cứ Quyết định số 2219/QĐ-TTg ngày 07 tháng 10 năm 2025 của the triệu\nThủ tướng Chính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi thiện\nViệt Nam; Quyết định số 971/QĐ-TTg ngày 01 tháng 6 năm 2026 của Thủ tướng tháng\nChính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi Việt Nam;\nCăn cứ Quyết định số 143/QĐ-UBQGNCT ngày 08 tháng 10 năm 2025 của the triệu\nChủ tịch Ủy ban Quốc gia về người cao tuổi Việt Nam ban hành Quy chế hoạt\nđộng của Úy ban Quốc gia về người cao tuổi Việt Nam;",
+      "line_ids": [
+        "p1_l14",
+        "p1_l15",
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l20",
+        "p1_l21",
+        "p1_l22",
+        "p1_l23",
+        "p1_l24",
+        "p1_l25"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Xét đề nghị của Bộ trưởng Bộ Y tế tại Tờ trình số 1956/TTr-BYT ngày 15\ntháng 10 năm 2026",
+      "line_ids": [
+        "p1_l26",
+        "p1_l27"
+      ],
+      "reading_order": 8
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "QUYẾT ĐỊNH:",
+      "line_ids": [
+        "p1_l28"
+      ],
+      "reading_order": 9
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "Điều 1. Kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam\nnhư sau:",
+      "line_ids": [
+        "p1_l29",
+        "p1_l30"
+      ],
+      "reading_order": 10
+    },
+    "p1_b11": {
+      "id": "p1_b11",
+      "text": "1. Ông Nguyễn Hoài Anh, Thứ trưởng Thường trực Bộ Dân tộc và\nTôn giáo làm Ủy viên Ủy ban Quốc gia về người cao tuổi Việt Nam thay ông thuy\nY Vinh Tơr, Thứ trưởng Bộ Dân tôn giáo",
+      "line_ids": [
+        "p1_l31",
+        "p1_l32",
+        "p1_l33"
+      ],
+      "reading_order": 11
+    },
+    "p1_b12": {
+      "id": "p1_b12",
+      "text": "2. Bổ sung Ông Trần Trung Tính, Thứ trưởng Bộ Khoa học và Công nghệ thu tri\nlàm Ủy viên Ủy ban Quốc gia về người cao tuổi Việt Nam.",
+      "line_ids": [
+        "p1_l34",
+        "p1_l35"
+      ],
+      "reading_order": 12
+    },
+    "p1_b13": {
+      "id": "p1_b13",
+      "text": "3. Bổ sung Bà Phan Thị Thắng, Thứ trưởng Bộ Công Thương làm Ủy viên thuy\nỦy ban Quốc gia về người cao tuổi Việt Nam.",
+      "line_ids": [
+        "p1_l36",
+        "p1_l37"
+      ],
+      "reading_order": 13
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "Điều 2. Quyết định này có hiệu lực thi hành ký ban hành",
+      "line_ids": [
+        "p2_l2"
+      ],
+      "reading_order": 14
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "Điều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, các thành viên\nỦy ban Quốc gia người cao tuổi Việt Nam và cá nhân có tên tại Điều 1\nchịu trách nhiệm thi hành Quyết định này.).",
+      "line_ids": [
+        "p2_l3",
+        "p2_l4",
+        "p2_l5"
+      ],
+      "reading_order": 15
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Quốc hội;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- Các thành viên Ủy ban;\n- VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, đơn vị trực\nthuộc, Công báo;\n- Lưu: VT, KGVX (2)30",
+      "line_ids": [
+        "p2_l6",
+        "p2_l8",
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13",
+        "p2_l14",
+        "p2_l15",
+        "p2_l16",
+        "p2_l17",
+        "p2_l20",
+        "p2_l21",
+        "p2_l22",
+        "p2_l23",
+        "p2_l24",
+        "p2_l25",
+        "p2_l26",
+        "p2_l27",
+        "p2_l28"
+      ],
+      "reading_order": 16
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nA\nPhạm Thị Thanh Trà",
+      "line_ids": [
+        "p2_l7",
+        "p2_l9",
+        "p2_l18",
+        "p2_l19"
+      ],
+      "reading_order": 17
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b4",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "Số: 2030/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 2,
+          "score": 0.073077,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 năm 2025;\nCăn cứ Luật Người cao tuổi ngày 23 tháng 11 năm 2009;\nCăn cứ Quyết định số 23/2023/QĐ-TTg ngày 18 tháng 9 năm 2023 của nghiệt\nThủ tướng Chính phủ về thành lập, tổ chức và hoạt động của tổ chức phối hợp thuy\nliên ngành;\nCăn cứ Quyết định số 2219/QĐ-TTg ngày 07 tháng 10 năm 2025 của the triệu\nThủ tướng Chính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi thiện\nViệt Nam; Quyết định số 971/QĐ-TTg ngày 01 tháng 6 năm 2026 của Thủ tướng tháng\nChính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi Việt Nam;\nCăn cứ Quyết định số 143/QĐ-UBQGNCT ngày 08 tháng 10 năm 2025 của the triệu\nChủ tịch Ủy ban Quốc gia về người cao tuổi Việt Nam ban hành Quy chế hoạt\nđộng của Úy ban Quốc gia về người cao tuổi Việt Nam;"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 3,
+          "score": 0.072619,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam"
+        },
+        {
+          "unit_id": "p1_b9",
+          "rank": 4,
+          "score": 0.072596,
+          "unit_text": "QUYẾT ĐỊNH:"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 5,
+          "score": 0.066176,
+          "unit_text": "Xét đề nghị của Bộ trưởng Bộ Y tế tại Tờ trình số 1956/TTr-BYT ngày 15\ntháng 10 năm 2026"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p1_b7",
+          "rank": 1,
+          "score": 0.078846,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 năm 2025;\nCăn cứ Luật Người cao tuổi ngày 23 tháng 11 năm 2009;\nCăn cứ Quyết định số 23/2023/QĐ-TTg ngày 18 tháng 9 năm 2023 của nghiệt\nThủ tướng Chính phủ về thành lập, tổ chức và hoạt động của tổ chức phối hợp thuy\nliên ngành;\nCăn cứ Quyết định số 2219/QĐ-TTg ngày 07 tháng 10 năm 2025 của the triệu\nThủ tướng Chính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi thiện\nViệt Nam; Quyết định số 971/QĐ-TTg ngày 01 tháng 6 năm 2026 của Thủ tướng tháng\nChính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi Việt Nam;\nCăn cứ Quyết định số 143/QĐ-UBQGNCT ngày 08 tháng 10 năm 2025 của the triệu\nChủ tịch Ủy ban Quốc gia về người cao tuổi Việt Nam ban hành Quy chế hoạt\nđộng của Úy ban Quốc gia về người cao tuổi Việt Nam;"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 2,
+          "score": 0.078636,
+          "unit_text": "Số: 2030/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 3,
+          "score": 0.071377,
+          "unit_text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 4,
+          "score": 0.06875,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam"
+        },
+        {
+          "unit_id": "p2_b1",
+          "rank": 5,
+          "score": 0.066827,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực thi hành ký ban hành"
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p2_b1",
+          "rank": 1,
+          "score": 0.081119,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực thi hành ký ban hành"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 2,
+          "score": 0.079762,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 3,
+          "score": 0.076136,
+          "unit_text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nA\nPhạm Thị Thanh Trà"
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 4,
+          "score": 0.07,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 năm 2025;\nCăn cứ Luật Người cao tuổi ngày 23 tháng 11 năm 2009;\nCăn cứ Quyết định số 23/2023/QĐ-TTg ngày 18 tháng 9 năm 2023 của nghiệt\nThủ tướng Chính phủ về thành lập, tổ chức và hoạt động của tổ chức phối hợp thuy\nliên ngành;\nCăn cứ Quyết định số 2219/QĐ-TTg ngày 07 tháng 10 năm 2025 của the triệu\nThủ tướng Chính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi thiện\nViệt Nam; Quyết định số 971/QĐ-TTg ngày 01 tháng 6 năm 2026 của Thủ tướng tháng\nChính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi Việt Nam;\nCăn cứ Quyết định số 143/QĐ-UBQGNCT ngày 08 tháng 10 năm 2025 của the triệu\nChủ tịch Ủy ban Quốc gia về người cao tuổi Việt Nam ban hành Quy chế hoạt\nđộng của Úy ban Quốc gia về người cao tuổi Việt Nam;"
+        },
+        {
+          "unit_id": "p2_b2",
+          "rank": 5,
+          "score": 0.066176,
+          "unit_text": "Điều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, các thành viên\nỦy ban Quốc gia người cao tuổi Việt Nam và cá nhân có tên tại Điều 1\nchịu trách nhiệm thi hành Quyết định này.)."
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b4",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "Số: 2030/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 2,
+          "score": 0.076923,
+          "unit_text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 năm 2025;\nCăn cứ Luật Người cao tuổi ngày 23 tháng 11 năm 2009;\nCăn cứ Quyết định số 23/2023/QĐ-TTg ngày 18 tháng 9 năm 2023 của nghiệt\nThủ tướng Chính phủ về thành lập, tổ chức và hoạt động của tổ chức phối hợp thuy\nliên ngành;\nCăn cứ Quyết định số 2219/QĐ-TTg ngày 07 tháng 10 năm 2025 của the triệu\nThủ tướng Chính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi thiện\nViệt Nam; Quyết định số 971/QĐ-TTg ngày 01 tháng 6 năm 2026 của Thủ tướng tháng\nChính phủ về việc kiện toàn Ủy ban Quốc gia về người cao tuổi Việt Nam;\nCăn cứ Quyết định số 143/QĐ-UBQGNCT ngày 08 tháng 10 năm 2025 của the triệu\nChủ tịch Ủy ban Quốc gia về người cao tuổi Việt Nam ban hành Quy chế hoạt\nđộng của Úy ban Quốc gia về người cao tuổi Việt Nam;"
+        },
+        {
+          "unit_id": "p1_b5",
+          "rank": 3,
+          "score": 0.074123,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 4,
+          "score": 0.071667,
+          "unit_text": "Xét đề nghị của Bộ trưởng Bộ Y tế tại Tờ trình số 1956/TTr-BYT ngày 15\ntháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 5,
+          "score": 0.064286,
+          "unit_text": "THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [
+        {
+          "unit_id": "p1_b10",
+          "rank": 1,
+          "score": 1.0,
+          "unit_text": "Điều 1. Kiện toàn thành viên Ủy ban Quốc gia về người cao tuổi Việt Nam\nnhư sau:"
+        },
+        {
+          "unit_id": "p2_b1",
+          "rank": 2,
+          "score": 1.0,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực thi hành ký ban hành"
+        },
+        {
+          "unit_id": "p2_b2",
+          "rank": 3,
+          "score": 1.0,
+          "unit_text": "Điều 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, các thành viên\nỦy ban Quốc gia người cao tuổi Việt Nam và cá nhân có tên tại Điều 1\nchịu trách nhiệm thi hành Quyết định này.)."
+        },
+        {
+          "unit_id": "p2_b3",
+          "rank": 4,
+          "score": 1.0,
+          "unit_text": "Nơi nhận:\n- Ban Bí thư Trung ương Đảng;\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các bộ, cơ quan ngang bộ;\n- HĐND, UBND các tỉnh, thành phố;\n- Văn phòng Trung ương và các Ban của Đảng;\n- Văn phòng Tổng Bí thư;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Quốc hội;\n- Hội đồng Dân tộc và các Ủy ban của Quốc hội;\n- Tòa án nhân dân tối cao;\n- Viện kiểm sát nhân dân tối cao;\n- Kiểm toán nhà nước;\n- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;\n- Cơ quan trung ương của các tổ chức chính trị - xã hội;\n- Các thành viên Ủy ban;\n- VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, đơn vị trực\nthuộc, Công báo;\n- Lưu: VT, KGVX (2)30"
+        },
+        {
+          "unit_id": "p2_b4",
+          "rank": 5,
+          "score": 1.0,
+          "unit_text": "KT. THỦ TƯỚNG\nPHÓ THỦ TƯỚNG\nA\nPhạm Thị Thanh Trà"
+        }
+      ],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

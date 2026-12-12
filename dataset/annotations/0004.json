@@ -1,0 +1,33 @@
+{
+  "document_id": "0004",
+  "fields": {
+    "document_number": {
+      "value": "554/TB-VPCP",
+      "evidence": [
+        "Số: 554/TB-VPCP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 27 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 27 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Trần Anh Tiến",
+      "evidence": [
+        "Trần Anh Tiến"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "18-KL/TW",
+      "evidence": [
+        "theo đúng Kết luận số 18-KL/TW của Trung ương"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

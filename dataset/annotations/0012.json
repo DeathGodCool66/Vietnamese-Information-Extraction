@@ -1,0 +1,33 @@
+{
+  "document_id": "0012",
+  "fields": {
+    "document_number": {
+      "value": "10851/VPCP-KGVX",
+      "evidence": [
+        "Số: 10851/VPCP-KGVX"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 24 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 24 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Đỗ Ngọc Huỳnh",
+      "evidence": [
+        "Đỗ Ngọc Huỳnh"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "418/TTr-UBND",
+      "evidence": [
+        "Ủy ban nhân dân thành phố Hà Nội có văn bản số 418/TTr-UBND ngày 22 tháng 10 năm 2026 trình Thủ tướng Chính phủ"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "document_id": "0031",
+  "fields": {
+    "document_number": {
+      "value": "1508/QĐ-TTg",
+      "evidence": [
+        "Số: 1508/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 07 tháng 8 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 07 tháng 8 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Phan Văn Giang",
+      "evidence": [
+        "Phan Văn Giang"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "371/QĐ-TTg",
+      "evidence": [
+        "Danh mục trang bị phòng thủ dân sự ban hành theo Quyết định số 371/QĐ-TTg ngày 16 tháng 3 năm 2021 của Thủ tướng Chính phủ;"
+      ]
+    },
+    "article_count": {
+      "value": 9,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4.",
+        "Điều 5.",
+        "Điều 6.",
+        "Điều 7.",
+        "Điều 8.",
+        "Điều 9."
+      ]
+    }
+  }
+}

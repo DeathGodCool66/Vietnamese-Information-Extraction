@@ -1,0 +1,37 @@
+{
+  "document_id": "0020",
+  "fields": {
+    "document_number": {
+      "value": "165/QĐ-BCĐ",
+      "evidence": [
+        "Số: 165 /QĐ-BCĐ"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 23 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 23 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Phạm Thị Thanh Trà",
+      "evidence": [
+        "PHÓ THỦ TƯỚNG CHÍNH PHỦ\nPhạm Thị Thanh Trà"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "23/2023/QĐ-TTg",
+      "evidence": [
+        "Căn cứ Quyết định số 23/2023/QĐ-TTg ngày 18 tháng 9 năm 2023 của Thủ tướng Chính phủ quy định về thành lập, tổ chức và hoạt động của tổ chức phối hợp liên ngành;"
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

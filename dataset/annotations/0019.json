@@ -1,0 +1,38 @@
+{
+  "document_id": "0019",
+  "fields": {
+    "document_number": {
+      "value": "1516/QĐ-TTg",
+      "evidence": [
+        "Số: 1516/QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 10 tháng 8 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 10 tháng 8 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Hồ Quốc Dũng",
+      "evidence": [
+        "Hồ Quốc Dũng"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "32-CT/TW",
+      "evidence": [
+        "Căn cứ Chỉ thị số 32-CT/TW ngày 10 tháng 4 năm 2024 của Ban Bí thư"
+      ]
+    },
+    "article_count": {
+      "value": 4,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4."
+      ]
+    }
+  }
+}

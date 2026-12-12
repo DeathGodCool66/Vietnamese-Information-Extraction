@@ -1,0 +1,23 @@
+{
+  "schema_id": "S3",
+  "fields": [
+    {
+      "id": "signer_name",
+      "name": "Người ký",
+      "description": "Họ tên người ký văn bản",
+      "type": "string"
+    },
+    {
+      "id": "issue_date",
+      "name": "Ngày ban hành",
+      "description": "Ngày ban hành văn bản",
+      "type": "string"
+    },
+    {
+      "id": "first_referenced_document_number",
+      "name": "Số ký hiệu dẫn chiếu đầu tiên",
+      "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+      "type": "string"
+    }
+  ]
+}

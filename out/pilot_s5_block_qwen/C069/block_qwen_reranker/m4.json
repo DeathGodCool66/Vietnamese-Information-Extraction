@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "document_id": "0023",
+    "schema_id": "S5",
+    "status": "ok",
+    "fields": [
+      {
+        "field_id": "document_number",
+        "value": "10790/VPCP-CN",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "issue_date",
+        "value": "ngày 22 tháng 10 năm 2026",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "signer_name",
+        "value": "Đặng Xuân Phong",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "first_referenced_document_number",
+        "value": "531/TB-VPCP",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "article_count",
+        "value": 0,
+        "status": "ok",
+        "messages": []
+      }
+    ]
+  },
+  "final": {
+    "document_number": "10790/VPCP-CN",
+    "issue_date": "ngày 22 tháng 10 năm 2026",
+    "signer_name": "Đặng Xuân Phong",
+    "first_referenced_document_number": "531/TB-VPCP",
+    "article_count": 0
+  }
+}

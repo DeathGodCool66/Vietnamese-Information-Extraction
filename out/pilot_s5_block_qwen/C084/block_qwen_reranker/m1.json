@@ -1,0 +1,2333 @@
+{
+  "document_id": "0028",
+  "total_pages": 5,
+  "lines": {
+    "p1_l5": {
+      "id": "p1_l5",
+      "page": 1,
+      "text": "VĂN PHÒNG CHÍNH PHỦ",
+      "bbox": [
+        0.12288570867934617,
+        0.062178147377141016,
+        0.38672882817621185,
+        0.07926959946149885
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p1_l6": {
+      "id": "p1_l6",
+      "page": 1,
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "bbox": [
+        0.4356647291109258,
+        0.062178147377141016,
+        0.8912051755272131,
+        0.07926959946149885
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p1_l8": {
+      "id": "p1_l8",
+      "page": 1,
+      "text": "Độc lập - Tự do - Hạnh phúc",
+      "bbox": [
+        0.5194977780885267,
+        0.0799833737189866,
+        0.8073755097027807,
+        0.09838955079574767
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p1_l10": {
+      "id": "p1_l10",
+      "page": 1,
+      "text": "Số: 543/TB-VPCP",
+      "bbox": [
+        0.1669287115291914,
+        0.12048099726226154,
+        0.34268419782465304,
+        0.1388871743390226
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p1_l11": {
+      "id": "p1_l11",
+      "page": 1,
+      "text": "Hà Nội, ngày 22 tháng 10 năm 2026",
+      "bbox": [
+        0.49164192009730356,
+        0.11822327638748423,
+        0.8352280358007319,
+        0.1366294534642453
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p1_l12": {
+      "id": "p1_l12",
+      "page": 1,
+      "text": "THÔNG BÁO",
+      "bbox": [
+        0.4360409767511765,
+        0.18732066392332244,
+        0.5804267263359201,
+        0.2057268410000835
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p1_l13": {
+      "id": "p1_l13",
+      "page": 1,
+      "text": "Kết luận của Phó Thủ tướng Chính phủ Nguyễn Văn Thắng",
+      "bbox": [
+        0.20715043006027958,
+        0.20751068767629158,
+        0.8093139026886226,
+        0.22591686475305262
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p1_l14": {
+      "id": "p1_l14",
+      "page": 1,
+      "text": "tại buổi làm việc với Lãnh đạo thành phố Quảng Ninh",
+      "bbox": [
+        0.25888303250267014,
+        0.22707245525441658,
+        0.8011522507092832,
+        0.24547863233117762
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p1_l16": {
+      "id": "p1_l16",
+      "page": 1,
+      "text": "Ngày 15 tháng 10 năm 2026, tại trụ sở Ủy ban nhân dân thành phố Quảng Ninh,",
+      "bbox": [
+        0.19047620085021716,
+        0.29402733302173023,
+        0.9047617778326372,
+        0.31243349197641407
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p1_l17": {
+      "id": "p1_l17",
+      "page": 1,
+      "text": "Phó Thủ tướng Chính phủ Nguyễn Văn Thắng chủ trì buổi làm việc với Lãnh đạo",
+      "bbox": [
+        0.1428571538414064,
+        0.3154050052307564,
+        0.9047619828722232,
+        0.33381116418544016
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p1_l18": {
+      "id": "p1_l18",
+      "page": 1,
+      "text": "thành phố Quảng Ninh về tình hình thực hiện nhiệm vụ phát triển kinh tế - xã hội",
+      "bbox": [
+        0.1428571538414064,
+        0.3367826774397825,
+        0.9047854599048165,
+        0.3551888363944663
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p1_l19": {
+      "id": "p1_l19",
+      "page": 1,
+      "text": "và mục tiêu tăng trưởng “hai con số”, giải ngân vốn đầu tư công, vận hành chính",
+      "bbox": [
+        0.1428571538414064,
+        0.35816034964880866,
+        0.9047385058396299,
+        0.37656650860349244
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p1_l20": {
+      "id": "p1_l20",
+      "page": 1,
+      "text": "quyền địa phương 2 cấp. Cùng dự buổi làm việc với Phó Thủ tướng Chính phủ có",
+      "bbox": [
+        0.1428571538414064,
+        0.37953802185783475,
+        0.9052555131556473,
+        0.39794418081251853
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p1_l21": {
+      "id": "p1_l21",
+      "page": 1,
+      "text": "đại diện các Bộ, cơ quan: Tài chính, Xây dựng, Công Thương, Nông nghiệp và Môi",
+      "bbox": [
+        0.1428571538414064,
+        0.4009156940668609,
+        0.9051145484402946,
+        0.4193218530215447
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p1_l22": {
+      "id": "p1_l22",
+      "page": 1,
+      "text": "trường, Văn hóa, Thể thao và Du lịch, Công an, Ngoại giao và Văn phòng Chính phủ.",
+      "bbox": [
+        0.1428571538414064,
+        0.4222933300317325,
+        0.9052789901882407,
+        0.44069948898641625
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p1_l23": {
+      "id": "p1_l23",
+      "page": 1,
+      "text": "Sau khi nghe Chủ tịch Ủy ban nhân dân thành phố Quảng Ninh báo cáo",
+      "bbox": [
+        0.19047620085021716,
+        0.4507968929771006,
+        0.9047385058396299,
+        0.46920305193178447
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p1_l24": {
+      "id": "p1_l24",
+      "page": 1,
+      "text": "tình hình thực hiện nhiệm vụ phát triển kinh tế - xã hội và mục tiêu tăng trưởng",
+      "bbox": [
+        0.1428571538414064,
+        0.47217456518612677,
+        0.9047619828722232,
+        0.49058072414081055
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p1_l25": {
+      "id": "p1_l25",
+      "page": 1,
+      "text": "“hai con số”, giải ngân vốn đầu tư công, vận hành chính quyền địa phương 2 cấp,",
+      "bbox": [
+        0.1428571538414064,
+        0.4935522373951529,
+        0.9047855624246095,
+        0.5119583963498368
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p1_l26": {
+      "id": "p1_l26",
+      "page": 1,
+      "text": "ý kiến các Bộ, cơ quan, Phó Thủ tướng Chính phủ Nguyễn Văn Thắng kết luận",
+      "bbox": [
+        0.1428571538414064,
+        0.5149299096041791,
+        0.9047618803524302,
+        0.5333360685588628
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p1_l27": {
+      "id": "p1_l27",
+      "page": 1,
+      "text": "như sau:",
+      "bbox": [
+        0.1428571538414064,
+        0.5363075818132051,
+        0.22288066983152102,
+        0.5547137407678889
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p1_l28": {
+      "id": "p1_l28",
+      "page": 1,
+      "text": "I. Đánh giá chung",
+      "bbox": [
+        0.19047620085021716,
+        0.5648111447585733,
+        0.36952387962782035,
+        0.5832173037132571
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p1_l29": {
+      "id": "p1_l29",
+      "page": 1,
+      "text": "1. Chúc mừng Quảng Ninh chính thức trở thành thành phố trực thuộc Trung",
+      "bbox": [
+        0.19047620085021716,
+        0.5923646034367577,
+        0.9047618803524302,
+        0.6107707623914415
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p1_l30": {
+      "id": "p1_l30",
+      "page": 1,
+      "text": "ương từ ngày 01 tháng 9 năm 2026, đây là dấu mốc có ý nghĩa đặc biệt trên hành",
+      "bbox": [
+        0.1428571538414064,
+        0.6125546271897269,
+        0.9047618803524302,
+        0.6309607861444106
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p1_l31": {
+      "id": "p1_l31",
+      "page": 1,
+      "text": "trình phát triển của vùng mỏ giàu truyền thống “Kỷ luật và Đồng tâm”.",
+      "bbox": [
+        0.1428571538414064,
+        0.6327446509426959,
+        0.8115932252460322,
+        0.6511508098973797
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p1_l32": {
+      "id": "p1_l32",
+      "page": 1,
+      "text": "2. Ghi nhận, đánh giá cao và biểu dương sự nỗ lực, quyết tâm cao của Đảng",
+      "bbox": [
+        0.19047620085021716,
+        0.6600605654320071,
+        0.9047387108792159,
+        0.6784667243866909
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p1_l33": {
+      "id": "p1_l33",
+      "page": 1,
+      "text": "bộ, chính quyền và Nhân dân thành phố Quảng Ninh trong triển khai thực hiện",
+      "bbox": [
+        0.1428571538414064,
+        0.6802505891849763,
+        0.9047384033198369,
+        0.69865674813966
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p1_l34": {
+      "id": "p1_l34",
+      "page": 1,
+      "text": "các mục tiêu, nhiệm vụ, giải pháp đề ra trên các lĩnh vực, nhất là thúc đẩy phát",
+      "bbox": [
+        0.1428571538414064,
+        0.7004406129379454,
+        0.9047386083594229,
+        0.7188467718926291
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p1_l35": {
+      "id": "p1_l35",
+      "page": 1,
+      "text": "triển kinh tế - xã hội tăng trưởng hai con số và đạt được những kết quả tích cực,",
+      "bbox": [
+        0.1428571538414064,
+        0.7206306366909145,
+        0.9047385058396299,
+        0.7390367956455983
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p1_l36": {
+      "id": "p1_l36",
+      "page": 1,
+      "text": "toàn diện, thuộc nhóm địa phương dẫn đầu cả nước trên nhiều lĩnh vực. Đặc biệt,",
+      "bbox": [
+        0.1428571538414064,
+        0.7408206604438836,
+        0.9047619828722232,
+        0.7592268193985674
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p1_l37": {
+      "id": "p1_l37",
+      "page": 1,
+      "text": "tăng trưởng kinh tế duy trì ở mức cao, vượt kịch bản và là địa phương tăng trưởng",
+      "bbox": [
+        0.1428571538414064,
+        0.7610106841968527,
+        0.9047619828722232,
+        0.7794168431515365
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p1_l38": {
+      "id": "p1_l38",
+      "page": 1,
+      "text": "dẫn đầu cả nước; GRDP Quý III ước tăng 15,04% (cùng kỳ tăng 12,88%), cao hơn",
+      "bbox": [
+        0.1428571538414064,
+        0.7812007079498219,
+        0.9049267321795482,
+        0.7996068669045057
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p1_l39": {
+      "id": "p1_l39",
+      "page": 1,
+      "text": "bình quân cả nước (9,01%), tính chung 9 tháng đầu năm 2026 ước tăng 12,54%,",
+      "bbox": [
+        0.1428571538414064,
+        0.801390731702791,
+        0.9049267321795482,
+        0.8197968906574747
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p1_l40": {
+      "id": "p1_l40",
+      "page": 1,
+      "text": "cao nhất từ trước tới nay; Khu vực công nghiệp tiếp tục là động lực chính với giá",
+      "bbox": [
+        0.1428571538414064,
+        0.8215807554557601,
+        0.9047385058396299,
+        0.8399869144104439
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p1_l41": {
+      "id": "p1_l41",
+      "page": 1,
+      "text": "trị sản xuất công nghiệp tăng 14,02%; Thu ngân sách nhà nước 9 tháng đạt 78.453",
+      "bbox": [
+        0.1428571538414064,
+        0.8417707792087292,
+        0.9047620853920162,
+        0.860176938163413
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p1_l42": {
+      "id": "p1_l42",
+      "page": 1,
+      "text": "tỷ đồng, vượt dự toán thu cả năm (106,16%), tăng 51,78% so với cùng kỳ; Giải",
+      "bbox": [
+        0.1428571538414064,
+        0.8619608029616983,
+        0.9047620853920162,
+        0.8803669619163821
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p1_l43": {
+      "id": "p1_l43",
+      "page": 1,
+      "text": "ngân đầu tư công đạt 16.808 tỷ đồng, trong đó giải ngân vốn kế hoạch năm 2026 đạt",
+      "bbox": [
+        0.1428571538414064,
+        0.8821508267146675,
+        0.9052554106358545,
+        0.9005569856693513
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p1_l44": {
+      "id": "p1_l44",
+      "page": 1,
+      "text": "15.200 tỷ đồng, đạt 78% kế hoạch Thủ tướng Chính phủ giao, các nhiệm vụ phát triển",
+      "bbox": [
+        0.1428571538414064,
+        0.9023408504676366,
+        0.9052786826288617,
+        0.9207470094223204
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p2_l2": {
+      "id": "p2_l2",
+      "page": 2,
+      "text": "khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số được tập trung triển khai;",
+      "bbox": [
+        0.1428571538414064,
+        0.07960095258336736,
+        0.9047619828722232,
+        0.09800712966012841
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p2_l3": {
+      "id": "p2_l3",
+      "page": 2,
+      "text": "Thành phố đã ban hành Chiến lược chuyển đổi số và Chiến lược dữ liệu đến năm",
+      "bbox": [
+        0.1428571538414064,
+        0.09979097633633648,
+        0.9054204675025583,
+        0.11819715341309754
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p2_l4": {
+      "id": "p2_l4",
+      "page": 2,
+      "text": "2030, tạo nền tảng thúc đẩy phát triển chính quyền số, kinh tế số và xã hội số; an sinh",
+      "bbox": [
+        0.1428571538414064,
+        0.1199810000893056,
+        0.9053969904699651,
+        0.13838717716606666
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p2_l5": {
+      "id": "p2_l5",
+      "page": 2,
+      "text": "xã hội, phúc lợi xã hội, y tế, giáo dục, văn hóa, thể thao được quan tâm, đời sống nhân",
+      "bbox": [
+        0.1428571538414064,
+        0.14017102384227473,
+        0.9052318310834682,
+        0.15857720091903577
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p2_l6": {
+      "id": "p2_l6",
+      "page": 2,
+      "text": "dân được nâng cao; chính quyền địa phương hai cấp vận hành thông suốt, ổn định, tổ",
+      "bbox": [
+        0.1428571538414064,
+        0.16036104759524383,
+        0.9047616753128442,
+        0.1787672246720049
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p2_l7": {
+      "id": "p2_l7",
+      "page": 2,
+      "text": "chức bộ máy tiếp tục được kiện toàn theo hướng tinh gọn; quốc phòng, an ninh,",
+      "bbox": [
+        0.1428571538414064,
+        0.18055107134821297,
+        0.9054203649827653,
+        0.19895724842497403
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p2_l8": {
+      "id": "p2_l8",
+      "page": 2,
+      "text": "chủ quyền biên giới quốc gia trên đất liền, trên biển được củng cố, giữ vững; quan hệ",
+      "bbox": [
+        0.1428571538414064,
+        0.20074109510118207,
+        0.9047617778326372,
+        0.21914727217794314
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p2_l9": {
+      "id": "p2_l9",
+      "page": 2,
+      "text": "đối ngoại được mở rộng, đặc biệt là đối ngoại kinh tế.",
+      "bbox": [
+        0.1428571538414064,
+        0.2209311369762285,
+        0.6487243359639229,
+        0.23933731405298952
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p2_l10": {
+      "id": "p2_l10",
+      "page": 2,
+      "text": "3. Bên cạnh những kết quả đạt được, thành phố Quảng Ninh vẫn còn một số",
+      "bbox": [
+        0.19047620085021716,
+        0.24824705146553963,
+        0.9047618803524302,
+        0.2666532285423007
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p2_l11": {
+      "id": "p2_l11",
+      "page": 2,
+      "text": "tồn tại, hạn chế; trong đó thu từ hoạt động xuất nhập khẩu chưa bảo đảm tiến độ",
+      "bbox": [
+        0.1428571538414064,
+        0.26843707521850874,
+        0.9047386083594229,
+        0.2868432522952698
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p2_l12": {
+      "id": "p2_l12",
+      "page": 2,
+      "text": "đề ra; công tác chuẩn bị đầu tư các dự án thuộc nhiệm vụ chi ngân sách thành phố",
+      "bbox": [
+        0.1428571538414064,
+        0.28862709897147787,
+        0.9047855624246095,
+        0.30703325792616165
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p2_l13": {
+      "id": "p2_l13",
+      "page": 2,
+      "text": "còn chậm; giải ngân vốn kéo dài từ năm 2025 sang năm 2026 đạt thấp (40%); hạ",
+      "bbox": [
+        0.1428571538414064,
+        0.308817122724447,
+        0.9047619828722232,
+        0.3272232816791308
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p2_l14": {
+      "id": "p2_l14",
+      "page": 2,
+      "text": "tầng kỹ thuật đô thị, thoát nước, chống ngập còn bất cập, chưa được xử lý triệt để.",
+      "bbox": [
+        0.1428571538414064,
+        0.32900714647741613,
+        0.9047855624246095,
+        0.3474133054320999
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p2_l15": {
+      "id": "p2_l15",
+      "page": 2,
+      "text": "II. Một số nhiệm vụ, giải pháp trọng tâm thời gian tới",
+      "bbox": [
+        0.19047620085021716,
+        0.35727316523391106,
+        0.7280423619986193,
+        0.37567932418859484
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p2_l16": {
+      "id": "p2_l16",
+      "page": 2,
+      "text": "Đề nghị Đảng bộ, chính quyền và Nhân dân thành phố Quảng Ninh tiếp tục",
+      "bbox": [
+        0.19047620085021716,
+        0.38482662391209543,
+        0.9047386083594229,
+        0.40323278286677927
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p2_l17": {
+      "id": "p2_l17",
+      "page": 2,
+      "text": "quán triệt, triển khai đồng bộ, quyết liệt Nghị quyết Đại hội XIV của Đảng,",
+      "bbox": [
+        0.1428571538414064,
+        0.40501664766506457,
+        0.9047620853920162,
+        0.42342280661974835
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p2_l18": {
+      "id": "p2_l18",
+      "page": 2,
+      "text": "Kết luận số 18-KL/TW, Nghị quyết số 19-NQ/TW về đổi mới mô hình phát triển;",
+      "bbox": [
+        0.1428571538414064,
+        0.4252066714180337,
+        0.9047855624246095,
+        0.4436128303727175
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p2_l19": {
+      "id": "p2_l19",
+      "page": 2,
+      "text": "các Nghị quyết chiến lược của Bộ Chính trị; Nghị quyết số 312/NQ-CP ngày 05",
+      "bbox": [
+        0.1428571538414064,
+        0.44539669517100283,
+        0.9047384033198369,
+        0.4638028541256866
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p2_l20": {
+      "id": "p2_l20",
+      "page": 2,
+      "text": "tháng 10 năm 2026 của Chính phủ về Hội nghị trực tuyến Chính phủ với các địa",
+      "bbox": [
+        0.1428571538414064,
+        0.46558671892397197,
+        0.9047621879118092,
+        0.48399287787865575
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p2_l21": {
+      "id": "p2_l21",
+      "page": 2,
+      "text": "phương; Kết luận của đồng chí Tổng Bí thư Tô Lâm tại Thông báo số 14-TB/VPTW",
+      "bbox": [
+        0.1428571538414064,
+        0.48577674267694104,
+        0.9051144459205016,
+        0.5041829016316248
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p2_l22": {
+      "id": "p2_l22",
+      "page": 2,
+      "text": "ngày 13 tháng 02 năm 2026; cụ thể hóa các nội dung chỉ đạo thành nhiệm vụ cụ",
+      "bbox": [
+        0.1428571538414064,
+        0.5059667664299102,
+        0.9047385058396299,
+        0.524372925384594
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p2_l23": {
+      "id": "p2_l23",
+      "page": 2,
+      "text": "thể, xác định rõ cơ quan chủ trì, phối hợp, tiến độ thực hiện, thường xuyên kiểm",
+      "bbox": [
+        0.1428571538414064,
+        0.5261567901828793,
+        0.9047387108792159,
+        0.5445629491375631
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p2_l24": {
+      "id": "p2_l24",
+      "page": 2,
+      "text": "tra, đôn đốc, đánh giá và điều chỉnh phù hợp, kịp thời, bảo đảm đạt được các mục",
+      "bbox": [
+        0.1428571538414064,
+        0.5463468139358484,
+        0.9047620853920162,
+        0.5647529728905322
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p2_l25": {
+      "id": "p2_l25",
+      "page": 2,
+      "text": "tiêu yêu cầu đề ra trên các lĩnh vực trong năm 2026 và thời gian tới.",
+      "bbox": [
+        0.1428571538414064,
+        0.5665368376888176,
+        0.7812346028085912,
+        0.5849429966435014
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p2_l26": {
+      "id": "p2_l26",
+      "page": 2,
+      "text": "Trong những tháng cuối năm 2026, đề nghị thành phố Quảng Ninh tiếp tục",
+      "bbox": [
+        0.19047620085021716,
+        0.5938527159339742,
+        0.9047619828722232,
+        0.6122588748886579
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p2_l27": {
+      "id": "p2_l27",
+      "page": 2,
+      "text": "phát huy kết quả đạt được, tận dụng tối đa thời cơ, phấn đấu hoàn thành đạt mức",
+      "bbox": [
+        0.1428571538414064,
+        0.6140427396869433,
+        0.9047620853920162,
+        0.6324488986416271
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p2_l28": {
+      "id": "p2_l28",
+      "page": 2,
+      "text": "cao nhất các mục tiêu, nhiệm vụ năm 2026, đặc biệt là mục tiêu tăng trưởng, tạo",
+      "bbox": [
+        0.1428571538414064,
+        0.6342327634399124,
+        0.9047384033198369,
+        0.6526389223945962
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p2_l29": {
+      "id": "p2_l29",
+      "page": 2,
+      "text": "đà bứt phá cho năm 2027 và đóng góp cho kết quả chung của cả nước; trong đó",
+      "bbox": [
+        0.1428571538414064,
+        0.6544227871928815,
+        0.9047384033198369,
+        0.6728289461475653
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p2_l30": {
+      "id": "p2_l30",
+      "page": 2,
+      "text": "lưu ý tập trung vào một số nhiệm vụ, giải pháp trọng tâm sau:",
+      "bbox": [
+        0.1428571538414064,
+        0.6746128109458507,
+        0.7238095247859028,
+        0.6930189699005345
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p2_l31": {
+      "id": "p2_l31",
+      "page": 2,
+      "text": "1. Tiếp tục duy trì đà tăng trưởng kinh tế ở mức cao, đánh giá các nguyên",
+      "bbox": [
+        0.19047620085021716,
+        0.7019287254351618,
+        0.9047385058396299,
+        0.7203348843898456
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p2_l32": {
+      "id": "p2_l32",
+      "page": 2,
+      "text": "nhân khách quan, chủ quan, nhận diện đầy đủ, xác định rõ các động lực và dư địa",
+      "bbox": [
+        0.1428571538414064,
+        0.7221187491881309,
+        0.9047617778326372,
+        0.7405249081428147
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p2_l33": {
+      "id": "p2_l33",
+      "page": 2,
+      "text": "tăng trưởng mới để rà soát, hoàn thành xây dựng các nhiệm vụ, giải pháp đột phá,",
+      "bbox": [
+        0.1428571538414064,
+        0.7423087729411001,
+        0.9047619828722232,
+        0.7607149318957839
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p2_l34": {
+      "id": "p2_l34",
+      "page": 2,
+      "text": "khả thi, dồn lực cho các tháng còn lại để bảo đảm hoàn thành toàn diện tất cả các",
+      "bbox": [
+        0.1428571538414064,
+        0.7624987966940692,
+        0.9047620853920162,
+        0.780904955648753
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p2_l35": {
+      "id": "p2_l35",
+      "page": 2,
+      "text": "mục tiêu tăng trưởng cả năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.7826888204470382,
+        0.4716990523275376,
+        0.8010949794017221
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p2_l36": {
+      "id": "p2_l36",
+      "page": 2,
+      "text": "2. Tập trung khơi thông các nguồn lực hiện có, phát huy tinh thần tự lực, tự",
+      "bbox": [
+        0.19047620085021716,
+        0.8100047349363495,
+        0.9047621879118092,
+        0.8284108938910333
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p2_l37": {
+      "id": "p2_l37",
+      "page": 2,
+      "text": "cường, tháo gỡ các điểm nghẽn, đẩy mạnh tái cấu trúc không gian phát triển, thu",
+      "bbox": [
+        0.1428571538414064,
+        0.8301947586893186,
+        0.9047620853920162,
+        0.8486009176440024
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p2_l38": {
+      "id": "p2_l38",
+      "page": 2,
+      "text": "hút đầu tư, phát triển hạ tầng đồng bộ, hiện đại, nâng cao chất lượng đô thị, dịch",
+      "bbox": [
+        0.1428571538414064,
+        0.8503847824422877,
+        0.9047619828722232,
+        0.8687909413969715
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p2_l39": {
+      "id": "p2_l39",
+      "page": 2,
+      "text": "vụ; đồng thời thúc đẩy các ngành kinh tế mũi nhọn như du lịch, dịch vụ, công",
+      "bbox": [
+        0.1428571538414064,
+        0.8705748061952568,
+        0.9047384033198369,
+        0.8889809651499406
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p2_l40": {
+      "id": "p2_l40",
+      "page": 2,
+      "text": "nghiệp, logistics và kinh tế biển, lan tỏa niềm tin tới thị trường, doanh nghiệp và",
+      "bbox": [
+        0.1428571538414064,
+        0.8907648299482259,
+        0.9047619828722232,
+        0.9091709889029097
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p2_l41": {
+      "id": "p2_l41",
+      "page": 2,
+      "text": "nhà đầu tư.",
+      "bbox": [
+        0.1428571538414064,
+        0.9109548537011951,
+        0.24768961394531636,
+        0.9293610126558789
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    },
+    "p3_l2": {
+      "id": "p3_l2",
+      "page": 3,
+      "text": "3. Tập trung đổi mới mô hình tăng trưởng, làm mới các động lực truyền",
+      "bbox": [
+        0.19635509585908204,
+        0.07960095258336736,
+        0.9047619828722232,
+        0.09800712966012841
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p3_l3": {
+      "id": "p3_l3",
+      "page": 3,
+      "text": "thống và tạo các động lực tăng trưởng mới, định hướng chuyển dịch từ tăng trưởng",
+      "bbox": [
+        0.1428571538414064,
+        0.09979097633633648,
+        0.9047854599048165,
+        0.11819715341309754
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p3_l4": {
+      "id": "p3_l4",
+      "page": 3,
+      "text": "dựa nhiều vào khai thác tài nguyên sang phát triển theo chiều sâu, lấy khoa học,",
+      "bbox": [
+        0.1428571538414064,
+        0.1199810000893056,
+        0.9047620853920162,
+        0.13838717716606666
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p3_l5": {
+      "id": "p3_l5",
+      "page": 3,
+      "text": "công nghệ, đổi mới sáng tạo, chuyển đổi số và chuyển đổi xanh làm động lực.",
+      "bbox": [
+        0.1428571538414064,
+        0.14017102384227473,
+        0.8759789358732544,
+        0.15857720091903577
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p3_l6": {
+      "id": "p3_l6",
+      "page": 3,
+      "text": "4. Tiếp tục rà soát, cắt giảm thủ tục hành chính, cải thiện mạnh mẽ môi trường",
+      "bbox": [
+        0.19047620085021716,
+        0.16748695645366315,
+        0.9047855624246095,
+        0.18589313353042422
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p3_l7": {
+      "id": "p3_l7",
+      "page": 3,
+      "text": "đầu tư, kinh doanh; nâng cao năng lực cạnh tranh, phát triển mạnh mẽ hơn nữa",
+      "bbox": [
+        0.1428571538414064,
+        0.1876769802066323,
+        0.9047618803524302,
+        0.20608315728339333
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p3_l8": {
+      "id": "p3_l8",
+      "page": 3,
+      "text": "kinh tế tư nhân, khởi nghiệp, đổi mới sáng tạo; đẩy mạnh chuyển đổi số, xây dựng",
+      "bbox": [
+        0.1428571538414064,
+        0.2078670039596014,
+        0.9047854599048165,
+        0.22627318103636246
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p3_l9": {
+      "id": "p3_l9",
+      "page": 3,
+      "text": "cơ sở dữ liệu “đúng, đủ, sạch, sống, thống nhất, dùng chung” liên thông; chủ động",
+      "bbox": [
+        0.1428571538414064,
+        0.22805702771257053,
+        0.9047620853920162,
+        0.24646320478933156
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p3_l10": {
+      "id": "p3_l10",
+      "page": 3,
+      "text": "hỗ trợ, tháo gỡ khó khăn cho doanh nghiệp, nhất là khu vực tư nhân, đẩy mạnh",
+      "bbox": [
+        0.1428571538414064,
+        0.24824705146553963,
+        0.9047620853920162,
+        0.2666532285423007
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p3_l11": {
+      "id": "p3_l11",
+      "page": 3,
+      "text": "xúc tiến thương mại, mở rộng thị trường và triển khai các dự án lớn trên địa bàn.",
+      "bbox": [
+        0.1428571538414064,
+        0.26843707521850874,
+        0.9047384033198369,
+        0.2868432522952698
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p3_l12": {
+      "id": "p3_l12",
+      "page": 3,
+      "text": "Chú trọng phát triển thị trường, kích cầu tiêu dùng, khai thác hiệu quả nhu cầu",
+      "bbox": [
+        0.1428571538414064,
+        0.28862709897147787,
+        0.9047385058396299,
+        0.30703325792616165
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p3_l13": {
+      "id": "p3_l13",
+      "page": 3,
+      "text": "mua sắm, du lịch cuối năm gắn với kiểm soát, bình ổn giá; tận dụng các FTA, xúc",
+      "bbox": [
+        0.1428571538414064,
+        0.308817122724447,
+        0.9047855624246095,
+        0.3272232816791308
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p3_l14": {
+      "id": "p3_l14",
+      "page": 3,
+      "text": "tiến thương mại biên giới và đa dạng hóa thị trường xuất khẩu, phát triển thương",
+      "bbox": [
+        0.1428571538414064,
+        0.32900714647741613,
+        0.9047618803524302,
+        0.3474133054320999
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p3_l15": {
+      "id": "p3_l15",
+      "page": 3,
+      "text": "mại cân bằng, bền vững.",
+      "bbox": [
+        0.1428571538414064,
+        0.34919717023038527,
+        0.37370960899566075,
+        0.36760332918506905
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p3_l16": {
+      "id": "p3_l16",
+      "page": 3,
+      "text": "5. Tổ chức thực hiện hiệu quả Quy hoạch Thành phố, phát triển đô thị, nhà ở",
+      "bbox": [
+        0.19047620085021716,
+        0.3765130847196964,
+        0.9047853573850235,
+        0.3949192436743802
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p3_l17": {
+      "id": "p3_l17",
+      "page": 3,
+      "text": "và bảo vệ môi trường. Đẩy nhanh các dự án nhà ở xã hội, nhà ở cho công nhân",
+      "bbox": [
+        0.1428571538414064,
+        0.39670310847266554,
+        0.9047620853920162,
+        0.4151092674273493
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p3_l18": {
+      "id": "p3_l18",
+      "page": 3,
+      "text": "gắn với khu, cụm công nghiệp, xây dựng lộ trình, đầu tư hệ thống xử lý nước thải",
+      "bbox": [
+        0.1428571538414064,
+        0.4168931322256347,
+        0.9047855624246095,
+        0.43529929118031846
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p3_l19": {
+      "id": "p3_l19",
+      "page": 3,
+      "text": "tập trung cho các cụm công nghiệp còn thiếu. Rà soát, cập nhật số liệu các dự án",
+      "bbox": [
+        0.1428571538414064,
+        0.43708315597860375,
+        0.9047384033198369,
+        0.45548931493328754
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p3_l20": {
+      "id": "p3_l20",
+      "page": 3,
+      "text": "nguồn, lưới điện theo Quy hoạch điện VIII, gửi Bộ Công Thương trong tháng 10",
+      "bbox": [
+        0.1428571538414064,
+        0.4572731797315729,
+        0.9047619828722232,
+        0.47567933868625667
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p3_l21": {
+      "id": "p3_l21",
+      "page": 3,
+      "text": "năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.477463203484542,
+        0.2421399356216708,
+        0.4958693624392258
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p3_l22": {
+      "id": "p3_l22",
+      "page": 3,
+      "text": "6. Nâng cao hiệu lực, hiệu quả hoạt động của chính quyền địa phương hai",
+      "bbox": [
+        0.19047620085021716,
+        0.5038289774625149,
+        0.9047619828722232,
+        0.5222351364171987
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p3_l23": {
+      "id": "p3_l23",
+      "page": 3,
+      "text": "cấp, tăng cường kỷ luật, kỷ cương hành chính. Tiếp tục hoàn thiện hạ tầng số, nền",
+      "bbox": [
+        0.1428571538414064,
+        0.5228313527594269,
+        0.9047854599048165,
+        0.5412375117141107
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p3_l24": {
+      "id": "p3_l24",
+      "page": 3,
+      "text": "tảng số, dữ liệu số bảo đảm kết nối thông suốt giữa các cấp chính quyền từ Trung",
+      "bbox": [
+        0.1428571538414064,
+        0.5418337280563391,
+        0.9047853573850235,
+        0.5602398870110229
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p3_l25": {
+      "id": "p3_l25",
+      "page": 3,
+      "text": "ương đến cấp xã. Triển khai đánh giá, chấm điểm KPI đối với các sở, ngành, địa",
+      "bbox": [
+        0.1428571538414064,
+        0.5608361033532512,
+        0.9047386083594229,
+        0.579242262307935
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p3_l26": {
+      "id": "p3_l26",
+      "page": 3,
+      "text": "phương gắn với đánh giá, sử dụng cán bộ; nâng cao năng lực đội ngũ cán bộ cấp",
+      "bbox": [
+        0.1428571538414064,
+        0.5798384786501632,
+        0.9047386083594229,
+        0.5982446376048471
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p3_l27": {
+      "id": "p3_l27",
+      "page": 3,
+      "text": "xã; kiên quyết xử lý tình trạng né tránh, đùn đẩy trách nhiệm; tăng cường kỷ luật",
+      "bbox": [
+        0.1428571538414064,
+        0.5988408539470754,
+        0.9047386083594229,
+        0.6172470129017592
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p3_l28": {
+      "id": "p3_l28",
+      "page": 3,
+      "text": "phát ngôn. Thực hiện nghiêm các kết luận thanh tra, kiểm toán; đẩy mạnh phòng,",
+      "bbox": [
+        0.1428571538414064,
+        0.6178432292439875,
+        0.9047854599048165,
+        0.6362493881986713
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p3_l29": {
+      "id": "p3_l29",
+      "page": 3,
+      "text": "chống tham nhũng, lãng phí, tiêu cực.",
+      "bbox": [
+        0.1428571538414064,
+        0.6368456045408997,
+        0.4984597426302109,
+        0.6552517634955835
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p3_l30": {
+      "id": "p3_l30",
+      "page": 3,
+      "text": "7. Xử lý dứt điểm các dự án tồn đọng, tài sản công dôi dư, tăng cường quản",
+      "bbox": [
+        0.19047620085021716,
+        0.6629738705741538,
+        0.9047385058396299,
+        0.6813800295288376
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p3_l31": {
+      "id": "p3_l31",
+      "page": 3,
+      "text": "lý đất đai, tài nguyên. Tập trung cao độ số hóa, làm sạch dữ liệu đất đai, đồng bộ",
+      "bbox": [
+        0.1428571538414064,
+        0.6819762458710659,
+        0.9047621879118092,
+        0.7003824048257496
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p3_l32": {
+      "id": "p3_l32",
+      "page": 3,
+      "text": "với hệ thống dữ liệu quốc gia; đồng chí Bí thư Thành ủy, Chủ tịch UBND Thành",
+      "bbox": [
+        0.1428571538414064,
+        0.700978621167978,
+        0.9047386083594229,
+        0.7193847801226618
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p3_l33": {
+      "id": "p3_l33",
+      "page": 3,
+      "text": "phố chịu trách nhiệm về nhiệm vụ này theo Nghị quyết số 312/NQ-CP ngày 05",
+      "bbox": [
+        0.1428571538414064,
+        0.7199809964648901,
+        0.9047619828722232,
+        0.7383871554195739
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p3_l34": {
+      "id": "p3_l34",
+      "page": 3,
+      "text": "tháng 10 năm 2026; chú trọng xử lý hồ sơ tồn đọng, đẩy nhanh cấp Giấy chứng",
+      "bbox": [
+        0.1428571538414064,
+        0.7389833717618023,
+        0.9047385058396299,
+        0.7573895307164861
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p3_l35": {
+      "id": "p3_l35",
+      "page": 3,
+      "text": "nhận quyền sử dụng đất cho người dân, doanh nghiệp.",
+      "bbox": [
+        0.1428571538414064,
+        0.7579857470587144,
+        0.6529571219167428,
+        0.7763919060133981
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p3_l36": {
+      "id": "p3_l36",
+      "page": 3,
+      "text": "8. Thực hiện tốt các nhiệm vụ bảo đảm an sinh xã hội, y tế, giáo dục, văn",
+      "bbox": [
+        0.19047620085021716,
+        0.7850641173591523,
+        0.9047619828722232,
+        0.803470276313836
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p3_l37": {
+      "id": "p3_l37",
+      "page": 3,
+      "text": "hóa. Tập trung hoàn thành khám sức khỏe định kỳ, khám sàng lọc miễn phí cho",
+      "bbox": [
+        0.1428571538414064,
+        0.8052541411121215,
+        0.9047386083594229,
+        0.8236603000668052
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p3_l38": {
+      "id": "p3_l38",
+      "page": 3,
+      "text": "toàn dân trong năm 2026 gắn với Sổ sức khỏe điện tử, nhất là tại các xã, phường",
+      "bbox": [
+        0.1428571538414064,
+        0.8254441648650905,
+        0.9047619828722232,
+        0.8438503238197743
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p3_l39": {
+      "id": "p3_l39",
+      "page": 3,
+      "text": "đạt tỷ lệ thấp. Bảo đảm an toàn thực phẩm, bữa ăn học đường, thuốc, vật tư y tế",
+      "bbox": [
+        0.1428571538414064,
+        0.8456341886180597,
+        0.9047621879118092,
+        0.8640403475727435
+      ],
+      "reading_order": 38,
+      "ocr_confidence": null
+    },
+    "p3_l40": {
+      "id": "p3_l40",
+      "page": 3,
+      "text": "tại các cơ sở khám, chữa bệnh công lập. Hoàn thành sắp xếp các đơn vị sự nghiệp",
+      "bbox": [
+        0.1428571538414064,
+        0.8658242123710288,
+        0.9047619828722232,
+        0.8842303713257126
+      ],
+      "reading_order": 39,
+      "ocr_confidence": null
+    },
+    "p3_l41": {
+      "id": "p3_l41",
+      "page": 3,
+      "text": "y tế, giáo dục nghề nghiệp trong tháng 10 năm 2026 theo Nghị quyết số 221/NQ-CP",
+      "bbox": [
+        0.1428571538414064,
+        0.8860142361239979,
+        0.9051144459205016,
+        0.9044203950786817
+      ],
+      "reading_order": 40,
+      "ocr_confidence": null
+    },
+    "p3_l42": {
+      "id": "p3_l42",
+      "page": 3,
+      "text": "ngày 09 tháng 8 năm 2026 của Chính phủ. Chú trọng bảo tồn và phát huy giá trị",
+      "bbox": [
+        0.1428571538414064,
+        0.9062042598769671,
+        0.9047618803524302,
+        0.9246104188316508
+      ],
+      "reading_order": 41,
+      "ocr_confidence": null
+    },
+    "p4_l2": {
+      "id": "p4_l2",
+      "page": 4,
+      "text": "di sản gắn với phát triển du lịch, công nghiệp văn hóa; tổ chức tốt Ngày Văn hóa",
+      "bbox": [
+        0.1428571538414064,
+        0.07960095258336736,
+        0.9047619828722232,
+        0.09800712966012841
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p4_l3": {
+      "id": "p4_l3",
+      "page": 4,
+      "text": "Việt Nam (24/11) gắn với Ngày hội Đại đoàn kết toàn dân tộc... Đẩy nhanh phân",
+      "bbox": [
+        0.1428571538414064,
+        0.09979097633633648,
+        0.9047384033198369,
+        0.11819715341309754
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p4_l4": {
+      "id": "p4_l4",
+      "page": 4,
+      "text": "bổ, giải ngân Chương trình mục tiêu quốc gia, không làm gián đoạn chính sách",
+      "bbox": [
+        0.1428571538414064,
+        0.1199810000893056,
+        0.9047384033198369,
+        0.13838717716606666
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p4_l5": {
+      "id": "p4_l5",
+      "page": 4,
+      "text": "hỗ trợ người dân.",
+      "bbox": [
+        0.1428571538414064,
+        0.14017102384227473,
+        0.30586716161855787,
+        0.15857720091903577
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p4_l6": {
+      "id": "p4_l6",
+      "page": 4,
+      "text": "9. Tiếp tục củng cố, tăng cường quốc phòng, an ninh, bảo đảm trật tự an toàn",
+      "bbox": [
+        0.19047620085021716,
+        0.16748695645366315,
+        0.9047853573850235,
+        0.18589313353042422
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p4_l7": {
+      "id": "p4_l7",
+      "page": 4,
+      "text": "xã hội và chủ động phòng, chống thiên tai. Nâng cao hiệu quả tiếp công dân, đối",
+      "bbox": [
+        0.1428571538414064,
+        0.1876769802066323,
+        0.9047386083594229,
+        0.20608315728339333
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p4_l8": {
+      "id": "p4_l8",
+      "page": 4,
+      "text": "thoại, giải quyết dứt điểm khiếu nại, tố cáo ngay từ cơ sở, không để hình thành",
+      "bbox": [
+        0.1428571538414064,
+        0.2078670039596014,
+        0.9047619828722232,
+        0.22627318103636246
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p4_l9": {
+      "id": "p4_l9",
+      "page": 4,
+      "text": "“điểm nóng”, tập trung đông người, nhất là trong thời gian diễn ra Kỳ họp thứ 2",
+      "bbox": [
+        0.1428571538414064,
+        0.22805702771257053,
+        0.9047384033198369,
+        0.24646320478933156
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p4_l10": {
+      "id": "p4_l10",
+      "page": 4,
+      "text": "Quốc hội Khóa XVI.",
+      "bbox": [
+        0.1428571538414064,
+        0.24824705146553963,
+        0.3400823223685681,
+        0.2666532285423007
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p4_l11": {
+      "id": "p4_l11",
+      "page": 4,
+      "text": "III. Về các kiến nghị của thành phố Quảng Ninh",
+      "bbox": [
+        0.19047620085021716,
+        0.2749346916579294,
+        0.6739800357055935,
+        0.29334086873469045
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p4_l12": {
+      "id": "p4_l12",
+      "page": 4,
+      "text": "1. Kiến nghị đối với Chính phủ, Thủ tướng Chính phủ:",
+      "bbox": [
+        0.19047620085021716,
+        0.30275891229262547,
+        0.706243373376881,
+        0.32116507124730925
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p4_l13": {
+      "id": "p4_l13",
+      "page": 4,
+      "text": "a) Về kiến nghị cho phép sáp nhập Khu kinh tế cửa khẩu Hoành Mô - Đồng",
+      "bbox": [
+        0.19047620085021716,
+        0.33031237097080984,
+        0.9033276284485864,
+        0.3487185299254936
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p4_l14": {
+      "id": "p4_l14",
+      "page": 4,
+      "text": "Văn và Khu kinh tế cửa khẩu Bắc Phong Sinh. Đồng thời cho phép áp dụng một",
+      "bbox": [
+        0.1428571538414064,
+        0.350502394723779,
+        0.9033275259287934,
+        0.36890855367846276
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p4_l15": {
+      "id": "p4_l15",
+      "page": 4,
+      "text": "số cơ chế, chính sách của Khu kinh tế đặc biệt được quy định tại Luật Phát triển",
+      "bbox": [
+        0.1428571538414064,
+        0.37069241847674805,
+        0.9033275259287934,
+        0.38909857743143184
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p4_l16": {
+      "id": "p4_l16",
+      "page": 4,
+      "text": "đô thị để thí điểm triển khai xây dựng Khu kinh tế thế hệ mới:",
+      "bbox": [
+        0.1428571538414064,
+        0.3908824422297172,
+        0.7270782146055028,
+        0.40928860118440097
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p4_l17": {
+      "id": "p4_l17",
+      "page": 4,
+      "text": "Giao Bộ Tài chính chủ trì, phối hợp với các bộ, cơ quan liên quan hướng dẫn",
+      "bbox": [
+        0.19047620085021716,
+        0.41819835671902833,
+        0.9033512080009727,
+        0.43660451567371217
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p4_l18": {
+      "id": "p4_l18",
+      "page": 4,
+      "text": "Ủy ban nhân dân thành phố Quảng Ninh rà soát, báo cáo rõ về cơ sở pháp lý, bảo",
+      "bbox": [
+        0.1428571538414064,
+        0.43838838047199746,
+        0.9033274234090004,
+        0.45679453942668125
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p4_l19": {
+      "id": "p4_l19",
+      "page": 4,
+      "text": "đảm an ninh quốc phòng, hiệu quả kinh tế của phương án sáp nhập hoặc mở rộng",
+      "bbox": [
+        0.1428571538414064,
+        0.4585784042249666,
+        0.9033509004415937,
+        0.4769845631796504
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p4_l20": {
+      "id": "p4_l20",
+      "page": 4,
+      "text": "Khu kinh tế cửa khẩu. Trên cơ sở đó, Ủy ban nhân dân thành phố Quảng Ninh",
+      "bbox": [
+        0.1428571538414064,
+        0.47876842797793573,
+        0.9033275259287934,
+        0.4971745869326195
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p4_l21": {
+      "id": "p4_l21",
+      "page": 4,
+      "text": "báo cáo Chính phủ trong tháng 10 năm 2026.",
+      "bbox": [
+        0.1428571538414064,
+        0.49895845173090486,
+        0.5680423866033696,
+        0.5173646106855886
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p4_l22": {
+      "id": "p4_l22",
+      "page": 4,
+      "text": "b) Về các kiến nghị: (i) chấp thuận cảng biển Quảng Ninh từ cảng biển loại",
+      "bbox": [
+        0.19047620085021716,
+        0.526274366220216,
+        0.9033277309683794,
+        0.5446805251748998
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p4_l23": {
+      "id": "p4_l23",
+      "page": 4,
+      "text": "I thành cảng biển đặc biệt, trong đó, phát triển khu vực Con Ong - Hòn Nét thành",
+      "bbox": [
+        0.1428571538414064,
+        0.5464643899731851,
+        0.9033510029613867,
+        0.5648705489278689
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p4_l24": {
+      "id": "p4_l24",
+      "page": 4,
+      "text": "cảng trung chuyển quốc tế phía Bắc (dự kiến thu hút khoảng 4,0 tỷ USD);",
+      "bbox": [
+        0.1428571538414064,
+        0.5666544137261542,
+        0.9033276284485864,
+        0.585060572680838
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p4_l25": {
+      "id": "p4_l25",
+      "page": 4,
+      "text": "(ii) thành lập khu phi thuế quan, trung tâm logistics quốc tế chuyên biệt hướng tới",
+      "bbox": [
+        0.1428571538414064,
+        0.5868444374791234,
+        0.9033511054811797,
+        0.6052505964338072
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    },
+    "p4_l26": {
+      "id": "p4_l26",
+      "page": 4,
+      "text": "thị trường Hoa Kỳ; (iii) có cơ chế hợp tác trong giải quyết thủ tục hải quan giữa",
+      "bbox": [
+        0.1428571538414064,
+        0.6070344249879379,
+        0.9033276284485864,
+        0.6254405839426217
+      ],
+      "reading_order": 25,
+      "ocr_confidence": null
+    },
+    "p4_l27": {
+      "id": "p4_l27",
+      "page": 4,
+      "text": "Hải quan Việt Nam với Hải quan Hoa Kỳ đối với hàng hóa Việt Nam xuất khẩu",
+      "bbox": [
+        0.1428571538414064,
+        0.6272244487409071,
+        0.9033276284485864,
+        0.6456306076955909
+      ],
+      "reading_order": 26,
+      "ocr_confidence": null
+    },
+    "p4_l28": {
+      "id": "p4_l28",
+      "page": 4,
+      "text": "sang thị trường Hoa Kỳ:",
+      "bbox": [
+        0.1428571538414064,
+        0.6474144724938762,
+        0.37180484250191764,
+        0.66582063144856
+      ],
+      "reading_order": 27,
+      "ocr_confidence": null
+    },
+    "p4_l29": {
+      "id": "p4_l29",
+      "page": 4,
+      "text": "- Giao Bộ Xây dựng nghiên cứu và hướng dẫn thành phố Quảng Ninh triển",
+      "bbox": [
+        0.19047620085021716,
+        0.6747303869831873,
+        0.9033275259287934,
+        0.6931365459378711
+      ],
+      "reading_order": 28,
+      "ocr_confidence": null
+    },
+    "p4_l30": {
+      "id": "p4_l30",
+      "page": 4,
+      "text": "khai quy hoạch cảng biển theo thẩm quyền, quy định của pháp luật, bảo đảm tính",
+      "bbox": [
+        0.1428571538414064,
+        0.6949204107361565,
+        0.9033510029613867,
+        0.7133265696908403
+      ],
+      "reading_order": 29,
+      "ocr_confidence": null
+    },
+    "p4_l31": {
+      "id": "p4_l31",
+      "page": 4,
+      "text": "thống nhất, đồng bộ giữa quy hoạch địa phương và quy hoạch ngành quốc gia.",
+      "bbox": [
+        0.1428571538414064,
+        0.7151104344891256,
+        0.880870155196513,
+        0.7335165934438094
+      ],
+      "reading_order": 30,
+      "ocr_confidence": null
+    },
+    "p4_l32": {
+      "id": "p4_l32",
+      "page": 4,
+      "text": "- Về thành lập khu phi thuế quan, trung tâm logistics quốc tế, đề nghị Ủy ban",
+      "bbox": [
+        0.19047620085021716,
+        0.7424263489784367,
+        0.9033512080009727,
+        0.7608325079331205
+      ],
+      "reading_order": 31,
+      "ocr_confidence": null
+    },
+    "p4_l33": {
+      "id": "p4_l33",
+      "page": 4,
+      "text": "nhân dân thành phố Quảng Ninh nghiên cứu, thực hiện theo quy định tại Luật",
+      "bbox": [
+        0.1428571538414064,
+        0.7626163727314059,
+        0.9033274234090004,
+        0.7810225316860897
+      ],
+      "reading_order": 32,
+      "ocr_confidence": null
+    },
+    "p4_l34": {
+      "id": "p4_l34",
+      "page": 4,
+      "text": "Phát triển đô thị.",
+      "bbox": [
+        0.1428571538414064,
+        0.782806396484375,
+        0.29961201896944234,
+        0.8012125554390588
+      ],
+      "reading_order": 33,
+      "ocr_confidence": null
+    },
+    "p4_l35": {
+      "id": "p4_l35",
+      "page": 4,
+      "text": "- Về cơ chế hợp tác trong giải quyết thủ tục hải quan giữa Hải quan Việt Nam",
+      "bbox": [
+        0.19047620085021716,
+        0.8101223109736861,
+        0.9036567169840646,
+        0.8285284699283699
+      ],
+      "reading_order": 34,
+      "ocr_confidence": null
+    },
+    "p4_l36": {
+      "id": "p4_l36",
+      "page": 4,
+      "text": "với Hải quan Hoa Kỳ, đề nghị Ủy ban nhân dân thành phố Quảng Ninh phối hợp",
+      "bbox": [
+        0.1428571538414064,
+        0.8303123347266553,
+        0.9033276284485864,
+        0.8487184936813391
+      ],
+      "reading_order": 35,
+      "ocr_confidence": null
+    },
+    "p4_l37": {
+      "id": "p4_l37",
+      "page": 4,
+      "text": "với Bộ Tài chính nghiên cứu triển khai trên cơ sở các khuôn khổ hợp tác song",
+      "bbox": [
+        0.1428571538414064,
+        0.8505023584796244,
+        0.9033276284485864,
+        0.8689085174343082
+      ],
+      "reading_order": 36,
+      "ocr_confidence": null
+    },
+    "p4_l38": {
+      "id": "p4_l38",
+      "page": 4,
+      "text": "phương hiện có và pháp luật của mỗi nước. Việc xây dựng cơ chế cụ thể cần được",
+      "bbox": [
+        0.1428571538414064,
+        0.8706923822325935,
+        0.9033512080009727,
+        0.8890985411872773
+      ],
+      "reading_order": 37,
+      "ocr_confidence": null
+    },
+    "p5_l2": {
+      "id": "p5_l2",
+      "page": 5,
+      "text": "trao đổi, thống nhất giữa các cơ quan có thẩm quyền của hai nước, việc giải quyết",
+      "bbox": [
+        0.1428571538414064,
+        0.07960095258336736,
+        0.9033510029613867,
+        0.09800712966012841
+      ],
+      "reading_order": 1,
+      "ocr_confidence": null
+    },
+    "p5_l3": {
+      "id": "p5_l3",
+      "page": 5,
+      "text": "thủ tục nhập khẩu tại Hoa Kỳ thực hiện theo pháp luật Hoa Kỳ.",
+      "bbox": [
+        0.1428571538414064,
+        0.09979097633633648,
+        0.721481505326826,
+        0.11819715341309754
+      ],
+      "reading_order": 2,
+      "ocr_confidence": null
+    },
+    "p5_l4": {
+      "id": "p5_l4",
+      "page": 5,
+      "text": "2. Về kiến nghị đối với các bộ, cơ quan liên quan:",
+      "bbox": [
+        0.19047620085021716,
+        0.12900713560416976,
+        0.6600588217564224,
+        0.14741331268093083
+      ],
+      "reading_order": 3,
+      "ocr_confidence": null
+    },
+    "p5_l5": {
+      "id": "p5_l5",
+      "page": 5,
+      "text": "Giao các Bộ: Công Thương, Tài chính, Công an, Ngoại giao, Xây dựng theo",
+      "bbox": [
+        0.19047620085021716,
+        0.15869834700559493,
+        0.9031626741016754,
+        0.177104524082356
+      ],
+      "reading_order": 4,
+      "ocr_confidence": null
+    },
+    "p5_l6": {
+      "id": "p5_l6",
+      "page": 5,
+      "text": "chức năng, nhiệm vụ khẩn trương nghiên cứu, phối hợp chặt chẽ với Ủy ban",
+      "bbox": [
+        0.1428571538414064,
+        0.18126366767067809,
+        0.9031627766214684,
+        0.19966984474743912
+      ],
+      "reading_order": 5,
+      "ocr_confidence": null
+    },
+    "p5_l7": {
+      "id": "p5_l7",
+      "page": 5,
+      "text": "nhân dân thành phố Quảng Ninh, có văn bản hướng dẫn cụ thể, trả lời rõ các đề",
+      "bbox": [
+        0.1428571538414064,
+        0.2038289883357612,
+        0.9033276284485864,
+        0.22223516541252228
+      ],
+      "reading_order": 6,
+      "ocr_confidence": null
+    },
+    "p5_l8": {
+      "id": "p5_l8",
+      "page": 5,
+      "text": "xuất, kiến nghị của Ủy ban nhân dân thành phố Quảng Ninh (phụ lục kèm theo),",
+      "bbox": [
+        0.1428571538414064,
+        0.22639429087876708,
+        0.9033276284485864,
+        0.24480046795552812
+      ],
+      "reading_order": 7,
+      "ocr_confidence": null
+    },
+    "p5_l9": {
+      "id": "p5_l9",
+      "page": 5,
+      "text": "gửi văn bản trả lời địa phương trước ngày 30 tháng 10 năm 2026, báo cáo, đề xuất",
+      "bbox": [
+        0.1428571538414064,
+        0.2489596115438502,
+        0.9036567169840646,
+        0.2673657886206113
+      ],
+      "reading_order": 8,
+      "ocr_confidence": null
+    },
+    "p5_l10": {
+      "id": "p5_l10",
+      "page": 5,
+      "text": "phương án xử lý cụ thể Chính phủ, Thủ tướng Chính phủ đối với các nội dung vượt",
+      "bbox": [
+        0.1428571538414064,
+        0.27152493220893337,
+        0.9036564094246856,
+        0.2899311092856944
+      ],
+      "reading_order": 9,
+      "ocr_confidence": null
+    },
+    "p5_l11": {
+      "id": "p5_l11",
+      "page": 5,
+      "text": "thẩm quyền.",
+      "bbox": [
+        0.1428571538414064,
+        0.29409025287401647,
+        0.25573193288562257,
+        0.31249641182870025
+      ],
+      "reading_order": 10,
+      "ocr_confidence": null
+    },
+    "p5_l12": {
+      "id": "p5_l12",
+      "page": 5,
+      "text": "Văn phòng Chính phủ thông báo để Ủy ban nhân dân thành phố Quảng Ninh",
+      "bbox": [
+        0.19047620085021716,
+        0.32283136000825785,
+        0.9033510029613867,
+        0.34123751896294163
+      ],
+      "reading_order": 11,
+      "ocr_confidence": null
+    },
+    "p5_l13": {
+      "id": "p5_l13",
+      "page": 5,
+      "text": "và các Bộ, cơ quan liên quan biết, thực hiện./.",
+      "bbox": [
+        0.1428571538414064,
+        0.344209032217284,
+        0.5735450339719838,
+        0.3626151911719678
+      ],
+      "reading_order": 12,
+      "ocr_confidence": null
+    },
+    "p5_l14": {
+      "id": "p5_l14",
+      "page": 5,
+      "text": "Nơi nhận:",
+      "bbox": [
+        0.15192745156093562,
+        0.4007233100945479,
+        0.23835728844989457,
+        0.41650002812546394
+      ],
+      "reading_order": 13,
+      "ocr_confidence": null
+    },
+    "p5_l15": {
+      "id": "p5_l15",
+      "page": 5,
+      "text": "KT. BỘ TRƯỞNG, CHỦ NHIỆM",
+      "bbox": [
+        0.5611220442774785,
+        0.4007743418641441,
+        0.879380235045079,
+        0.41786581660109856
+      ],
+      "reading_order": 14,
+      "ocr_confidence": null
+    },
+    "p5_l16": {
+      "id": "p5_l16",
+      "page": 5,
+      "text": "- TTgCP, các PTTgCP (để b/c);",
+      "bbox": [
+        0.15192745156093562,
+        0.4170617762767221,
+        0.38694888691185164,
+        0.43152377384575413
+      ],
+      "reading_order": 15,
+      "ocr_confidence": null
+    },
+    "p5_l17": {
+      "id": "p5_l17",
+      "page": 5,
+      "text": "PHÓ CHỦ NHIỆM [da",
+      "bbox": [
+        0.6216831002477493,
+        0.4185285047227583,
+        0.8406534857652292,
+        0.43561997945971276
+      ],
+      "reading_order": 16,
+      "ocr_confidence": null
+    },
+    "p5_l18": {
+      "id": "p5_l18",
+      "page": 5,
+      "text": "- Các Bộ: CT, CA, TC, XD, NG,",
+      "bbox": [
+        0.15192745156093562,
+        0.4320843259399124,
+        0.3951894022419438,
+        0.44654632350894446
+      ],
+      "reading_order": 17,
+      "ocr_confidence": null
+    },
+    "p5_l19": {
+      "id": "p5_l19",
+      "page": 5,
+      "text": "VHTTDL, NNMT;",
+      "bbox": [
+        0.1611657151462947,
+        0.44710687560310275,
+        0.303822993836305,
+        0.4615688731721348
+      ],
+      "reading_order": 18,
+      "ocr_confidence": null
+    },
+    "p5_l20": {
+      "id": "p5_l20",
+      "page": 5,
+      "text": "- Thành ủy, HĐND, UBND TP Quảng Ninh;",
+      "bbox": [
+        0.15192745156093562,
+        0.4621294615104476,
+        0.4839691337508076,
+        0.47659145907947964
+      ],
+      "reading_order": 19,
+      "ocr_confidence": null
+    },
+    "p5_l21": {
+      "id": "p5_l21",
+      "page": 5,
+      "text": "- UBND thành phố Hải Phòng;",
+      "bbox": [
+        0.15192745156093562,
+        0.4771520111736379,
+        0.38133203249385345,
+        0.49161400874267
+      ],
+      "reading_order": 20,
+      "ocr_confidence": null
+    },
+    "p5_l22": {
+      "id": "p5_l22",
+      "page": 5,
+      "text": "- VPCP: BTCN, các PCN, Trợ lý, Thư ký TTg,",
+      "bbox": [
+        0.15192745156093562,
+        0.49217459708098277,
+        0.5017065957339054,
+        0.5066365946500149
+      ],
+      "reading_order": 21,
+      "ocr_confidence": null
+    },
+    "p5_l23": {
+      "id": "p5_l23",
+      "page": 5,
+      "text": "Cục TTTT, các Vụ: KTTH, CN, NN, NC;",
+      "bbox": [
+        0.1611657151462947,
+        0.5071971467441732,
+        0.4716083735706434,
+        0.5216591443132051
+      ],
+      "reading_order": 22,
+      "ocr_confidence": null
+    },
+    "p5_l24": {
+      "id": "p5_l24",
+      "page": 5,
+      "text": "- Lưu: Văn thư, QHĐP (2b) TĐT",
+      "bbox": [
+        0.15192745156093562,
+        0.522219732651518,
+        0.3851969261695509,
+        0.5376152346649532
+      ],
+      "reading_order": 23,
+      "ocr_confidence": null
+    },
+    "p5_l25": {
+      "id": "p5_l25",
+      "page": 5,
+      "text": "Mai Thị Thu Vân",
+      "bbox": [
+        0.6317091259223963,
+        0.5325332605357408,
+        0.808781466143761,
+        0.5509394194904246
+      ],
+      "reading_order": 24,
+      "ocr_confidence": null
+    }
+  }
+}

@@ -53,7 +53,11 @@ python -m src.main --schema schema.json --doc document.pdf --modules-output-dir 
 
 `document_id` lấy từ tên file tài liệu bỏ phần mở rộng. M2 mặc định lấy tối đa 5 ứng viên mỗi field. Hãy dùng đường dẫn đầu ra mới cho mỗi lần chạy vì chương trình giữ các file đã tồn tại.
 
-Hiện đã có khung điều phối và ghi JSON. Các bước xử lý trong M1–M4 vẫn còn TODO, nên lệnh chưa chạy hết pipeline trên tài liệu thật.
+### Pilot S5
+
+Mở [notebooks/pilot_s5.ipynb](notebooks/pilot_s5.ipynb) và chọn **Run All**. Dùng kernel Python đã cài các phụ thuộc của dự án và VietOCR. Pipeline Qwen yêu cầu PyTorch có CUDA. Đặt `GEMINI_API_KEY` trong môi trường hoặc trong `.env` ở gốc dự án.
+
+Notebook mặc định đọc dataset từ `../dataset/main` và lưu kết quả vào `../results/pilot_s5`. Có thể đổi hai đường dẫn trong ô cấu hình. Mỗi cặp tài liệu và pipeline lưu đầu ra của cả bốn module cùng JSON cuối. Notebook giữ các lượt thành công, tự thử lại các lượt lỗi và hiển thị bảng tổng hợp khi đủ 90 lượt.
 
 ## 3. Các yêu cầu trong video
 

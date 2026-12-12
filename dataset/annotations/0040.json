@@ -1,0 +1,37 @@
+{
+  "document_id": "0040",
+  "fields": {
+    "document_number": {
+      "value": "2008/QĐ-TTg",
+      "evidence": [
+        "Số: 2008 /QĐ-TTg"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 20 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 20 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Phạm Gia Túc",
+      "evidence": [
+        "Phạm Gia Túc"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "63/2025/QH15",
+      "evidence": [
+        "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15 ngày 18 tháng 02 năm 2025;"
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

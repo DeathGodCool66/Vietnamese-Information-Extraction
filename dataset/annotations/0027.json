@@ -1,0 +1,33 @@
+{
+  "document_id": "0027",
+  "fields": {
+    "document_number": {
+      "value": "545/TB-VPCP",
+      "evidence": [
+        "Số: 545/TB-VPCP"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 22 tháng 10 năm 2026",
+      "evidence": [
+        "Hà Nội, ngày 22 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Nguyễn Danh Huy",
+      "evidence": [
+        "Nguyễn Danh Huy"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "21/CT-TTg",
+      "evidence": [
+        "Các bộ, ngành, địa phương tiếp tục quán triệt, thực hiện nghiêm Chỉ thị số 21/CT-TTg ngày 12 tháng 8 năm 2025 của Thủ tướng Chính phủ"
+      ]
+    },
+    "article_count": {
+      "value": 0,
+      "evidence": []
+    }
+  }
+}

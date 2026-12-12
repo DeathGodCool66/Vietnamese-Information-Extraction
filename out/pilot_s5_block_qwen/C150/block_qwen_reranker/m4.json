@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "document_id": "0050",
+    "schema_id": "S5",
+    "status": "ok",
+    "fields": [
+      {
+        "field_id": "document_number",
+        "value": "416/2026/NĐ-CP",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "issue_date",
+        "value": "ngày 19 tháng 11 năm 2026",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "signer_name",
+        "value": "Nguyễn Văn Thắng",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "first_referenced_document_number",
+        "value": "63/2025/QH15",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "article_count",
+        "value": 33,
+        "status": "ok",
+        "messages": []
+      }
+    ]
+  },
+  "final": {
+    "document_number": "416/2026/NĐ-CP",
+    "issue_date": "ngày 19 tháng 11 năm 2026",
+    "signer_name": "Nguyễn Văn Thắng",
+    "first_referenced_document_number": "63/2025/QH15",
+    "article_count": 33
+  }
+}

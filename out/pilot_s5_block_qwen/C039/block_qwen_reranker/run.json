@@ -1,0 +1,22 @@
+{
+  "case_id": "C039",
+  "schema_id": "S5",
+  "document": "C:\\Users\\nhatvippro\\Desktop\\Semister 261\\VNIEv2\\dataset\\documents\\0013.pdf",
+  "pdf_type": "digital",
+  "variant": "block_qwen_reranker",
+  "status": "ok",
+  "artifacts": [
+    "m1.json",
+    "m2.json",
+    "m3.json",
+    "m4.json",
+    "final.json"
+  ],
+  "failed_stage": null,
+  "error": null,
+  "shared_m1_seconds": 0.104,
+  "m1_reused_from": null,
+  "m2_seconds": 1.125839,
+  "m3_prompt_tokens": 1467,
+  "variant_seconds_excluding_m1": 3.975
+}

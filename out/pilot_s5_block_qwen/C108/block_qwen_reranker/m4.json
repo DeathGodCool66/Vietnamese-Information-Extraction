@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "document_id": "0036",
+    "schema_id": "S5",
+    "status": "ok",
+    "fields": [
+      {
+        "field_id": "document_number",
+        "value": "325/NQ-CP",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "issue_date",
+        "value": null,
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "signer_name",
+        "value": "Phan Văn Giang",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "first_referenced_document_number",
+        "value": "191/2026/NĐ-CP",
+        "status": "ok",
+        "messages": []
+      },
+      {
+        "field_id": "article_count",
+        "value": 4,
+        "status": "ok",
+        "messages": []
+      }
+    ]
+  },
+  "final": {
+    "document_number": "325/NQ-CP",
+    "issue_date": null,
+    "signer_name": "Phan Văn Giang",
+    "first_referenced_document_number": "191/2026/NĐ-CP",
+    "article_count": 4
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "document_id": "0037",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "C\nTHỦ TƯỚNG CHÍNH PHỦ\nSố: 1901/QĐ-TTg",
+      "line_ids": [
+        "p1_l1",
+        "p1_l7",
+        "p1_l10"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 01 tháng 10 năm 2026",
+      "line_ids": [
+        "p1_l8",
+        "p1_l9",
+        "p1_l11"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "QUYẾT ĐỊNH\nVề việc kéo dài thời hạn giữ chức Phó Tư lệnh Cảnh sát biển Việt Nam",
+      "line_ids": [
+        "p1_l12",
+        "p1_l13"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "THỦ TƯỚNG CHÍNH PHỦ",
+      "line_ids": [
+        "p1_l14"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;\nCăn cứ Luật Sĩ quan Quân đội nhân dân Việt Nam năm 1999, đã được sửa nhiều\nđổi, bổ sung một số điều năm 2008, năm 2024 và năm 2025;",
+      "line_ids": [
+        "p1_l15",
+        "p1_l16",
+        "p1_l17"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Theo đề nghị của Bộ trưởng Bộ Nội vụ tại Tờ trình số 662/TTr-BNV ngày\n19 tháng 9 năm 2026; ý kiến của Bộ trưởng Bộ Quốc phòng tại Tờ trình số tháng\n6848/TTr-BQP ngày 15 tháng 9 năm 2026;",
+      "line_ids": [
+        "p1_l18",
+        "p1_l19",
+        "p1_l20"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "QUYẾT ĐỊNH:",
+      "line_ids": [
+        "p1_l21"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Điều 1. Kéo dài thời hạn giữ chức vụ đến hết tuổi phục vụ tại ngũ đối với thi thi thi chiến điện điều nghiệp thiện những vụ tại n\nThiếu tướng Đàm Xuân Tuấn, Phó Tư lệnh Cảnh sát biển Việt Nam",
+      "line_ids": [
+        "p1_l22",
+        "p1_l23"
+      ],
+      "reading_order": 8
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký.",
+      "line_ids": [
+        "p1_l24"
+      ],
+      "reading_order": 9
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "Điều 3. Bộ trưởng Bộ Nội vụ, Bộ trưởng Bộ Quốc phòng và Thiếu tướng\nĐàm Xuân Tuấn chịu trách nhiệm thi hành Quyết định này.",
+      "line_ids": [
+        "p1_l25",
+        "p1_l26"
+      ],
+      "reading_order": 10
+    },
+    "p1_b11": {
+      "id": "p1_b11",
+      "text": "THỦ TƯỚNG\nVis\nLê Minh Hưng",
+      "line_ids": [
+        "p1_l27",
+        "p1_l32",
+        "p1_l39"
+      ],
+      "reading_order": 11
+    },
+    "p1_b12": {
+      "id": "p1_b12",
+      "text": "Nơi nhận:\n- Như Điều 2;\n- Ban Bí thư (để b/c);\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các Phó Bí thư ĐUCP;\n- Quân ủy Trung ương;\n- Ban Tổ chức Trung ương;\n- Các Bộ: Quốc phòng, Nội vụ;\n- Ban Tổ chức ĐUCP;\nVPCP: BTCN, Cục TTCP;",
+      "line_ids": [
+        "p1_l28",
+        "p1_l29",
+        "p1_l30",
+        "p1_l31",
+        "p1_l33",
+        "p1_l34",
+        "p1_l35",
+        "p1_l36",
+        "p1_l37",
+        "p1_l38"
+      ],
+      "reading_order": 12
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "C\nTHỦ TƯỚNG CHÍNH PHỦ\nSố: 1901/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 2,
+          "score": 0.079762,
+          "unit_text": "QUYẾT ĐỊNH:"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.070513,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kéo dài thời hạn giữ chức Phó Tư lệnh Cảnh sát biển Việt Nam"
+        },
+        {
+          "unit_id": "p1_b9",
+          "rank": 4,
+          "score": 0.069744,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký."
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 5,
+          "score": 0.067647,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 01 tháng 10 năm 2026"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.083636,
+          "unit_text": "C\nTHỦ TƯỚNG CHÍNH PHỦ\nSố: 1901/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 2,
+          "score": 0.08141,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 01 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p1_b6",
+          "rank": 3,
+          "score": 0.075,
+          "unit_text": "Theo đề nghị của Bộ trưởng Bộ Nội vụ tại Tờ trình số 662/TTr-BNV ngày\n19 tháng 9 năm 2026; ý kiến của Bộ trưởng Bộ Quốc phòng tại Tờ trình số tháng\n6848/TTr-BQP ngày 15 tháng 9 năm 2026;"
+        },
+        {
+          "unit_id": "p1_b9",
+          "rank": 4,
+          "score": 0.073939,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký."
+        },
+        {
+          "unit_id": "p1_b12",
+          "rank": 5,
+          "score": 0.070513,
+          "unit_text": "Nơi nhận:\n- Như Điều 2;\n- Ban Bí thư (để b/c);\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các Phó Bí thư ĐUCP;\n- Quân ủy Trung ương;\n- Ban Tổ chức Trung ương;\n- Các Bộ: Quốc phòng, Nội vụ;\n- Ban Tổ chức ĐUCP;\nVPCP: BTCN, Cục TTCP;"
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.079426,
+          "unit_text": "C\nTHỦ TƯỚNG CHÍNH PHỦ\nSố: 1901/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 2,
+          "score": 0.075,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kéo dài thời hạn giữ chức Phó Tư lệnh Cảnh sát biển Việt Nam"
+        },
+        {
+          "unit_id": "p1_b9",
+          "rank": 3,
+          "score": 0.071023,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký."
+        },
+        {
+          "unit_id": "p1_b11",
+          "rank": 4,
+          "score": 0.069744,
+          "unit_text": "THỦ TƯỚNG\nVis\nLê Minh Hưng"
+        },
+        {
+          "unit_id": "p1_b10",
+          "rank": 5,
+          "score": 0.068846,
+          "unit_text": "Điều 3. Bộ trưởng Bộ Nội vụ, Bộ trưởng Bộ Quốc phòng và Thiếu tướng\nĐàm Xuân Tuấn chịu trách nhiệm thi hành Quyết định này."
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.090909,
+          "unit_text": "C\nTHỦ TƯỚNG CHÍNH PHỦ\nSố: 1901/QĐ-TTg"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 2,
+          "score": 0.07598,
+          "unit_text": "QUYẾT ĐỊNH\nVề việc kéo dài thời hạn giữ chức Phó Tư lệnh Cảnh sát biển Việt Nam"
+        },
+        {
+          "unit_id": "p1_b7",
+          "rank": 3,
+          "score": 0.070513,
+          "unit_text": "QUYẾT ĐỊNH:"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 4,
+          "score": 0.07,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 01 tháng 10 năm 2026"
+        },
+        {
+          "unit_id": "p1_b9",
+          "rank": 5,
+          "score": 0.069744,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký."
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [
+        {
+          "unit_id": "p1_b8",
+          "rank": 1,
+          "score": 1.0,
+          "unit_text": "Điều 1. Kéo dài thời hạn giữ chức vụ đến hết tuổi phục vụ tại ngũ đối với thi thi thi chiến điện điều nghiệp thiện những vụ tại n\nThiếu tướng Đàm Xuân Tuấn, Phó Tư lệnh Cảnh sát biển Việt Nam"
+        },
+        {
+          "unit_id": "p1_b9",
+          "rank": 2,
+          "score": 1.0,
+          "unit_text": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký."
+        },
+        {
+          "unit_id": "p1_b10",
+          "rank": 3,
+          "score": 1.0,
+          "unit_text": "Điều 3. Bộ trưởng Bộ Nội vụ, Bộ trưởng Bộ Quốc phòng và Thiếu tướng\nĐàm Xuân Tuấn chịu trách nhiệm thi hành Quyết định này."
+        },
+        {
+          "unit_id": "p1_b11",
+          "rank": 4,
+          "score": 1.0,
+          "unit_text": "THỦ TƯỚNG\nVis\nLê Minh Hưng"
+        },
+        {
+          "unit_id": "p1_b12",
+          "rank": 5,
+          "score": 1.0,
+          "unit_text": "Nơi nhận:\n- Như Điều 2;\n- Ban Bí thư (để b/c);\n- Thủ tướng, các Phó Thủ tướng Chính phủ;\n- Các Phó Bí thư ĐUCP;\n- Quân ủy Trung ương;\n- Ban Tổ chức Trung ương;\n- Các Bộ: Quốc phòng, Nội vụ;\n- Ban Tổ chức ĐUCP;\nVPCP: BTCN, Cục TTCP;"
+        }
+      ],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

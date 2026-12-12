@@ -1,0 +1,37 @@
+{
+  "document_id": "0001",
+  "fields": {
+    "document_number": {
+      "value": "132/2026/QĐ-UBND",
+      "evidence": [
+        "Số: 132 /2026/QĐ-UBND"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 19 tháng 10 năm 2026",
+      "evidence": [
+        "Ninh Bình, ngày 19 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Nguyễn Thanh Bình",
+      "evidence": [
+        "Nguyễn Thanh Bình"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "74/2025/QĐ-UBND",
+      "evidence": [
+        "Bãi bỏ Quyết định số 74/2025/QĐ-UBND ngày 19 tháng 8 năm 2025"
+      ]
+    },
+    "article_count": {
+      "value": 3,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3."
+      ]
+    }
+  }
+}

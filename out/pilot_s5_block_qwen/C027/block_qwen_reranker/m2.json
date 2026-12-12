@@ -1,0 +1,1386 @@
+{
+  "document_id": "0009",
+  "schema_id": "S5",
+  "retrieval_units": {
+    "p1_b1": {
+      "id": "p1_b1",
+      "text": "VIỆN KIẾM SÁT NHÂN DÂN\nTỐI CAO\nSố 15/2026/TT VKSTC",
+      "line_ids": [
+        "p1_l5",
+        "p1_l7",
+        "p1_l9"
+      ],
+      "reading_order": 1
+    },
+    "p1_b2": {
+      "id": "p1_b2",
+      "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 26 tháng 10năm 2026",
+      "line_ids": [
+        "p1_l6",
+        "p1_l8",
+        "p1_l10"
+      ],
+      "reading_order": 2
+    },
+    "p1_b3": {
+      "id": "p1_b3",
+      "text": "THÔNG TƯ\nHướng dẫn một số điều của Luật Giám định tư pháp\ntrong ngành Kiểm sát nhân dân\nCăn cử Luật Tổ chức Viện kiểm sát nhân dân số 63/2014/QH13 đã được sửa\nđói, bổ sung một số điều theo Luật số 82/2025/QH15;\nCăn cứ Luật Giám định tư pháp số 105/2025/QH15;\nCăn cứ Nghị đinh số 177/2026/NĐ-CP ngày 19 tháng 5 năm 2026 của Chính Thuy\nphủ quy định chi tiết một số điều và biện pháp thi hành Luật Giám định tư pháp (sau\nđây goi tắt là Nghị định số 177/2026/NĐ-CP);\nViện trưởng Viên kiểm sát nhân dân tôi cao ban hành Thông tư hướng dẫn một",
+      "line_ids": [
+        "p1_l11",
+        "p1_l12",
+        "p1_l13",
+        "p1_l14",
+        "p1_l15",
+        "p1_l16",
+        "p1_l17",
+        "p1_l18",
+        "p1_l19",
+        "p1_l21"
+      ],
+      "reading_order": 3
+    },
+    "p1_b4": {
+      "id": "p1_b4",
+      "text": "Theo đề nghị của Chánh Văn phòng Viện kiểm sát nhân dân tối cao;\nsố điều của Luật Giám định tư pháp trong ngành Kiêm sát nhân dân",
+      "line_ids": [
+        "p1_l20",
+        "p1_l22"
+      ],
+      "reading_order": 4
+    },
+    "p1_b5": {
+      "id": "p1_b5",
+      "text": "CHƯƠNG TH\nQUY ĐỊNH CHUNG",
+      "line_ids": [
+        "p1_l23",
+        "p1_l24"
+      ],
+      "reading_order": 5
+    },
+    "p1_b6": {
+      "id": "p1_b6",
+      "text": "Điều 1. Phạm vi điều chính",
+      "line_ids": [
+        "p1_l25"
+      ],
+      "reading_order": 6
+    },
+    "p1_b7": {
+      "id": "p1_b7",
+      "text": "Thông tr này hướng dẫn một số nội dung của Luật Giám định tư pháp, gồm: thu nhiều\ntrách nhiêm quản lý hoạt đông giám định tư pháp của Viên kiêm sát nhân dân tôi cao;\ntiêu chuân bồ nhiêm, việc bố nhiêm, bố nhiêm lại, miễn nhiệm giám định viên tư pháp;\ncáp lập, cấp lại, thu hôi thẻ giám định viên tư pháp, tổ chức, quyên hạn của tổ nhang\nchức giám định tư pháp công lập thuộc Viên kiêm sát nhân dân tôi cao, chi phí giám nhang\nđịnh tư pháp, chế độ, chính sách đôi với người giám định tư pháp. thu tri",
+      "line_ids": [
+        "p1_l26",
+        "p1_l27",
+        "p1_l28",
+        "p1_l29",
+        "p1_l30",
+        "p1_l31"
+      ],
+      "reading_order": 7
+    },
+    "p1_b8": {
+      "id": "p1_b8",
+      "text": "Điều 2. Đối tượng áp dụng",
+      "line_ids": [
+        "p1_l32"
+      ],
+      "reading_order": 8
+    },
+    "p1_b9": {
+      "id": "p1_b9",
+      "text": "Phòng Giám định kỹ thuật hình sự thuộc Viên kiêm sát nhân dân tôi cao (sau\nđây gọi tất là Phòng Giám định kỹ thuật hình sự), giám định viên tư pháp, người giúp thuy nha\nvà viếc cho giám đình viên và người tiếp nhận trưng cấu, yêu câu giám định kỹ thuật hinh thuy nha\nsự cua ngành Kiểm sát nhân dân",
+      "line_ids": [
+        "p1_l33",
+        "p1_l34",
+        "p1_l35",
+        "p1_l36"
+      ],
+      "reading_order": 9
+    },
+    "p1_b10": {
+      "id": "p1_b10",
+      "text": "2. Cơ quan, đơn vị, cá nhân có liên quan đên việc bổ nhiêm lai, miễn nhiều\nnhiêm, cấp thé, cập lại thẻ và thu hôi thẻ giám định viên tư pháp trong ngành Kiêm sát thuy\nnhân dân",
+      "line_ids": [
+        "p1_l37",
+        "p1_l38",
+        "p1_l39"
+      ],
+      "reading_order": 10
+    },
+    "p1_b11": {
+      "id": "p1_b11",
+      "text": "3 Người trưng câu giám định tư pháp, người yêu cầu giáp và các tri nhiều\ncác cơ quan, đơn vị, cá nhân khác có liền quan đến hoạt động giám định tư pháp trong lĩnh thuy\nvực kỹ thuật hình sự thuộc ngành Kiếm sát nhân dân",
+      "line_ids": [
+        "p1_l40",
+        "p1_l41",
+        "p1_l42"
+      ],
+      "reading_order": 11
+    },
+    "p1_b12": {
+      "id": "p1_b12",
+      "text": "Điều 3. Giải thích từ ngữ",
+      "line_ids": [
+        "p1_l43"
+      ],
+      "reading_order": 12
+    },
+    "p1_b13": {
+      "id": "p1_b13",
+      "text": "1. Người giúp việc cho giám định viên tư pháp\" là trợ lý, kỹ thuật viên và",
+      "line_ids": [
+        "p1_l44"
+      ],
+      "reading_order": 13
+    },
+    "p2_b1": {
+      "id": "p2_b1",
+      "text": "những người khác hỗ trơ giám định viên tư pháp được Trưởng phòng Phòng Giám dinh thuy nha\nkỹ thuật hình sự phân công tham gia trực tiếp vào quá trình thực hiện giám định thuy\n2 ?Người tiếp nhân trưng cầu, yêu câu giám định? là công chức của Phòng Giám\nđịnh kỹ thuật hình sự được giao làm đầu môi tiếp nhận hô sơ trưng cầu, yêu câu giám định thuy nha",
+      "line_ids": [
+        "p2_l2",
+        "p2_l3",
+        "p2_l4",
+        "p2_l5"
+      ],
+      "reading_order": 14
+    },
+    "p2_b2": {
+      "id": "p2_b2",
+      "text": "Điều 4. Tổ chức giám định tư pháp công lập thuộc Viện kiểm sát nhân dân thuy nha\ntối cao",
+      "line_ids": [
+        "p2_l6",
+        "p2_l7"
+      ],
+      "reading_order": 15
+    },
+    "p2_b3": {
+      "id": "p2_b3",
+      "text": "Phòng Giám định kỹ thuật hình sự là tổ chức giám định tư pháp công lập về kỹ thi thi thi thi thi thi thi thi thi thi thi thi thi\nthuật hình sự, có tr cách pháp nhân, có tài khoản, con dâu riêng theo quy định của pháp thu trinh\nluật thực hiện chức năng giám định kỹ thuật hình sự theo quy định của pháp luật thuy\n1.Cơ cấu tổ chức của Phòng Giám định kỹ thuật hình sự:\nVa Paòa Phòng Giám định kỹ thuật hình sự là đơn vị thuộc Văn phòng Viên kiêm sát thu thuy\nnhân dân tôi cao, chiu sư quản lý, chỉ đao của Chánh Văn piòm sát nhân dân thuy\nthi tối cao về tổ chức, cán bộ, hành chính, tài chính, tài sản, cơ sở vật chất và các điều kiên\nbảo đảm hoạt động theo quy định của pháp luật và quy định của Viện kiểm sát nhân dân thuy như\ntối cao",
+      "line_ids": [
+        "p2_l8",
+        "p2_l9",
+        "p2_l10",
+        "p2_l11",
+        "p2_l12",
+        "p2_l13",
+        "p2_l14",
+        "p2_l15",
+        "p2_l16"
+      ],
+      "reading_order": 16
+    },
+    "p2_b4": {
+      "id": "p2_b4",
+      "text": "bị Phòng Giám định kỹ thuật hình sự có Trưởng phòng, Phó Trường phòng nhang\nnguy giám đình viên tư pháp, người giún viếc cho giám đình viên tư pháp và công chức thu trinh\nkhác Việc bô tri, sắp xếp công chức và xác định biên chế của Phòng Giám định kỹ thuy\nthuật hình sự do Viện trưởng Viện kiêm sát nhân dân tôi cao quyết định trên cơ sở thái\nvà vi trí việc làm, yêu câu nhiêm vu và trong phạm vi tổng biên chế được cấp có thâm như nha\nquyền giao.",
+      "line_ids": [
+        "p2_l17",
+        "p2_l18",
+        "p2_l19",
+        "p2_l20",
+        "p2_l21",
+        "p2_l22"
+      ],
+      "reading_order": 17
+    },
+    "p2_b5": {
+      "id": "p2_b5",
+      "text": "Trưởng phòng, Phó Trưởng phòng phụ trách chuyên môn về giám định tư pháp thu trinh\nphải là giám định viên tư pháp.",
+      "line_ids": [
+        "p2_l23",
+        "p2_l24"
+      ],
+      "reading_order": 18
+    },
+    "p2_b6": {
+      "id": "p2_b6",
+      "text": "2.Phòng Giám định kỹ thuật hình sự có nhiệm vụ, quyền hạn:\na la a la ) Thực hiên nhiêm vu giám định kỹ thuật hình sự về âm thanh, kỹ thuật số và nghiệt\nđiện tư theo quy đinh cua puát\nbi bổ Tổ chức hoặc phôi hợp tổ chức, tham dự tấp huân, tham gia bôi dưỡng, nghiên thu nhiều\ncứu, trao đôi kinh nghiêm về nghiệp vụ giám định kỹ trung và ngoài nước;\nchiếp phôi hợp với tổ chức giám đình, tố chức chuyên môn, chuyên gia và cá nhân có năng thuy nha\nlà lực ở nước ngoài thực hiện hoạt động giám định kỹ theo yêu câu tương trợng thuy như\nthe tư pháp về hình sự hoặc theo quy định của pháp luật về hợp tác quốc tê, liên quan đến thu nha nha\nchuyên ngành âm thanh, kỹ thuật số và điện tử;\nQuản lý, sử dụng tài chính, cơ sở vật chất, phương bi kỹ thuật thu\nthiết bị máy móc theo quy định; đề xuất mua săm trang bị, phương tiên phục vụ công thuy\ntác giám định;",
+      "line_ids": [
+        "p2_l25",
+        "p2_l26",
+        "p2_l27",
+        "p2_l28",
+        "p2_l29",
+        "p2_l30",
+        "p2_l31",
+        "p2_l32",
+        "p2_l33",
+        "p2_l34",
+        "p2_l35",
+        "p2_l36"
+      ],
+      "reading_order": 19
+    },
+    "p2_b7": {
+      "id": "p2_b7",
+      "text": "di đề xuất người đủ điều kiên, không đủ điều kiên đề Viện trưởng Viên kiêm sát thuy\nnhân dân tối cao bố nhiêm, bô nhiệm lại, miền nhiệm, cập, cập lại thê giám\nđịnh viên tư pháp;",
+      "line_ids": [
+        "p2_l37",
+        "p2_l38",
+        "p2_l39"
+      ],
+      "reading_order": 20
+    },
+    "p2_b8": {
+      "id": "p2_b8",
+      "text": "dị Phối hợp với cơ quan, tổ chức, cá nhân có liên quan trong hoạt động chuyên thuy\nmôn giám dịnh tư pháp phục vụ hoạt động khời tổ, điều tra, truy tô, xét xử và giải quyết nhang thuy\nVụ việc theo quy dinh của pháp luật",
+      "line_ids": [
+        "p2_l40",
+        "p2_l41",
+        "p2_l42"
+      ],
+      "reading_order": 21
+    },
+    "p2_b9": {
+      "id": "p2_b9",
+      "text": "Be) Hướng dẫn nghiệp vu, giải đáp khó khăn, vướng mắc phát sinh trong hoạt thuy",
+      "line_ids": [
+        "p2_l43"
+      ],
+      "reading_order": 22
+    },
+    "p3_b1": {
+      "id": "p3_b1",
+      "text": "động giám định tư pháp đôi với các đơn vị trong Ngành, xây dựng, quản lý và khai thác thu người\ncơ sở dữ liệu chuyên ngành phục vu công tác giám định tư pháp;",
+      "line_ids": [
+        "p3_l2",
+        "p3_l3"
+      ],
+      "reading_order": 23
+    },
+    "p3_b2": {
+      "id": "p3_b2",
+      "text": "Trong) Thực hiện sơ kết, tông kết, đánh giá và xây dựng báo cáo về công tác giám nhang\nđịnh tư pháp theo chức năng, nhiêm vụ khi có yêu câu có thâm quyền;",
+      "line_ids": [
+        "p3_l4",
+        "p3_l5"
+      ],
+      "reading_order": 24
+    },
+    "p3_b3": {
+      "id": "p3_b3",
+      "text": "bi bị Trường hợp thuê cá nhân, tổ chức trong nước hoặc nước ngoài thực hiên giám thuy như\nvà đinh tư pháp, viếc quản lý, bảo quản và bảo mất thông tin, tài liêu, mâu vất và các thông nhang\ntin khác có liên quan đền vụ việc giám định phải thực hiên theo quy định của Luật Giám\nđịnh tư pháp và pháp luật có liên quan;",
+      "line_ids": [
+        "p3_l6",
+        "p3_l7",
+        "p3_l8",
+        "p3_l9"
+      ],
+      "reading_order": 25
+    },
+    "p3_b4": {
+      "id": "p3_b4",
+      "text": "1 Thực hiện các nhiệm vụ, quyền hạn khác do Chánh Văn phòng Viên kiểm sát thuy\nnhân dân tôi cao, Viện trưởng Viên kiểm sát nhân dân tôi cao phân công theo quy định\ncủa pháp luật và quy định của ngành Kiếm dân",
+      "line_ids": [
+        "p3_l10",
+        "p3_l11",
+        "p3_l12"
+      ],
+      "reading_order": 26
+    },
+    "p3_b5": {
+      "id": "p3_b5",
+      "text": "CHƯƠNG II\nQUẢN LÝ HOẠT ĐỘNG GIÁM ĐỊNH TƯ PHÁP",
+      "line_ids": [
+        "p3_l13",
+        "p3_l14"
+      ],
+      "reading_order": 27
+    },
+    "p3_b6": {
+      "id": "p3_b6",
+      "text": "Điều 5. Nội dung quản lý hoạt động giám định tư pháp của Viện kiếm sát thuy\nnhân dân tối cao",
+      "line_ids": [
+        "p3_l15",
+        "p3_l16"
+      ],
+      "reading_order": 28
+    },
+    "p3_b7": {
+      "id": "p3_b7",
+      "text": "Viện kiểm sát nhân dân tối cao thực hiện quản lý hoạt động giám định tư pháp thuy nha\nthuộc thum quyên, bao gồm: bồ nhiêm, bố nhiêm lại, cập, cập lại, thu hôi nhiều nhiều thu thu thu nhiên nhiên nhiên nhiên nhiên nh\nthẻ giám định viên tư pháp, lập, đăng tải, cập nhật danh sách giám định viên tư pháp;\nđiều kiên hoạt đông, đảo tạo, bôi dưỡng, quản lý, kiêm tra, giám sát hoạt động giám định thu trinh\nthe tư pháp, thông kê, đánh giá, sơ kết, tông kết, tôn vinh, khen thưởng tô chức, cá nhân có nha nha\nthành tích xuất sắc trong hoạt đông giám định tư pháp và thực hiện chế độ báo cáo theo thu thuy\nquy định của pháp luật.",
+      "line_ids": [
+        "p3_l17",
+        "p3_l18",
+        "p3_l19",
+        "p3_l20",
+        "p3_l21",
+        "p3_l22",
+        "p3_l23"
+      ],
+      "reading_order": 29
+    },
+    "p3_b8": {
+      "id": "p3_b8",
+      "text": "Điều 6. Trách nhiệm của các đơn vị thuộc Viện kiếm sát nhân dân tối cao\ntrong quản lý hoạt động giám định tư pháp",
+      "line_ids": [
+        "p3_l24",
+        "p3_l25"
+      ],
+      "reading_order": 30
+    },
+    "p3_b9": {
+      "id": "p3_b9",
+      "text": "Văn phòng thực hiện nội dung quản lý hoạt động giám định tư pháp\nVia Na) Quản lý, chỉ đạo Phòng Giám định kỹ thuật hình sự về công tác hành chính thuy\ntheo chức năng, nhiệm vụ, quyên hạn được giao;",
+      "line_ids": [
+        "p3_l26",
+        "p3_l27",
+        "p3_l28"
+      ],
+      "reading_order": 31
+    },
+    "p3_b10": {
+      "id": "p3_b10",
+      "text": "bi bi Chủ trì, phối hợp với các cơ quan, đơn vị chuyên môn hoặc có liên quan tổ tháng\nchức tuyên truyền, phố biên pháp luật về giám định tư pháp;",
+      "line_ids": [
+        "p3_l29",
+        "p3_l30"
+      ],
+      "reading_order": 32
+    },
+    "p3_b11": {
+      "id": "p3_b11",
+      "text": "Chic c) Rà soát, lựa chọn công chức đủ tiêu chuẩn bổ nhiệm lại giám định thuy\nviên tư pháp, đề xuất hồ sơ đề nghị bố nhiêm, bồ nhiệm lại, miễn nhiêm, cấp, cấp lại\nthu hồi thẻ giám định viên tư pháp;",
+      "line_ids": [
+        "p3_l31",
+        "p3_l32",
+        "p3_l33"
+      ],
+      "reading_order": 33
+    },
+    "p3_b12": {
+      "id": "p3_b12",
+      "text": "di thực hiên sơ kết, tổng kết, đánh giá và báo cáo về hoạt định tung\npháp trong lĩnh vực kỹ thuật hình sự;",
+      "line_ids": [
+        "p3_l34",
+        "p3_l35"
+      ],
+      "reading_order": 34
+    },
+    "p3_b13": {
+      "id": "p3_b13",
+      "text": "đị Đề xuất, thực hiên chế độ thi đua khen thưởng, kỷ luật đôi với cá nhân, tổ\nchức giám định tư pháp theo quy định của pháp luật;",
+      "line_ids": [
+        "p3_l36",
+        "p3_l37"
+      ],
+      "reading_order": 35
+    },
+    "p3_b14": {
+      "id": "p3_b14",
+      "text": "Te 1) Chủ trì, phối hợp với Cục Tài chính lập dự toán, bảo đảm thanh toán, quyết nhang\ntoán kinh phí phục vụ hoạt động giám định tư pháp theo quy định của pháp luật;",
+      "line_ids": [
+        "p3_l38",
+        "p3_l39"
+      ],
+      "reading_order": 36
+    },
+    "p3_b15": {
+      "id": "p3_b15",
+      "text": "Ngo gảo đảm cơ sở vật chất, phương tiện, trang thiết bị và các điều kiện cân thiết thuy\nkhác phục vụ hoạt động giám định tư pháp theo quy định",
+      "line_ids": [
+        "p3_l40",
+        "p3_l41"
+      ],
+      "reading_order": 37
+    },
+    "p4_b1": {
+      "id": "p4_b1",
+      "text": "2 Vụ Tổ chức cán bộ thực hiên nội dung quản lý hoạt định tư pháp thuy nha\na) Tham mưu về cơ cấu tổ chức, biên chế, nhân sự của Phòng Giám định\nkỹ thuật hình sự",
+      "line_ids": [
+        "p4_l2",
+        "p4_l3",
+        "p4_l4"
+      ],
+      "reading_order": 38
+    },
+    "p4_b2": {
+      "id": "p4_b2",
+      "text": "bi bi Tiếp nhân, thẩm định hồ sơ và tham mưu việc bổ nhiêm lại, miễn\nnhiêm giám định viên tư pháp, thực hiện việc cấp, cấp lại, thu hôi thẻ giám định viên nhang\ntư pháp theo quy định của pháp luật và Thông tư này;",
+      "line_ids": [
+        "p4_l5",
+        "p4_l6",
+        "p4_l7"
+      ],
+      "reading_order": 39
+    },
+    "p4_b3": {
+      "id": "p4_b3",
+      "text": "ca ch min cường tác đảo tạo, bồi dưỡng chuyên môn, nghiệp vụ đối với người nhiều hai\ngiám định tư pháp;",
+      "line_ids": [
+        "p4_l8",
+        "p4_l9"
+      ],
+      "reading_order": 40
+    },
+    "p4_b4": {
+      "id": "p4_b4",
+      "text": "19 du ngu nhi thu tru thu hồ sơ, dữ liêu về công tác bổ nhiêm lại, miễn\nnhiệm, cấp, cấp lại, thu hồi thẻ giám đưng tư pháp;\nđ) Chủ tri, phối hợp với Văn phòng tham mưu quy định về chức danh, ngạch thu tri\nbậc đối với giám định viên tư pháp trong ngành Kiểm sát nhân dân. thuy",
+      "line_ids": [
+        "p4_l10",
+        "p4_l11",
+        "p4_l12",
+        "p4_l13"
+      ],
+      "reading_order": 41
+    },
+    "p4_b5": {
+      "id": "p4_b5",
+      "text": "3. Cuc Tài chính thực hiên nội dung quản lý hoạt định tư pháp: thu thu thu\nChủ tri, phối hợp với Văn phòng trong việc bảo đảm kinh phí, thanh toán, quyết toán nha nha\nchi phí giám định tư pháp, kinh phí đôi với việc đâu tu, mua săm, sửa chữa, nâng cập cơ sở thu nha\nvật chất, trang thiết bị phục vụ hoạt động giám định tư pháp theo quy định của pháp luật thu trinh thu tri\nCHƯƠNG HI",
+      "line_ids": [
+        "p4_l14",
+        "p4_l15",
+        "p4_l16",
+        "p4_l17",
+        "p4_l18"
+      ],
+      "reading_order": 42
+    },
+    "p4_b6": {
+      "id": "p4_b6",
+      "text": "BỎ NHIỆM, BỒ NHIỆM LẠI, MIỄN NHIỆM, CẤP LAI\nVÀ THU HỒI THẾ GIÁM ĐỊNH VIÊN TƯ PHÁP",
+      "line_ids": [
+        "p4_l19",
+        "p4_l20"
+      ],
+      "reading_order": 43
+    },
+    "p4_b7": {
+      "id": "p4_b7",
+      "text": "Điều 7. Tiêu chuẩn bổ nhiệm giám tư pháp",
+      "line_ids": [
+        "p4_l21"
+      ],
+      "reading_order": 44
+    },
+    "p4_b8": {
+      "id": "p4_b8",
+      "text": "Người có đủ tiêu chuân quy định tại khoản 1 Điều 10 của Luật Giám định\ntư pháp, điểm g, điêm k khoản 1, khoản 3 và khoản 3 Điêu 3 của Thông tư số\n66/1026/TT-BCA ngày 22/5/2026 của Bộ trưởng Bộ Công an quy định về giám\nđịnh viên tư pháp trong lĩnh vực kỹ thuật hình sự, bồ nhiêm, miền nhiêm giám định thuy\nviên tư pháp và công nhận, hủy bỏ công nhận tô chức, người giám định tư pháp thuy nha\ntheo vụ việc trong Công an nhân dân thi có thể được bố nhiệm làm giám định viên\ntư pháp trong ngành Kiếm sát nhân dân.",
+      "line_ids": [
+        "p4_l22",
+        "p4_l23",
+        "p4_l24",
+        "p4_l25",
+        "p4_l26",
+        "p4_l27",
+        "p4_l28"
+      ],
+      "reading_order": 45
+    },
+    "p4_b9": {
+      "id": "p4_b9",
+      "text": "Điều 8. Bổ nhiệm và cấp thẻ giám đưng pháp thuy",
+      "line_ids": [
+        "p4_l29"
+      ],
+      "reading_order": 46
+    },
+    "p4_b10": {
+      "id": "p4_b10",
+      "text": "Phòng Giám đình kỹ thuật hình sự có trách nhiệm rà soát, lựa chọn công chức thu\nthuộc Phòng có đủ tiêu chuẩn theo Điêu 7 của Thông tư này để đê nghị bố nhiệm giám định thuy nha\nviên tư pháp, lập hô sơ đề nghị bô nhiêm và cấp thẻ giám định viên tư pháp theo quy đình\nSau khi có quyết định bổ nhiệm và cấp thẻ giám định viên tư pháp, Phòng có trách thu nha\nnhiêm báo cáo, đề xuất lãnh đạo Văn phòng cập nhật thông tin của giám định viên tư pháp thuy như\ntrên Cổng thông tin điên tử của Viên kiểm sát nhân dân tối cao; đông thời, tham mưu lãnh thuy\nđạo Văn phòng có văn bản đề nghi cập nhật thông tin vào danh sách chung về giám định thuy nha\nviên tư pháp trong ngành Kiểm sát nhân dân trên Công thông tin điện tử của Bộ Tư pháp. thi thi thu thi thi thi thi thi thiệp thiệ",
+      "line_ids": [
+        "p4_l30",
+        "p4_l31",
+        "p4_l32",
+        "p4_l33",
+        "p4_l34",
+        "p4_l35",
+        "p4_l36",
+        "p4_l37"
+      ],
+      "reading_order": 47
+    },
+    "p4_b11": {
+      "id": "p4_b11",
+      "text": "2. Hồ sơ đê nghị bổ nhiệm và cấp thẻ giám đưng gồm\na) Tờ trình đề nghi bố nhiệm và cấp thẻ giám định viên tư pháp của Văn phòng;\nb) Đơn đề nghị bố nhiệm và cấp thẻ giám định viên tư pháp;\nc) Sơ yếu lý lịch theo mẫu quy định có dán ảnh màu cỡ 04 cm x 06 cm được",
+      "line_ids": [
+        "p4_l38",
+        "p4_l39",
+        "p4_l40",
+        "p4_l41"
+      ],
+      "reading_order": 48
+    },
+    "p5_b1": {
+      "id": "p5_b1",
+      "text": "Văn phòng xác nhân;\ndi dà da vàn sao văn bằng, chứng chỉ và tài liệu chứng minh người được đề nghi tri hiện\nđáp ứng các tiêu chuẩn bố nhiệm giám định viên tư pháp theo quy định tại Điều 7 của nghiệp\nThông tư này;\nđ) Bàn tự nhận xét, đánh giá của người được để nghị bố nhiệm trong 03 năm, 1990\ncó nhận xét của Văn phòng\ne) Bản nhận xét, đánh giá của cấp ủy, lãnh đạo Văn phòng;\ngi 22 ảnh màu kiểu chân dung, cỡ 02 cm x 03 cm, ảnh trung thực, rõ nét, phông\nhành màu xanh nước biến, mặc trang phục thường dùng xuân hè, đeo bộ phù hiệu, bộ cập thu trinh\nhiệu, biển tên theo quy định và kũng đội mũ kếpi",
+      "line_ids": [
+        "p5_l2",
+        "p5_l3",
+        "p5_l4",
+        "p5_l5",
+        "p5_l6",
+        "p5_l7",
+        "p5_l8",
+        "p5_l9",
+        "p5_l10",
+        "p5_l11"
+      ],
+      "reading_order": 49
+    },
+    "p5_b2": {
+      "id": "p5_b2",
+      "text": "3. Văn phòng có trách nhiệm tiếp nhận hồ sơ do Phòng Giám định kỹ thuật hình sự thu triện thi thi thuật hiện kháng thuật hiện khá\nđã đề xuất, kiểm tra, hoàn thiên hồ sơ theo quy định tại khoản 2 Điều này và chuyền hồ sơ đên thuy nhiều\nVụ Tổ chức cán bộ để thẩm định, trình cấp có thẩm qéy nem xét, quyết định",
+      "line_ids": [
+        "p5_l12",
+        "p5_l13",
+        "p5_l14"
+      ],
+      "reading_order": 50
+    },
+    "p5_b3": {
+      "id": "p5_b3",
+      "text": "4. Vụ Tổ chức cán bộ có trách nhiêm tiếp nhận, kiêm định hồ sơ;\ntrường hợp hô sơ đây đủ, người được đề nghi bào đảm tiêu chuẩn thì trình Viên trưởng nhưng\nViện kiểm sát nhân dân tối cao xem xét, quyết định, trường hợp hồ sơ chưa đây đủ thu tri\nhoặc thông tin, tài liệu chưa rõ thì yêu câu Văn phòng bố sung, làm rõ, trường hợp thuyên\nngười được đề nghi không đù tiêu chuân hoắc hô sơ không đủ căn cứ bố nhiêm thiến thiến\nthông báo bằng văn bản cho Văn phòng, nêu rõ lý do.",
+      "line_ids": [
+        "p5_l15",
+        "p5_l16",
+        "p5_l17",
+        "p5_l18",
+        "p5_l19",
+        "p5_l20"
+      ],
+      "reading_order": 51
+    },
+    "p5_b4": {
+      "id": "p5_b4",
+      "text": "5. Viện trưởng Viện kiểm sát nhân dân tối cao xem xét, quyết định việc bồ\nnhiệm và cấp thẻ giám định viên tư pháp theo thấm quyền",
+      "line_ids": [
+        "p5_l21",
+        "p5_l22"
+      ],
+      "reading_order": 52
+    },
+    "p5_b5": {
+      "id": "p5_b5",
+      "text": "6. Trường hợp một người được đề nghị bổ nhiêm giám định viên tư pháp từ hai the nhiều\nchuyên ngành kỹ thuật hình sự trở lên trong cùng một đợt, hô sơ đề nghị bô nhiêm phải thi thi thi thi thiên hiệm phải biện thu th\nthế hiện rõ từng chuyên ngành dê nghi bố nhiêm và tài liệu chứng minh người được đên thu thu thuy\nnghi đáp ứng tiêu chuân bô nhiệm đôi với từng chuyên ngành việc xem xét, thầm đinh thuy nha\nquyết định bô nhiệm và cập thẻ giám định viên tư pháp thực hiện theo quy định tại Điều thu trinh\nnày và quy định khác của pháp luật có liên quan",
+      "line_ids": [
+        "p5_l23",
+        "p5_l24",
+        "p5_l25",
+        "p5_l26",
+        "p5_l27",
+        "p5_l28"
+      ],
+      "reading_order": 53
+    },
+    "p5_b6": {
+      "id": "p5_b6",
+      "text": "7 Trường hợp giám định viên tư pháp đã được bồ nhiệm ở một chuyên ngành thuy\nkỹ thuật hình sự, có nhu câu hoặc được đề nghị bô nhiêm thêm chuyên ngành kỹ thuật thu trinh\nthình sự khác thì Phòng Giám định kỹ thuật hình sự có trách nhiêm rà soát tiêu chuân thuy nha\nchi của người được đề nghị đôi với chuyên ngành bố sung và lập hô sơ đề nghị bố nhiệm như như nha\ntheo quy đinh tai khoản 2 Điều nay, Trình tư, thủ tực thâm đình, quyết định bô nhiêm nhang\nvà cập thẻ giám định viên tư pháp thực hiện theo quy định tại Điều này và quy định khác thuy nhiều\ncủa pháp luật có liên quan.",
+      "line_ids": [
+        "p5_l29",
+        "p5_l30",
+        "p5_l31",
+        "p5_l32",
+        "p5_l33",
+        "p5_l34",
+        "p5_l35"
+      ],
+      "reading_order": 54
+    },
+    "p5_b7": {
+      "id": "p5_b7",
+      "text": "Điều 9. Miễn nhiệm và thu hồi thẻ giám định viên tư pháp",
+      "line_ids": [
+        "p5_l36"
+      ],
+      "reading_order": 55
+    },
+    "p5_b8": {
+      "id": "p5_b8",
+      "text": "P.òP Thung Giám định kỹ thuật hình sự có trách nhiệm rà soát tiêu chuân giám\nđịnh viên tư pháp thuộc Phòng, trường hợp giám định viên tư pháp thuộc diện miền nhưng\nnhiêm theo quy định tại khoản 4 và khoản 5 Điều 11 của Luật Giám định tư pháp thi lập thuy thiến\nnhiều hồ sơ đề nghi miên nhiêm và thu hồi thẻ giám định viên tư pháp theo quy định thuy\nSau khi có quyết định miễn nhiệm và thu hồi thẻ giám định viên tư pháp,\nPhòng có trách nhiệm báo cáo, đề xuất lãnh đạo Văn phòng cập nhật, điều chỉnh thu\nthông tin trong danh sách giám định viên tư pháp trên Công thông tin điên tử của nha nha\nViên kiêm sát nhân dân tôi cao; đông thời, tham mưu lãnh đạo Văn phòng có văn bản như",
+      "line_ids": [
+        "p5_l37",
+        "p5_l38",
+        "p5_l39",
+        "p5_l40",
+        "p5_l41",
+        "p5_l42",
+        "p5_l43",
+        "p5_l44"
+      ],
+      "reading_order": 56
+    },
+    "p6_b1": {
+      "id": "p6_b1",
+      "text": "đề nghị cập nhật, điều chính thông tin trong danh sách chung về giám định viên tướng trinh\npháp tròng ngành Kiếm sát nhân dân trên Công thông tin điên tử của Bộ Tư pháp thuy nhiều\n2.Hồ sơ đề nghi miễn nhiệm và thu hồi thẻ giám định viên tư pháp gồm:\na hai a) Tờ trình đề nghị miễn nhiệm và thu hồi thẻ giám định viên tư pháp của nhau\nVăn phòng;",
+      "line_ids": [
+        "p6_l2",
+        "p6_l3",
+        "p6_l4",
+        "p6_l5",
+        "p6_l6"
+      ],
+      "reading_order": 57
+    },
+    "p6_b2": {
+      "id": "p6_b2",
+      "text": "bi bà là liệu chứng minh giám định viên tư pháp thuộc trường hợp miễn nhiệm như như\ntheo quy định của Luật Giám định tư pháp;",
+      "line_ids": [
+        "p6_l7",
+        "p6_l8"
+      ],
+      "reading_order": 58
+    },
+    "p6_b3": {
+      "id": "p6_b3",
+      "text": "Các că ch căn đề nghị miễn nhiệm của giám định viên tư pháp trong trường hợp tự chiến thuy\nnguyện xin miến nhiệm;",
+      "line_ids": [
+        "p6_l9",
+        "p6_l10"
+      ],
+      "reading_order": 59
+    },
+    "p6_b4": {
+      "id": "p6_b4",
+      "text": "di thẻ giám định viên tư pháp đã được cấp, trừ trẻ bị mất hoặc triện\nkhông thế thu hồi.",
+      "line_ids": [
+        "p6_l11",
+        "p6_l12"
+      ],
+      "reading_order": 60
+    },
+    "p6_b5": {
+      "id": "p6_b5",
+      "text": "3. Văn phòng có trách nhiêm tiếp nhận hồ sơ do Phòng Giám định kỹ thuật thuy\nhiện hình sự đề xuất: kiểm tra, hoàn thiên hồ sơ theo quy định tại khoản 2 Điều này và thuy\nchuyến hồ sơ đến Vụ Tố chức cán bộ để thầm định.",
+      "line_ids": [
+        "p6_l13",
+        "p6_l14",
+        "p6_l15"
+      ],
+      "reading_order": 61
+    },
+    "p6_b6": {
+      "id": "p6_b6",
+      "text": "4 Vu Tổ chức cản bộ có trách nhiêm tiếp nhân, kiểm tra, thẩm đình hô so, trường nhang\nhợp có đủ căn cứ miền nhiệm thi trình Viện trường Viên kiếm sát nhân dân tối cao xem xét,\nquyết định, trường hợp hô sơ chưa đây đủ hoặc thông tin, tài liệu chưa rõ thì yêu câu Văn thuy nha\nphòng bô sung, hoàn thiên, trường hợp không đủ căn cứ miền nhiệm thì thông báo băng thuy\nvăn bản cho Văn phòng, nêu rõ lý do.",
+      "line_ids": [
+        "p6_l16",
+        "p6_l17",
+        "p6_l18",
+        "p6_l19",
+        "p6_l20"
+      ],
+      "reading_order": 62
+    },
+    "p6_b7": {
+      "id": "p6_b7",
+      "text": "5. Viên trưởng Viện kiểm sát nhân dân tối cao xem xét, quyết định việc miền\nnhiệm và thu hồi thẻ giám định viên tư pháp theo thấm quyền",
+      "line_ids": [
+        "p6_l21",
+        "p6_l22"
+      ],
+      "reading_order": 63
+    },
+    "p6_b8": {
+      "id": "p6_b8",
+      "text": "Điều 10. Bổ nhiệm lại và cấp thẻ gián tư pháp thuy",
+      "line_ids": [
+        "p6_l23"
+      ],
+      "reading_order": 64
+    },
+    "p6_b9": {
+      "id": "p6_b9",
+      "text": "Phòng Giám định kỹ thuật hình sự có trách nhiệm rà soát, lựa chọn công chức thuy\nthuộc Phòng đã được miễn nhiêm giám định viên tư pháp mà thuộc trường hợp được thu tri thuy\nxem xét bố nhiêm lại giám định viên tư pháp theo quy định tại khoản 6 Điều 11 của Luật thi thuy\nGiám định tư pháp, lập hô sơ đề nghị bố nhiệm lại và cấp thẻ giám định viên tư pháp thuy\ntheo quy định",
+      "line_ids": [
+        "p6_l24",
+        "p6_l25",
+        "p6_l26",
+        "p6_l27",
+        "p6_l28"
+      ],
+      "reading_order": 65
+    },
+    "p6_b10": {
+      "id": "p6_b10",
+      "text": "Sau khi có quyết định bố nhiệm lại và cấp thẻ giám định viên tư pháp, Phong Nam\ncó trách nhiêm báo cao, đề xuất lãnh đao Văn phòng cấp nhật thông tin của giám định thuy thuy\nviên tư pháp trên Cổng thông tin điện tử của Viện kiêm sát nhân dân tối cao, đông thời thuy nhiều\ntham mưu lãnh đạo Văn phòng có văn bản đề nghi cập nhật thông tin vao danh sach thuy nha\nchung về giám định viên tư pháp trong ngành Kiêm sát nhân dân trên Công thông tinh\nđiện tử của Bộ Tư pháp",
+      "line_ids": [
+        "p6_l29",
+        "p6_l30",
+        "p6_l31",
+        "p6_l32",
+        "p6_l33",
+        "p6_l34"
+      ],
+      "reading_order": 66
+    },
+    "p6_b11": {
+      "id": "p6_b11",
+      "text": "2. Hồ sơ đề nghị bồ nhiệm lại và cấp thẻ giám đưnh viên tư pháp gôm:\na) Tờ trình đề nghị bồ nhiệm lại và cấp thẻ giam định viên tư pháp của Văn phòng:\nb) Đơn đề nghị bồ nhiệm lại và cấp thẻ giám định viên tư pháp;",
+      "line_ids": [
+        "p6_l35",
+        "p6_l36",
+        "p6_l37"
+      ],
+      "reading_order": 67
+    },
+    "p6_b12": {
+      "id": "p6_b12",
+      "text": "Các cả ci chứng minh người được đề nghị thuộc trường hợp được xem xét bổ tháng thuy\nnhiêm lại theo quy định tại khoản 6 Điều 11 của Luật Giám định tư pháp;",
+      "line_ids": [
+        "p6_l38",
+        "p6_l39"
+      ],
+      "reading_order": 68
+    },
+    "p6_b13": {
+      "id": "p6_b13",
+      "text": "di di là di tài liệu chứng minh lý do miễn nhiêm không còn và người được đề nghị đáp thuy nha\ntrong tiêu chuẩn bố nhiệm giám định viên tư pháp theo Điều 7 của Thông tư này, trường nghiệm\nhọ phợp tiêu chuân đã được chứng minh trong hố sơ bố nhiệm trước đây và không có thay nghiệp",
+      "line_ids": [
+        "p6_l40",
+        "p6_l41",
+        "p6_l42"
+      ],
+      "reading_order": 69
+    },
+    "p7_b1": {
+      "id": "p7_b1",
+      "text": "đổi thì không phải cung cấp lại tài liệu chứng minh;\nđ) 02 ảnh màu kiểu chân dung, cỡ 02 cm x 03 cm, ảnh trung thực, rõ nét, phông nhang nha\nhà hành màu xanh nước biên, mặc trang phục thường dùng xuân hè, đeo bộ phù hiệu, bộ cấp thuy nhang\nhiệu, biên tên theo quy định và không đội mũ kêpi.\n33 Văn phòng có trách nhiêm tiếp nhận hồ sơ do Phòng Giám định kỹ thuật thuy thuy\nhình sự đề xuất, kiêm tra, hoàn thiện hồ sơ và chuyển hô sơ đền Vụ Tổ chức cán bô\nđể thấm định theo quy định.\n4 Vu Tổ chức cán bộ có trách nhiệm tiếp nhận, kiểm định hồ sơ;\ntrường hợp hô sơ đây đủ, người được đề nghi bào đảm tiêu chuẩn bố nhiêm lại thi trình thuy nha\nViện trưởng Viên kiêm sát nhân dân tôi cao xem xét, quyết định, trường hợp hô sơ chưa nhang\nđây đủ hoặc thông tin, tài liêu chưa rõ thì yêu câu Văn phòng bố sung, hoàn thiện, trường nhang\nhợp người được đề nghị không đủ tiêu chuân hoặc hô sơ không đủ căn cứ bô nhiêm lại\nthì thông báo băng văn bản cho Văn phòng, nêu rõ lý do",
+      "line_ids": [
+        "p7_l2",
+        "p7_l3",
+        "p7_l4",
+        "p7_l5",
+        "p7_l6",
+        "p7_l7",
+        "p7_l8",
+        "p7_l9",
+        "p7_l10",
+        "p7_l11",
+        "p7_l12",
+        "p7_l13",
+        "p7_l14"
+      ],
+      "reading_order": 70
+    },
+    "p7_b2": {
+      "id": "p7_b2",
+      "text": "5. Viên trường Viện kiểm sát nhân dân tối cao quyết định bồ nhiệm lại và cấp\nthẻ giám định viên tư pháp.",
+      "line_ids": [
+        "p7_l15",
+        "p7_l16"
+      ],
+      "reading_order": 71
+    },
+    "p7_b3": {
+      "id": "p7_b3",
+      "text": "Điều 11. Cấp lại thẻ giám đưng tư pháp",
+      "line_ids": [
+        "p7_l17"
+      ],
+      "reading_order": 72
+    },
+    "p7_b4": {
+      "id": "p7_b4",
+      "text": "1. Giám đỉnh viên tư pháp được cấp lại thẻ trong các trường hợp theo quy định thuy nha\ncủa pháp luật về giám định tư pháp",
+      "line_ids": [
+        "p7_l18",
+        "p7_l19"
+      ],
+      "reading_order": 73
+    },
+    "p7_b5": {
+      "id": "p7_b5",
+      "text": "2.Hồ sơ đề nghị cấp lại thẻ giám đưng gồm\na) Tờ trình đề nghị cấp lại thẻ của Văn phòng;\nbi bơn đề nghi cấp lại thẻ giám định viên tư pháp trình bày lý do cấp lại thẻ thi tháng\nTrường hợp đề nghị cấp đôi thẻ giám định viên tư pháp do thẻ bị hỏng hoặc tri chiến\nthay đổi thông tin ghi trên thẻ, người đề nghị cấp đối phải nộp lại thẻ giám định viên thu trinh\ntư pháp đã được cấp trong hồ sơ đề nghị cấp đôi thẻ;\n190 12 02 ảnh màu kiêu chân dung, cỡ 02 cm x 03 cm, ảnh trung thực, rõ nét, phông nhang\nthành màu xanh nước biển, mặc trang phục thường dùng xuân hè, đeo bộ phù hiệu, bô cấp thuy nha\nhiệu, biên tên theo quy đinh và kếông đội kếp\n13 3 Văn phòng có trách nhiệm tiếp nhân hồ sơ đê nghị cấp lại thẻ giám định thuy\nvà viên tư pháp, kiểm tra, hoàn thiện hồ sơ và chuyển hồ sơ đến Vụ Tổ chức cán bộ thái\nđể thẩm định",
+      "line_ids": [
+        "p7_l20",
+        "p7_l21",
+        "p7_l22",
+        "p7_l23",
+        "p7_l24",
+        "p7_l25",
+        "p7_l26",
+        "p7_l27",
+        "p7_l28",
+        "p7_l29",
+        "p7_l30",
+        "p7_l31"
+      ],
+      "reading_order": 74
+    },
+    "p7_b6": {
+      "id": "p7_b6",
+      "text": "4. Vu Tổ chức cán bộ có trách nhiêm tiếp nhân, kiểm tra, thầm định hồ sơ,\ntrường hợp hô sơ chưa đây đủ hoặc thông tin, tài liêu chưa rõ thì yêu cầu Văn phòng bồng nhưng\nsung, hoàn thiên, trường hợp hồ sơ đây đủ, đủ điều kiên cấp lại thẻ thì trình Viện trưởng nhang\nViện kiểm sát nhân dân tối cao xem xét, quyết đình",
+      "line_ids": [
+        "p7_l32",
+        "p7_l33",
+        "p7_l34",
+        "p7_l35"
+      ],
+      "reading_order": 75
+    },
+    "p7_b7": {
+      "id": "p7_b7",
+      "text": "5. Viên trưởng Viện kiểm sát nhân dân tối cao xem xét, quyết định việc cấp lại\nthể giám định viên tư pháp thẩm quyền",
+      "line_ids": [
+        "p7_l36",
+        "p7_l37"
+      ],
+      "reading_order": 76
+    },
+    "p7_b8": {
+      "id": "p7_b8",
+      "text": "6 T. Trường hợp giám định viên tư pháp được bổ nhiệm thêm chuyên ngành giám thu trinh\nđịnh cùng lĩnh vực giám đình sau khi đã được cấp thẻ lân đâu thì thực hiện cấp lại thẻ điện\nđể bồ sung chuyên ngành giám định, Hồ sơ đề nghị cấp lại thẻ gồm quyết định bố nhiêm như như như\nbổ sung chuyên ngành giám định và ảnh theo quy định tại điểm d khoản 2 Điều này, Số\nthẻ được giữ nguyên theo số đã cấp lần đầu.",
+      "line_ids": [
+        "p7_l38",
+        "p7_l39",
+        "p7_l40",
+        "p7_l41",
+        "p7_l42"
+      ],
+      "reading_order": 77
+    },
+    "p8_b1": {
+      "id": "p8_b1",
+      "text": "Điều 12. Mẫu giấy tờ, văn bản trong thủ tục thuy",
+      "line_ids": [
+        "p8_l2"
+      ],
+      "reading_order": 78
+    },
+    "p8_b2": {
+      "id": "p8_b2",
+      "text": "1 Mẫu thẻ giám định viên tư pháp và các mẫu giáy tờ, văn bản phục vụ việc trinh\nhồ bồ nhiêm và cấp thẻ, miến nhiêm và thu hồi thẻ, bô nhiêm lại và cấp thẻ, cáp lại thẻ tháng\nngiám định viên tư pháp trong ngành Kiêm sát nhân dân được thực hiên theo các thu triện\nmấu quy định tại Phụ lục ban hành kèm theo Nghị định số 177/2026/ND-CP",
+      "line_ids": [
+        "p8_l3",
+        "p8_l4",
+        "p8_l5",
+        "p8_l6"
+      ],
+      "reading_order": 79
+    },
+    "p8_b3": {
+      "id": "p8_b3",
+      "text": "2. Đối với giây tò, văn bản phục vụ các thủ tục quy định tại Thông tư này mà nhang\nNghi định số 177/2026/ND-CP không quy định mẫu, Vụ Tổ chức cán bộ có trách nhiêm như\nngường dân áp dung mấu tương ứng đôi với các chức danh khác trong ngành Kiêm sát thuy thuy\nnhân dân",
+      "line_ids": [
+        "p8_l7",
+        "p8_l8",
+        "p8_l9",
+        "p8_l10"
+      ],
+      "reading_order": 80
+    },
+    "p8_b4": {
+      "id": "p8_b4",
+      "text": "CHƯƠNG IV\nCHI PHÍ, CHẾ ĐỘ CHÍNH SÁCH ĐỐI VỚI CÔNG TÁC GIÁM ĐỊNH THUY",
+      "line_ids": [
+        "p8_l11",
+        "p8_l12"
+      ],
+      "reading_order": 81
+    },
+    "p8_b5": {
+      "id": "p8_b5",
+      "text": "Điều 13. Chi phí giám định tư pháp",
+      "line_ids": [
+        "p8_l13"
+      ],
+      "reading_order": 82
+    },
+    "p8_b6": {
+      "id": "p8_b6",
+      "text": "1. Chi phí giám đình tư pháp trong lĩnh vực kỹ thuật hình sự tại Viên kiểm sát thuy\nnhân dân tôi cao được thực hiện theo quy định của Bộ luật Tô tung hình sự, Luật Giám Thuy Nhiều\nđịnh tư pháp, Điêu 35 của Nghị định số 177/2026/ND CP và các quy định khác của pháp\nluật có liên quan.",
+      "line_ids": [
+        "p8_l14",
+        "p8_l15",
+        "p8_l16",
+        "p8_l17"
+      ],
+      "reading_order": 83
+    },
+    "p8_b7": {
+      "id": "p8_b7",
+      "text": "2 Văn phòng có trách nhiệm:\na lap dư toán, bảo đảm thanh toán, quyết toán kinh phí thực hiện giám định tư nhưng\npháp, phối hợp với Cục Tài chính tổng hợp, trình cập có thầm quyên phê duyệt,\nba b) Căn cứ đề xuất của Phòng Giám đình kỹ thuật hình sự, Văn phòng thực thuy\nhiện việc thuê chuyên gia, tổ chức chuyên môn có năng lực ngoài khu vưc nhà nước thu tri thuy\ntham gia hoạt đông giám định kỹ thuật hình sự trong ngành Kiểm sát nhân dân và thu triện\nthực hiện thanh toán, quyết toán kinh phí theo quy định của pháp luật\nĐiều 14, Chế độ, chính sách đối với người giám định tư pháp trong ngành thu tri\nKiếm sát nhân dân\nNgười giám định tư pháp trong ngành Kiểm sát nhân dân được hưởng các chế thu thu thu\nđộ, chính sách theo quy định của pháp luật, gôm:\n1) Chế đô bôi dưỡng giám định tư pháp theo quy định tại khoản 3 Điêu 41 của Luật thuy thuy\nGiám định tư pháp và Quyết định số 08/2025/QĐ TTg ngày 047/1005 của Thủ tướng tháng\nChính phủ về chế độ bòi dưỡng giám định tư pháp, được sửa đôi, bố sung bỏi Quyết định thu trinh\nsố 22/2026/QĐ-TTg ngày 01/5/2026 và chính sách hồ trợ đặc thù, vượt trội cho người giám như nha\nđịnh tư pháp theo Điều 36 của Nghị định số 177/2026/NĐ-CP;",
+      "line_ids": [
+        "p8_l18",
+        "p8_l19",
+        "p8_l20",
+        "p8_l21",
+        "p8_l22",
+        "p8_l23",
+        "p8_l24",
+        "p8_l25",
+        "p8_l26",
+        "p8_l27",
+        "p8_l28",
+        "p8_l29",
+        "p8_l30",
+        "p8_l31",
+        "p8_l32",
+        "p8_l33"
+      ],
+      "reading_order": 84
+    },
+    "p8_b8": {
+      "id": "p8_b8",
+      "text": "2) Chi phí tham gia phiên tòa, chi phí cần thiết khác theo quy định tại điểm han nhang\nkhoản 1 Điều 24 của Luật Giám định tư pháp;",
+      "line_ids": [
+        "p8_l34",
+        "p8_l35"
+      ],
+      "reading_order": 85
+    },
+    "p8_b9": {
+      "id": "p8_b9",
+      "text": "33 3 1 3) Phụ cấp trách nhiệm công việc giám định tư pháp theo quy định tại Điều 1 và thu trinh",
+      "line_ids": [
+        "p8_l36"
+      ],
+      "reading_order": 86
+    },
+    "p8_b10": {
+      "id": "p8_b10",
+      "text": "Điều 2 Thông tư số 02/2009/TT-BTP ngày 1719/2009 của Bộ trưởng Bộ Tư pháp quy\nđịnh về chê độ phụ cấp trách nhiệm công việc giám định tư pháp;",
+      "line_ids": [
+        "p8_l37",
+        "p8_l38"
+      ],
+      "reading_order": 87
+    },
+    "p8_b11": {
+      "id": "p8_b11",
+      "text": "4 19 1 19 1 19 Các chế độ, chính sách khác đối với người giám định tư pháp theo quy định thu trinh\ncủa pháp luật.",
+      "line_ids": [
+        "p8_l39",
+        "p8_l40"
+      ],
+      "reading_order": 88
+    },
+    "p9_b1": {
+      "id": "p9_b1",
+      "text": "CHƯƠNG V\nĐIỀU KHOẢN THI HÀNH",
+      "line_ids": [
+        "p9_l2",
+        "p9_l3"
+      ],
+      "reading_order": 89
+    },
+    "p9_b2": {
+      "id": "p9_b2",
+      "text": "Điều 15. Hiệu lực thi hành",
+      "line_ids": [
+        "p9_l4"
+      ],
+      "reading_order": 90
+    },
+    "p9_b3": {
+      "id": "p9_b3",
+      "text": "1. Thông tư này có hiệu lực thi hành kế từ ngày 1 tháng//năm 2026.",
+      "line_ids": [
+        "p9_l5"
+      ],
+      "reading_order": 91
+    },
+    "p9_b4": {
+      "id": "p9_b4",
+      "text": "2 Trường hợp văn bản quy phạm pháp luật dẫn chiếu áp dụng tại Thông tư này nghiệt\nđược sửa đổi, bổ sung, thay thế thì áp dụng theo văn bản sửa đổi, bổ sung, thay thế đó",
+      "line_ids": [
+        "p9_l6",
+        "p9_l7"
+      ],
+      "reading_order": 92
+    },
+    "p9_b5": {
+      "id": "p9_b5",
+      "text": "Điều 16. Điều khoản chuyển tiếp",
+      "line_ids": [
+        "p9_l8"
+      ],
+      "reading_order": 93
+    },
+    "p9_b6": {
+      "id": "p9_b6",
+      "text": "11 Giám định viên tư pháp đã được cấp thẻ giám định viên tư pháp trước ngày nghiệt\nThông tư này có hiệu lực thi hành được tiếp tục sử dụng thẻ đã được cấp và thực hiện thu nhiều\nthủ tục cấp lại thẻ theo quy định tại Điều 11 của Thông tư này. thuy",
+      "line_ids": [
+        "p9_l9",
+        "p9_l10",
+        "p9_l11"
+      ],
+      "reading_order": 94
+    },
+    "p9_b7": {
+      "id": "p9_b7",
+      "text": "2. Đối với vụ việc giám định được tiếp nhận kể từ ngày Luật Giám định tư pháp thuy nhiều\nsố 105/2025/QH15 có hiệu lực thi hành, Văn phòng thựn toán, quyết lang thuy\nnghi toán chi phí giám định và tiên bôi dưỡng giám định tư pháp theo quy định của pháp luật chiến thiến\n3, Trường hợp người đã có chứng chỉ bồi dưỡng nghiệp vụ giám định theo quy nha người\nđịnh tại khoản 5 Điều 4 của Thông tư số 32/2022/TT-BCA ngày 12/9/2022 của Bộ trưởng\nBộ Công an quy định về giám định viên lĩnh vực kỹ thuật hình sự, tiêu chuân bố nhiệm như nhang\nchức danh giám định viên lĩnh vực kỹ thuật hình sự, pháp y trong Công an nhân dân; công nhang\nbố tổ chức, người giám định theo vụ việc trong Công an nhân dân thì đủ tiêu chuẩn quy nhưng\nđịnh tại khoản 3 Điều 3 của Thông tư số 67/2026/TT-BCA.",
+      "line_ids": [
+        "p9_l12",
+        "p9_l13",
+        "p9_l14",
+        "p9_l15",
+        "p9_l16",
+        "p9_l17",
+        "p9_l18",
+        "p9_l19",
+        "p9_l20"
+      ],
+      "reading_order": 95
+    },
+    "p9_b8": {
+      "id": "p9_b8",
+      "text": "Điều 17. Tổ chức thực hiện",
+      "line_ids": [
+        "p9_l21"
+      ],
+      "reading_order": 96
+    },
+    "p9_b9": {
+      "id": "p9_b9",
+      "text": "1. Văn phòng, Vụ Tổ chức cán bộ, Cục Tài chính Viên kiểm sát nhân dân tối cao\nvà các cơ quan, đơn vị, cá nhân khác có liên quan trong phạm vi chức năng, nhiệm vụ thu trung\nquyền hạn của mình chịu trách nhiệm tổ chức thực hiện Thông tư này. nghiệt",
+      "line_ids": [
+        "p9_l22",
+        "p9_l23",
+        "p9_l24"
+      ],
+      "reading_order": 97
+    },
+    "p9_b10": {
+      "id": "p9_b10",
+      "text": "2, Trong quá trình thực hiện, nếu có khó khăn, vướng mắc hoặc phát sinh những nhang\nvà vấn đề cần phải sửa đổi, bổ sung, đề nghi kịp thời phản ánh về Viện kiểm sát nhân dân\ntối cao (qua Văn phòng) để hướng dẫn hoặc sửa đổi, bổ sung cho phù hợp.. lum",
+      "line_ids": [
+        "p9_l25",
+        "p9_l26",
+        "p9_l27"
+      ],
+      "reading_order": 98
+    },
+    "p9_b11": {
+      "id": "p9_b11",
+      "text": "Nơi nhận:\n- Ủy ban Thường vụ Quốc hội;\n- Văn phòng Quốc hội;\n- Ủy ban Pháp luật và Tư pháp của Quốc hội;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Chính phủ;\n- Bộ Công an;\n- Bộ Tư pháp;\n- Tòa án nhân dân tối cao;",
+      "line_ids": [
+        "p9_l28",
+        "p9_l30",
+        "p9_l32",
+        "p9_l33",
+        "p9_l35",
+        "p9_l36",
+        "p9_l37",
+        "p9_l39",
+        "p9_l40"
+      ],
+      "reading_order": 99
+    },
+    "p9_b12": {
+      "id": "p9_b12",
+      "text": "VIỆN TRƯỞNG\nNHÂN\nNJIA",
+      "line_ids": [
+        "p9_l29",
+        "p9_l31",
+        "p9_l38"
+      ],
+      "reading_order": 100
+    },
+    "p9_b13": {
+      "id": "p9_b13",
+      "text": "WITY",
+      "line_ids": [
+        "p9_l34"
+      ],
+      "reading_order": 101
+    },
+    "p9_b14": {
+      "id": "p9_b14",
+      "text": "t\nNguyễn Huy Tiến",
+      "line_ids": [
+        "p9_l41",
+        "p9_l42"
+      ],
+      "reading_order": 102
+    },
+    "p9_b15": {
+      "id": "p9_b15",
+      "text": "- Bộ Quốc phòng;\n- VKSQS trung ương;\n- Đơn vị thuộc VKSND tối cao;\n- VKSND các tỉnh, TP;\n- UBND các tỉnh, TP;\n- Công báo; Cổng TTĐT Ngàng tải);\n- Lưu: VT, VP.",
+      "line_ids": [
+        "p9_l43",
+        "p9_l44",
+        "p9_l45",
+        "p9_l46",
+        "p9_l47",
+        "p9_l48",
+        "p9_l49"
+      ],
+      "reading_order": 103
+    }
+  },
+  "results": [
+    {
+      "field_id": "document_number",
+      "evidence": [
+        {
+          "unit_id": "p1_b1",
+          "rank": 1,
+          "score": 0.086713,
+          "unit_text": "VIỆN KIẾM SÁT NHÂN DÂN\nTỐI CAO\nSố 15/2026/TT VKSTC"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 2,
+          "score": 0.085606,
+          "unit_text": "THÔNG TƯ\nHướng dẫn một số điều của Luật Giám định tư pháp\ntrong ngành Kiểm sát nhân dân\nCăn cử Luật Tổ chức Viện kiểm sát nhân dân số 63/2014/QH13 đã được sửa\nđói, bổ sung một số điều theo Luật số 82/2025/QH15;\nCăn cứ Luật Giám định tư pháp số 105/2025/QH15;\nCăn cứ Nghị đinh số 177/2026/NĐ-CP ngày 19 tháng 5 năm 2026 của Chính Thuy\nphủ quy định chi tiết một số điều và biện pháp thi hành Luật Giám định tư pháp (sau\nđây goi tắt là Nghị định số 177/2026/NĐ-CP);\nViện trưởng Viên kiểm sát nhân dân tôi cao ban hành Thông tư hướng dẫn một"
+        },
+        {
+          "unit_id": "p9_b4",
+          "rank": 3,
+          "score": 0.068846,
+          "unit_text": "2 Trường hợp văn bản quy phạm pháp luật dẫn chiếu áp dụng tại Thông tư này nghiệt\nđược sửa đổi, bổ sung, thay thế thì áp dụng theo văn bản sửa đổi, bổ sung, thay thế đó"
+        },
+        {
+          "unit_id": "p8_b3",
+          "rank": 4,
+          "score": 0.068095,
+          "unit_text": "2. Đối với giây tò, văn bản phục vụ các thủ tục quy định tại Thông tư này mà nhang\nNghi định số 177/2026/ND-CP không quy định mẫu, Vụ Tổ chức cán bộ có trách nhiêm như\nngường dân áp dung mấu tương ứng đôi với các chức danh khác trong ngành Kiêm sát thuy thuy\nnhân dân"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 5,
+          "score": 0.066176,
+          "unit_text": "Theo đề nghị của Chánh Văn phòng Viện kiểm sát nhân dân tối cao;\nsố điều của Luật Giám định tư pháp trong ngành Kiêm sát nhân dân"
+        }
+      ],
+      "field_spec": {
+        "id": "document_number",
+        "name": "Số ký hiệu",
+        "description": "Số ký hiệu của văn bản hiện tại",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "issue_date",
+      "evidence": [
+        {
+          "unit_id": "p1_b2",
+          "rank": 1,
+          "score": 0.075,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 26 tháng 10năm 2026"
+        },
+        {
+          "unit_id": "p9_b2",
+          "rank": 2,
+          "score": 0.07197,
+          "unit_text": "Điều 15. Hiệu lực thi hành"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 3,
+          "score": 0.068636,
+          "unit_text": "VIỆN KIẾM SÁT NHÂN DÂN\nTỐI CAO\nSố 15/2026/TT VKSTC"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 4,
+          "score": 0.065179,
+          "unit_text": "THÔNG TƯ\nHướng dẫn một số điều của Luật Giám định tư pháp\ntrong ngành Kiểm sát nhân dân\nCăn cử Luật Tổ chức Viện kiểm sát nhân dân số 63/2014/QH13 đã được sửa\nđói, bổ sung một số điều theo Luật số 82/2025/QH15;\nCăn cứ Luật Giám định tư pháp số 105/2025/QH15;\nCăn cứ Nghị đinh số 177/2026/NĐ-CP ngày 19 tháng 5 năm 2026 của Chính Thuy\nphủ quy định chi tiết một số điều và biện pháp thi hành Luật Giám định tư pháp (sau\nđây goi tắt là Nghị định số 177/2026/NĐ-CP);\nViện trưởng Viên kiểm sát nhân dân tôi cao ban hành Thông tư hướng dẫn một"
+        },
+        {
+          "unit_id": "p9_b3",
+          "rank": 5,
+          "score": 0.064115,
+          "unit_text": "1. Thông tư này có hiệu lực thi hành kế từ ngày 1 tháng//năm 2026."
+        }
+      ],
+      "field_spec": {
+        "id": "issue_date",
+        "name": "Ngày ban hành",
+        "description": "Ngày ban hành văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "signer_name",
+      "evidence": [
+        {
+          "unit_id": "p1_b3",
+          "rank": 1,
+          "score": 0.069759,
+          "unit_text": "THÔNG TƯ\nHướng dẫn một số điều của Luật Giám định tư pháp\ntrong ngành Kiểm sát nhân dân\nCăn cử Luật Tổ chức Viện kiểm sát nhân dân số 63/2014/QH13 đã được sửa\nđói, bổ sung một số điều theo Luật số 82/2025/QH15;\nCăn cứ Luật Giám định tư pháp số 105/2025/QH15;\nCăn cứ Nghị đinh số 177/2026/NĐ-CP ngày 19 tháng 5 năm 2026 của Chính Thuy\nphủ quy định chi tiết một số điều và biện pháp thi hành Luật Giám định tư pháp (sau\nđây goi tắt là Nghị định số 177/2026/NĐ-CP);\nViện trưởng Viên kiểm sát nhân dân tôi cao ban hành Thông tư hướng dẫn một"
+        },
+        {
+          "unit_id": "p8_b3",
+          "rank": 2,
+          "score": 0.066905,
+          "unit_text": "2. Đối với giây tò, văn bản phục vụ các thủ tục quy định tại Thông tư này mà nhang\nNghi định số 177/2026/ND-CP không quy định mẫu, Vụ Tổ chức cán bộ có trách nhiêm như\nngường dân áp dung mấu tương ứng đôi với các chức danh khác trong ngành Kiêm sát thuy thuy\nnhân dân"
+        },
+        {
+          "unit_id": "p9_b14",
+          "rank": 3,
+          "score": 0.059507,
+          "unit_text": "t\nNguyễn Huy Tiến"
+        },
+        {
+          "unit_id": "p8_b2",
+          "rank": 4,
+          "score": 0.055288,
+          "unit_text": "1 Mẫu thẻ giám định viên tư pháp và các mẫu giáy tờ, văn bản phục vụ việc trinh\nhồ bồ nhiêm và cấp thẻ, miến nhiêm và thu hồi thẻ, bô nhiêm lại và cấp thẻ, cáp lại thẻ tháng\nngiám định viên tư pháp trong ngành Kiêm sát nhân dân được thực hiên theo các thu triện\nmấu quy định tại Phụ lục ban hành kèm theo Nghị định số 177/2026/ND-CP"
+        },
+        {
+          "unit_id": "p1_b2",
+          "rank": 5,
+          "score": 0.053093,
+          "unit_text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\nHà Nội, ngày 26 tháng 10năm 2026"
+        }
+      ],
+      "field_spec": {
+        "id": "signer_name",
+        "name": "Người ký",
+        "description": "Họ tên người ký văn bản",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "first_referenced_document_number",
+      "evidence": [
+        {
+          "unit_id": "p9_b4",
+          "rank": 1,
+          "score": 0.085606,
+          "unit_text": "2 Trường hợp văn bản quy phạm pháp luật dẫn chiếu áp dụng tại Thông tư này nghiệt\nđược sửa đổi, bổ sung, thay thế thì áp dụng theo văn bản sửa đổi, bổ sung, thay thế đó"
+        },
+        {
+          "unit_id": "p1_b1",
+          "rank": 2,
+          "score": 0.077273,
+          "unit_text": "VIỆN KIẾM SÁT NHÂN DÂN\nTỐI CAO\nSố 15/2026/TT VKSTC"
+        },
+        {
+          "unit_id": "p1_b3",
+          "rank": 3,
+          "score": 0.073846,
+          "unit_text": "THÔNG TƯ\nHướng dẫn một số điều của Luật Giám định tư pháp\ntrong ngành Kiểm sát nhân dân\nCăn cử Luật Tổ chức Viện kiểm sát nhân dân số 63/2014/QH13 đã được sửa\nđói, bổ sung một số điều theo Luật số 82/2025/QH15;\nCăn cứ Luật Giám định tư pháp số 105/2025/QH15;\nCăn cứ Nghị đinh số 177/2026/NĐ-CP ngày 19 tháng 5 năm 2026 của Chính Thuy\nphủ quy định chi tiết một số điều và biện pháp thi hành Luật Giám định tư pháp (sau\nđây goi tắt là Nghị định số 177/2026/NĐ-CP);\nViện trưởng Viên kiểm sát nhân dân tôi cao ban hành Thông tư hướng dẫn một"
+        },
+        {
+          "unit_id": "p1_b4",
+          "rank": 4,
+          "score": 0.066827,
+          "unit_text": "Theo đề nghị của Chánh Văn phòng Viện kiểm sát nhân dân tối cao;\nsố điều của Luật Giám định tư pháp trong ngành Kiêm sát nhân dân"
+        },
+        {
+          "unit_id": "p8_b3",
+          "rank": 5,
+          "score": 0.063889,
+          "unit_text": "2. Đối với giây tò, văn bản phục vụ các thủ tục quy định tại Thông tư này mà nhang\nNghi định số 177/2026/ND-CP không quy định mẫu, Vụ Tổ chức cán bộ có trách nhiêm như\nngường dân áp dung mấu tương ứng đôi với các chức danh khác trong ngành Kiêm sát thuy thuy\nnhân dân"
+        }
+      ],
+      "field_spec": {
+        "id": "first_referenced_document_number",
+        "name": "Số ký hiệu dẫn chiếu đầu tiên",
+        "description": "Số ký hiệu của văn bản được dẫn chiếu đầu tiên",
+        "type": "string"
+      }
+    },
+    {
+      "field_id": "article_count",
+      "evidence": [
+        {
+          "unit_id": "p1_b6",
+          "rank": 1,
+          "score": 1.0,
+          "unit_text": "Điều 1. Phạm vi điều chính"
+        },
+        {
+          "unit_id": "p1_b8",
+          "rank": 2,
+          "score": 1.0,
+          "unit_text": "Điều 2. Đối tượng áp dụng"
+        },
+        {
+          "unit_id": "p1_b12",
+          "rank": 3,
+          "score": 1.0,
+          "unit_text": "Điều 3. Giải thích từ ngữ"
+        },
+        {
+          "unit_id": "p2_b2",
+          "rank": 4,
+          "score": 1.0,
+          "unit_text": "Điều 4. Tổ chức giám định tư pháp công lập thuộc Viện kiểm sát nhân dân thuy nha\ntối cao"
+        },
+        {
+          "unit_id": "p3_b6",
+          "rank": 5,
+          "score": 1.0,
+          "unit_text": "Điều 5. Nội dung quản lý hoạt động giám định tư pháp của Viện kiếm sát thuy\nnhân dân tối cao"
+        },
+        {
+          "unit_id": "p3_b8",
+          "rank": 6,
+          "score": 1.0,
+          "unit_text": "Điều 6. Trách nhiệm của các đơn vị thuộc Viện kiếm sát nhân dân tối cao\ntrong quản lý hoạt động giám định tư pháp"
+        },
+        {
+          "unit_id": "p4_b7",
+          "rank": 7,
+          "score": 1.0,
+          "unit_text": "Điều 7. Tiêu chuẩn bổ nhiệm giám tư pháp"
+        },
+        {
+          "unit_id": "p4_b9",
+          "rank": 8,
+          "score": 1.0,
+          "unit_text": "Điều 8. Bổ nhiệm và cấp thẻ giám đưng pháp thuy"
+        },
+        {
+          "unit_id": "p5_b7",
+          "rank": 9,
+          "score": 1.0,
+          "unit_text": "Điều 9. Miễn nhiệm và thu hồi thẻ giám định viên tư pháp"
+        },
+        {
+          "unit_id": "p6_b8",
+          "rank": 10,
+          "score": 1.0,
+          "unit_text": "Điều 10. Bổ nhiệm lại và cấp thẻ gián tư pháp thuy"
+        },
+        {
+          "unit_id": "p7_b3",
+          "rank": 11,
+          "score": 1.0,
+          "unit_text": "Điều 11. Cấp lại thẻ giám đưng tư pháp"
+        },
+        {
+          "unit_id": "p8_b1",
+          "rank": 12,
+          "score": 1.0,
+          "unit_text": "Điều 12. Mẫu giấy tờ, văn bản trong thủ tục thuy"
+        },
+        {
+          "unit_id": "p8_b5",
+          "rank": 13,
+          "score": 1.0,
+          "unit_text": "Điều 13. Chi phí giám định tư pháp"
+        },
+        {
+          "unit_id": "p8_b10",
+          "rank": 14,
+          "score": 1.0,
+          "unit_text": "Điều 2 Thông tư số 02/2009/TT-BTP ngày 1719/2009 của Bộ trưởng Bộ Tư pháp quy\nđịnh về chê độ phụ cấp trách nhiệm công việc giám định tư pháp;"
+        },
+        {
+          "unit_id": "p9_b2",
+          "rank": 15,
+          "score": 1.0,
+          "unit_text": "Điều 15. Hiệu lực thi hành"
+        },
+        {
+          "unit_id": "p9_b5",
+          "rank": 16,
+          "score": 1.0,
+          "unit_text": "Điều 16. Điều khoản chuyển tiếp"
+        },
+        {
+          "unit_id": "p9_b8",
+          "rank": 17,
+          "score": 1.0,
+          "unit_text": "Điều 17. Tổ chức thực hiện"
+        },
+        {
+          "unit_id": "p9_b11",
+          "rank": 18,
+          "score": 1.0,
+          "unit_text": "Nơi nhận:\n- Ủy ban Thường vụ Quốc hội;\n- Văn phòng Quốc hội;\n- Ủy ban Pháp luật và Tư pháp của Quốc hội;\n- Văn phòng Chủ tịch nước;\n- Văn phòng Chính phủ;\n- Bộ Công an;\n- Bộ Tư pháp;\n- Tòa án nhân dân tối cao;"
+        }
+      ],
+      "field_spec": {
+        "id": "article_count",
+        "name": "Số điều",
+        "description": "Số điều được đánh số trong văn bản chính",
+        "type": "number"
+      }
+    }
+  ]
+}

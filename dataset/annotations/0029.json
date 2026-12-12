@@ -1,0 +1,39 @@
+{
+  "document_id": "0029",
+  "fields": {
+    "document_number": {
+      "value": "127/2026/QĐ-UBND",
+      "evidence": [
+        "Số: 127 /2026/QĐ-UBND"
+      ]
+    },
+    "issue_date": {
+      "value": "ngày 22 tháng 10 năm 2026",
+      "evidence": [
+        "Đắk Lắk, ngày 22 tháng 10 năm 2026"
+      ]
+    },
+    "signer_name": {
+      "value": "Y Nhuân Byă",
+      "evidence": [
+        "Y Nhuân Byă"
+      ]
+    },
+    "first_referenced_document_number": {
+      "value": "72/2025/QH15",
+      "evidence": [
+        "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;"
+      ]
+    },
+    "article_count": {
+      "value": 5,
+      "evidence": [
+        "Điều 1.",
+        "Điều 2.",
+        "Điều 3.",
+        "Điều 4.",
+        "Điều 5."
+      ]
+    }
+  }
+}
