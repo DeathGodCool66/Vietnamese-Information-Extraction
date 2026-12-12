@@ -14,8 +14,8 @@ from .prompt_builder import SYSTEM_INSTRUCTION
 
 load_dotenv()
 
-prompt_token_observer: ContextVar[Callable[[int], None] | None] = ContextVar(
-    "prompt_token_observer", default=None
+token_usage_observer: ContextVar[Callable[[int | None, int | None], None] | None] = ContextVar(
+    "token_usage_observer", default=None
 )
 
 FLASH_LITE_MODEL = "gemini-3.5-flash-lite"
@@ -60,6 +60,7 @@ def _generate_with_models(
     ) as client:
         for model in models:
             for attempt in range(1, max_retries + 1):
+                usage = None
                 try:
                     started_at = time.perf_counter()
                     print(f"[M3] Calling {model} (attempt {attempt}/{max_retries})...", flush=True)
@@ -68,6 +69,7 @@ def _generate_with_models(
                         contents=prompt,
                         config=config,
                     )
+                    usage = getattr(response, "usage_metadata", None)
                     text = (response.text or "").strip()
                     if not text:
                         raise ValueError("LLM returned empty response text.")
@@ -86,13 +88,15 @@ def _generate_with_models(
                 else:
                     elapsed = time.perf_counter() - started_at
                     print(f"[M3] Success with {model} in {elapsed:.2f}s", flush=True)
-                    usage = getattr(response, "usage_metadata", None)
-                    token_count = getattr(usage, "prompt_token_count", None)
                     if on_prompt_tokens is not None:
-                        on_prompt_tokens(token_count)
-                    if token_count is not None and (observer := prompt_token_observer.get()) is not None:
-                        observer(token_count)
+                        on_prompt_tokens(getattr(usage, "prompt_token_count", None))
                     return text
+                finally:
+                    if (observer := token_usage_observer.get()) is not None:
+                        observer(
+                            getattr(usage, "prompt_token_count", None),
+                            getattr(usage, "total_token_count", None),
+                        )
 
                 if attempt < max_retries:
                     delay = wait_seconds * attempt

@@ -31,3 +31,4 @@ __pycache__/
 
 # Pilot output
 /out/pilot_s5/
+/out/test_s5/

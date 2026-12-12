@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from pipeline import pilot_s5
+from scripts import pilot_s5
 from src.contract.models import FieldSpec, TargetSchema
 
 

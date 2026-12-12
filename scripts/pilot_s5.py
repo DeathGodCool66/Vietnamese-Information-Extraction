@@ -75,7 +75,8 @@ def csv_rows(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(stream))
 
 
-def load_cases(dataset: Path) -> tuple[TargetSchema, list[Case]]:
+def load_cases(dataset: Path, *, split: str = "pilot") -> tuple[TargetSchema, list[Case]]:
+    documents_per_type = {"pilot": 5, "test": 20}[split]
     schema_path = dataset / "schemas" / "S5.json"
     schema = TargetSchema.model_validate(read_json(schema_path))
     if schema.schema_id != "S5" or len(schema.fields) != 5:
@@ -84,12 +85,12 @@ def load_cases(dataset: Path) -> tuple[TargetSchema, list[Case]]:
     cases = [
         Case(row["case_id"], dataset / row["doc_path"], types[row["doc_path"]], dataset / row["annotation_path"])
         for row in csv_rows(dataset / "evaluation_cases.csv")
-        if row["split"] == "pilot" and (dataset / row["schema_path"]).resolve() == schema_path.resolve()
+        if row["split"] == split and (dataset / row["schema_path"]).resolve() == schema_path.resolve()
     ]
-    if Counter(case.pdf_type for case in cases) != {"digital": 5, "scanned": 5}:
-        raise ValueError("Expected five digital and five scanned cases in the S5 pilot split.")
+    if Counter(case.pdf_type for case in cases) != {"digital": documents_per_type, "scanned": documents_per_type}:
+        raise ValueError(f"Expected {documents_per_type} digital and {documents_per_type} scanned cases in the S5 {split} split.")
     if len({case.id for case in cases}) != len(cases) or len({case.pdf for case in cases}) != len(cases):
-        raise ValueError("The S5 pilot contains duplicate case IDs or PDFs.")
+        raise ValueError(f"The S5 {split} split contains duplicate case IDs or PDFs.")
     for case in cases:
         if not case.pdf.is_file() or not case.annotation.is_file():
             raise FileNotFoundError(f"Missing PDF or annotation for {case.id}")
@@ -164,8 +165,14 @@ def run_attempt(
         "error": failure,
         "m1_seconds": metrics.m1_seconds,
         "m2_seconds": metrics.m2_seconds,
-        "m3_prompt_tokens": metrics.m3_prompt_tokens,
-        "pipeline_seconds": round(perf_counter() - started, 3),
+        "m3_seconds": metrics.m3_seconds,
+        "m4_seconds": metrics.m4_seconds,
+        "pipeline_seconds": metrics.pipeline_seconds,
+        "runner_wait_seconds": round(metrics.runner_wait_seconds, 6),
+        "attempt_seconds": round(perf_counter() - started, 6),
+        "m3_prompt_tokens": metrics.sum_m3_usage("prompt_tokens"),
+        "m3_total_tokens": metrics.sum_m3_usage("total_tokens"),
+        "m3_usage": metrics.m3_usage,
     })
     print(f"  {case.id} / {variant}: {status}" + (f" ({next_stage})" if next_stage else ""), flush=True)
 

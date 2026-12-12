@@ -4,7 +4,7 @@ import argparse
 import json
 from collections.abc import Callable
 from contextlib import ExitStack
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import partial
 from pathlib import Path
 from time import perf_counter
@@ -23,7 +23,7 @@ from src.contract.models import (
 from src.modules.m1_document_processing.processor import process_document
 from src.modules.m2_semantic_retriever.retriever import retrieve_fields
 from src.modules.m3_llm_extractor.extractor import extract_fields
-from src.modules.m3_llm_extractor.llm_client import prompt_token_observer
+from src.modules.m3_llm_extractor.llm_client import token_usage_observer
 from src.modules.m4_grounding_verifier.gemini import (
     DEFAULT_GEMINI_MODEL,
     create_gemini_client,
@@ -43,10 +43,19 @@ class PipelineMetrics:
     before_extraction: Callable[[], None] | None = None
     m1_seconds: float | None = None
     m2_seconds: float | None = None
-    m3_prompt_tokens: int | None = None
+    m3_seconds: float | None = None
+    m4_seconds: float | None = None
+    pipeline_seconds: float | None = None
+    runner_wait_seconds: float = 0.0
+    m3_usage: list[dict[str, int | None]] = field(default_factory=list)
 
-    def record_prompt_tokens(self, count: int) -> None:
-        self.m3_prompt_tokens = (self.m3_prompt_tokens or 0) + count
+    def record_m3_usage(self, prompt_tokens: int | None, total_tokens: int | None) -> None:
+        self.m3_usage.append({"prompt_tokens": prompt_tokens, "total_tokens": total_tokens})
+
+    def sum_m3_usage(self, key: str) -> int | None:
+        counts = [call[key] for call in self.m3_usage]
+        known = [count for count in counts if count is not None]
+        return sum(known) if known and len(known) == len(counts) else None
 
 
 class RetrieveFunction(Protocol):
@@ -128,7 +137,7 @@ def run_pipeline(
         else:
             outputs.append(output)
 
-    started = perf_counter()
+    started = pipeline_started = perf_counter()
     document = process_fn(source)
     if metrics is not None:
         metrics.m1_seconds = round(perf_counter() - started, 6)
@@ -151,15 +160,24 @@ def run_pipeline(
         extraction = extract_fn(schema, retrieval)
     else:
         if metrics.before_extraction is not None:
+            wait_started = perf_counter()
             metrics.before_extraction()
-        observer = prompt_token_observer.set(metrics.record_prompt_tokens)
+            metrics.runner_wait_seconds = perf_counter() - wait_started
+        observer = token_usage_observer.set(metrics.record_m3_usage)
+        started = perf_counter()
         try:
             extraction = extract_fn(schema, retrieval)
         finally:
-            prompt_token_observer.reset(observer)
+            metrics.m3_seconds = round(perf_counter() - started, 6)
+            token_usage_observer.reset(observer)
     if modules_output_dir is not None:
         record_stage("m3.json", extraction.model_dump(mode="json"))
+    started = perf_counter()
     result = validate_and_correct_fields(retrieval, schema, extraction, correct_fn=correct_fn)
+    if metrics is not None:
+        finished = perf_counter()
+        metrics.m4_seconds = round(finished - started, 6)
+        metrics.pipeline_seconds = round(finished - pipeline_started - metrics.runner_wait_seconds, 6)
     if modules_output_dir is not None:
         record_stage("m4.json", result.model_dump(mode="json"))
 

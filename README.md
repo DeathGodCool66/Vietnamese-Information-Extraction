@@ -59,6 +59,21 @@ Mở [notebooks/pilot_s5.ipynb](notebooks/pilot_s5.ipynb) và chọn **Run All**
 
 Notebook mặc định đọc dataset từ `../dataset/main` và lưu kết quả vào `out/pilot_s5` trong repo. Có thể đổi hai đường dẫn trong ô cấu hình. Mỗi pipeline chạy độc lập từ M1 đến M4 và lưu đầu ra vào thư mục riêng theo dạng `<pipeline>/<case>/`. Notebook giữ các lượt thành công, tự thử lại các lượt lỗi và hiển thị bảng tổng hợp khi đủ kết quả của các pipeline đã chọn.
 
+Chạy pilot từ thư mục gốc của repo bằng lệnh sau.
+
+    python -m scripts.pilot_s5 --dataset ../dataset/main --output-dir out/pilot_s5 --all-variants --resume --require-complete
+
+### Test S5
+
+Mở [notebooks/test_s5.ipynb](notebooks/test_s5.ipynb) và chọn **Run All**, hoặc chạy:
+
+    python -m scripts.test_s5 --dataset ../dataset/main --output-dir out/test_s5 --resume
+
+Test mặc định chạy Hybrid, MiniLM Window P75, Block Qwen và Full Text trên 40 PDF. Có thể đổi cấu hình bằng
+`--pipeline` và số lượt bằng `--repeats`. Đầu ra từng PDF nằm trong `repeat_01/<pipeline>/<case>/`.
+Bảng kết quả ghi độ phủ bằng chứng, kết quả trước/sau M4, token đầu vào và tổng token M3,
+thời gian M1–M4 và thời gian toàn pipeline. Tệp `summary.md` chỉ được tổng hợp khi đủ các lượt đã chọn.
+
 ## 3. Các yêu cầu trong video
 
 1. Cụ thể hóa đầu vào (tài liệu D,...). Dựa trên base logic nghị định 30 (ghi vào).
