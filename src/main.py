@@ -38,6 +38,21 @@ from src.modules.m4_grounding_verifier.validator import (
 DEFAULT_TOP_K = 5
 
 
+def sum_token_usage(calls: list[dict[str, int | None]], key: str) -> int | None:
+    """Count failed requests as zero; never impute missing usage on a successful call."""
+    if not calls:
+        return None
+    total = 0
+    for call in calls:
+        if call.get("succeeded") is False:
+            continue
+        value = call.get(key)
+        if value is None:
+            return None
+        total += value
+    return total
+
+
 @dataclass
 class PipelineMetrics:
     before_extraction: Callable[[], None] | None = None
@@ -49,13 +64,15 @@ class PipelineMetrics:
     runner_wait_seconds: float = 0.0
     m3_usage: list[dict[str, int | None]] = field(default_factory=list)
 
-    def record_m3_usage(self, prompt_tokens: int | None, total_tokens: int | None) -> None:
-        self.m3_usage.append({"prompt_tokens": prompt_tokens, "total_tokens": total_tokens})
+    def record_m3_usage(
+        self, prompt_tokens: int | None, total_tokens: int | None, succeeded: bool = True
+    ) -> None:
+        self.m3_usage.append({
+            "prompt_tokens": prompt_tokens, "total_tokens": total_tokens, "succeeded": succeeded,
+        })
 
     def sum_m3_usage(self, key: str) -> int | None:
-        counts = [call[key] for call in self.m3_usage]
-        known = [count for count in counts if count is not None]
-        return sum(known) if known and len(known) == len(counts) else None
+        return sum_token_usage(self.m3_usage, key)
 
 
 class RetrieveFunction(Protocol):

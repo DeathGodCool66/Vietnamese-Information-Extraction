@@ -14,7 +14,7 @@ from .prompt_builder import SYSTEM_INSTRUCTION
 
 load_dotenv()
 
-token_usage_observer: ContextVar[Callable[[int | None, int | None], None] | None] = ContextVar(
+token_usage_observer: ContextVar[Callable[[int | None, int | None, bool], None] | None] = ContextVar(
     "token_usage_observer", default=None
 )
 
@@ -61,6 +61,7 @@ def _generate_with_models(
         for model in models:
             for attempt in range(1, max_retries + 1):
                 usage = None
+                succeeded = False
                 try:
                     started_at = time.perf_counter()
                     print(f"[M3] Calling {model} (attempt {attempt}/{max_retries})...", flush=True)
@@ -86,6 +87,7 @@ def _generate_with_models(
                         break
                     wait_seconds = retry_wait_seconds
                 else:
+                    succeeded = True
                     elapsed = time.perf_counter() - started_at
                     print(f"[M3] Success with {model} in {elapsed:.2f}s", flush=True)
                     if on_prompt_tokens is not None:
@@ -96,6 +98,7 @@ def _generate_with_models(
                         observer(
                             getattr(usage, "prompt_token_count", None),
                             getattr(usage, "total_token_count", None),
+                            succeeded,
                         )
 
                 if attempt < max_retries:

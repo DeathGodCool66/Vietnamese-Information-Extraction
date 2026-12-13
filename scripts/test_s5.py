@@ -8,6 +8,7 @@ from statistics import mean, median
 from dotenv import load_dotenv
 from filelock import FileLock, Timeout
 
+from src.main import sum_token_usage
 from scripts.pilot_s5 import (
     PIPELINES,
     completed,
@@ -50,6 +51,10 @@ def token_usage_for_document(root, pipeline, case_id, run):
         if path.is_dir() and path.name.isdecimal()
     ] if retry_root.is_dir() else []
     calls = list(run["m3_usage"])
+    # Legacy S5 runs issue one M3 prompt and stop at the first successful response.
+    # Infer retries only within the completed run, before adding prior runner attempts.
+    if run.get("status") == "ok" and calls and all("succeeded" not in c for c in calls):
+        calls = [dict(call, succeeded=i == len(calls) - 1) for i, call in enumerate(calls)]
     unlogged_attempts = 0
     for path in attempts:
         # An interrupted attempt may have reached Gemini before writing run.json.
@@ -60,14 +65,14 @@ def token_usage_for_document(root, pipeline, case_id, run):
 
     totals = {}
     for key in ("prompt_tokens", "total_tokens"):
-        values = [call[key] for call in calls]
-        known = [value for value in values if value is not None]
-        totals[f"m3_{key}"] = sum(known) if not unlogged_attempts and known and len(known) == len(values) else None
+        totals[f"m3_{key}"] = None if unlogged_attempts else sum_token_usage(calls, key)
     return {
         "attempts": len(attempts) + 1,
         "attempts_without_usage_log": unlogged_attempts,
         "m3_calls": len(calls),
-        "m3_calls_without_total_tokens": sum(call["total_tokens"] is None for call in calls),
+        "m3_calls_without_total_tokens": sum(
+            call.get("succeeded") is not False and call["total_tokens"] is None for call in calls
+        ),
         **totals,
     }
 
@@ -251,7 +256,8 @@ def write_report(output, schema, cases, pipelines, repeats):
         ("Giảm tổng token so với Full Text", "m3_total_tokens_reduction_vs_full_text", percent),
     ])
     sections.append(
-        "Token được cộng theo từng PDF, gồm các lần gọi M3 trong những lượt thử lại. "
+        "Token được cộng theo từng PDF. Mỗi lần gọi M3 thất bại được tính 0 token. "
+        "Nếu lần gọi thành công thiếu số đo, PDF được loại khỏi phép tính tương ứng. "
         "Mức giảm so với Full Text tính trên các PDF có số đo ở cả hai pipeline."
     )
     for row in metrics:
